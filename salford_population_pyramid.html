@@ -87,7 +87,7 @@
           .attr('fill','#fa69b3').attr('x',d=>xLeft(d.m)).attr('y',d=>y(d.age))
           .attr('height',y.bandwidth())
           .transition()
-          .duration(650)
+          .duration(250)
           .ease(d3.easeCubicInOut)
           .attr('x',d=>xLeft(d.m))
           .attr('width',d=>xLeft(0)-xLeft(d.m))
@@ -96,7 +96,7 @@
           .attr('fill','#650032').attr('x',xRight(0)).attr('y',d=>y(d.age))
           .attr('height',y.bandwidth())
           .transition()
-          .duration(650)
+          .duration(250)
           .ease(d3.easeCubicInOut)
           .attr('width',d=>xRight(d.f)-xRight(0))
           .each(function(d){d3.select(this).selectAll('title').data([d]).join('title').text(v=>`${year}, age ${v.age}, female: ${fmt(v.f)}`)});
