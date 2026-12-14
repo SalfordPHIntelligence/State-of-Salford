@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salford population pyramid, 1991–2025</title>
+<style>
+  :root{font-family:Arial,Helvetica,sans-serif;color:#242424;background:#fff}
+  *{box-sizing:border-box}body{margin:0;padding:16px}
+  .wrap{max-width:760px;margin:auto}
+  h1{font-size:1.35rem;margin:0 0 12px;font-weight:650}
+  .controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+  select{font:inherit;padding:6px 10px;border:1px solid #777;border-radius:4px;background:white;color:#222}
+  .total{font-size:1.05rem;margin:0 0 8px}
+  .legend{display:flex;gap:22px;justify-content:center;margin:4px 0 12px;font-size:.9rem}
+  .key{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-2px}
+  svg{width:100%;height:auto;display:block;overflow:visible}
+  .axis text{font-size:11px;fill:#555}.axis path,.axis line{stroke:#aaa}
+  .grid line{stroke:#e8e8e8}.grid path{display:none}
+  .age-label{font-size:11px;fill:#333;text-anchor:middle}
+  .bar{transition:opacity .12s}.bar:hover{opacity:.75}
+  #status{color:#9b1c1c;font-size:.9rem;min-height:1.2em}
+  .note{font-size:.78rem;color:#555;margin-top:8px}
+  select:focus-visible,.bar:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>Salford population pyramid</h1>
+<div class="controls"><label for="year">Select year:</label><select id="year" aria-label="Select population year" disabled><option>Loading…</option></select></div>
+<p class="total">Total population: <strong id="total">…</strong></p>
+<div class="legend"><span><i class="key" style="background:#fa69b3"></i>Male</span><span><i class="key" style="background:#650032"></i>Female</span></div>
+<svg id="chart" role="img" aria-label="Population pyramid showing males to the left and females to the right, by five-year age band"></svg>
+<p id="status" role="status" aria-live="polite"></p>
+<p class="note">Source: Salford mid-year population estimates, 1991–2025. Ages 85 and over are combined to support comparison across years.</p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>
+(() => {
+  const file = 'salford_population_pyramid.csv';
+  const groups = Array.from({length:17},(_,i)=>`${i*5}-${i*5+4}`).concat('85+');
+  const fmt = d3.format(',');
+  const svg = d3.select('#chart');
+  const selector = d3.select('#year');
+  const totalEl = d3.select('#total');
+  const status = d3.select('#status');
+  const W=740, H=530, left=52, right=24, top=16, bottom=44;
+  const center=(left+W-right)/2, gap=48;
+  const innerH=H-top-bottom;
+  svg.attr('viewBox',`0 0 ${W} ${H}`);
+  const plot=svg.append('g');
+  const xLeft=d3.scaleLinear().range([center-gap/2,left]);
+  const xRight=d3.scaleLinear().range([center+gap/2,W-right]);
+  const y=d3.scaleBand().domain([...groups].reverse()).range([top,top+innerH]).paddingInner(.1);
+  const gLeft=plot.append('g').attr('class','grid');
+  const gRight=plot.append('g').attr('class','grid');
+  const male=plot.append('g');const female=plot.append('g');
+  const labels=plot.append('g').selectAll('text').data(groups).join('text').attr('class','age-label')
+    .attr('x',center).attr('y',d=>y(d)+y.bandwidth()/2).attr('dominant-baseline','middle').text(d=>d);
+  const axL=plot.append('g').attr('class','axis').attr('transform',`translate(0,${top+innerH})`);
+  const axR=plot.append('g').attr('class','axis').attr('transform',`translate(0,${top+innerH})`);
+  plot.append('text').attr('x',(left+center-gap/2)/2).attr('y',H-4).attr('text-anchor','middle').attr('font-size',12).text('Male population');
+  plot.append('text').attr('x',(center+gap/2+W-right)/2).attr('y',H-4).attr('text-anchor','middle').attr('font-size',12).text('Female population');
+  d3.csv(file, d=>({Year:+d.Year,AgeGroup:String(d.AgeGroup).trim(),Sex:String(d.Sex).trim(),Population:+d.Population}))
+    .then(rows=>{
+      const valid=rows.filter(d=>Number.isFinite(d.Year)&&Number.isFinite(d.Population)&&groups.includes(d.AgeGroup)&&['Male','Female'].includes(d.Sex));
+      if(!valid.length)throw Error('No valid rows found. Check the CSV headings and values.');
+      const years=[...new Set(valid.map(d=>d.Year))].sort((a,b)=>a-b);
+      const max=d3.max(valid,d=>d.Population)||1;
+      const limit=d3.max([max,1000]);
+      xLeft.domain([0,limit]);xRight.domain([0,limit]);
+      const ticks=5;
+      gLeft.attr('transform',`translate(0,${top+innerH})`).call(d3.axisBottom(xLeft).ticks(ticks).tickSize(-innerH).tickFormat(''));
+      gRight.attr('transform',`translate(0,${top+innerH})`).call(d3.axisBottom(xRight).ticks(ticks).tickSize(-innerH).tickFormat(''));
+      axL.call(d3.axisBottom(xLeft).ticks(ticks).tickFormat(fmt));
+      axR.call(d3.axisBottom(xRight).ticks(ticks).tickFormat(fmt));
+      selector.selectAll('option').remove();selector.selectAll('option').data(years).join('option').attr('value',d=>d).text(d=>d);
+      selector.property('disabled',false);
+      const byYear=d3.group(valid,d=>d.Year);
+      function update(year){
+        const subset=byYear.get(year)||[];
+        const indexed=new Map(subset.map(d=>[`${d.AgeGroup}|${d.Sex}`,d.Population]));
+        const values=groups.map(age=>({age,m:indexed.get(`${age}|Male`)||0,f:indexed.get(`${age}|Female`)||0}));
+        const sum=d3.sum(subset,d=>d.Population);
+        totalEl.text(fmt(sum));
+        male.selectAll('rect').data(values,d=>d.age).join('rect').attr('class','bar')
+          .attr('fill','#fa69b3').attr('x',d=>xLeft(d.m)).attr('y',d=>y(d.age))
+          .attr('width',d=>xLeft(0)-xLeft(d.m)).attr('height',y.bandwidth())
+          .each(function(d){d3.select(this).selectAll('title').data([d]).join('title').text(v=>`${year}, age ${v.age}, male: ${fmt(v.m)}`)});
+        female.selectAll('rect').data(values,d=>d.age).join('rect').attr('class','bar')
+          .attr('fill','#650032').attr('x',xRight(0)).attr('y',d=>y(d.age))
+          .attr('width',d=>xRight(d.f)-xRight(0)).attr('height',y.bandwidth())
+          .each(function(d){d3.select(this).selectAll('title').data([d]).join('title').text(v=>`${year}, age ${v.age}, female: ${fmt(v.f)}`)});
+        svg.attr('aria-label',`Salford population pyramid for ${year}, total population ${fmt(sum)}. Male population left, female population right.`);
+      }
+      selector.property('value',String(years[years.length-1]));update(years[years.length-1]);
+      selector.on('change',event=>update(+event.target.value));
+    }).catch(error=>{
+      status.text('Unable to load salford_population_pyramid.csv. Place it beside this HTML file and open the page through a web server (for example GitHub Pages). '+error.message);
+      totalEl.text('Unavailable');
+    });
+})();
+</script>
+</body>
+</html>
