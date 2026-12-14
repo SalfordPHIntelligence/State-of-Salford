@@ -28,7 +28,37 @@
 <main class="wrap">
 <h1>Salford population pyramid</h1>
 <div class="controls"><label for="year">Select year:</label><select id="year" aria-label="Select population year" disabled><option>Loading…</option></select></div>
-<p class="total">Total population: <strong id="total">…</strong></p>
+<div style="margin: 12px 0 20px 0;">
+
+  <label for="yearSlider">
+    Explore population change:
+    <strong id="sliderYear">2025</strong>
+  </label>
+
+  <input
+    type="range"
+    id="yearSlider"
+    min="1991"
+    max="2025"
+    step="1"
+    value="2025"
+    style="width:100%; margin-top:12px;"
+    aria-label="Select population year"
+  >
+
+  <div style="
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+    color:#555;
+  ">
+    <span>1991</span>
+    <span>2025</span>
+  </div>
+
+</div>
+  
+  <p class="total">Total population: <strong id="total">…</strong></p>
 <div class="legend"><span><i class="key" style="background:#fa69b3"></i>Male</span><span><i class="key" style="background:#650032"></i>Female</span></div>
 <svg id="chart" role="img" aria-label="Population pyramid showing males to the left and females to the right, by five-year age band"></svg>
 <p id="status" role="status" aria-live="polite"></p>
@@ -103,7 +133,37 @@
         svg.attr('aria-label',`Salford population pyramid for ${year}, total population ${fmt(sum)}. Male population left, female population right.`);
       }
       selector.property('value',String(years[years.length-1]));update(years[years.length-1]);
-      selector.on('change',event=>update(+event.target.value));
+      // Connect the year slider
+const yearSlider = document.getElementById('yearSlider');
+const sliderYear = document.getElementById('sliderYear');
+
+// Update both controls and the chart
+function changeYear(year) {
+
+  year = +year;
+
+  // Update dropdown
+  selector.property('value', String(year));
+
+  // Update slider
+  yearSlider.value = year;
+
+  // Update displayed year
+  sliderYear.textContent = year;
+
+  // Update population pyramid
+  update(year);
+}
+
+// When dropdown changes
+selector.on('change', event => {
+  changeYear(event.target.value);
+});
+
+// When slider moves
+yearSlider.addEventListener('input', event => {
+  changeYear(event.target.value);
+});
     }).catch(error=>{
       status.text('Unable to load salford_population_pyramid.csv. Place it beside this HTML file and open the page through a web server (for example GitHub Pages). '+error.message);
       totalEl.text('Unavailable');
