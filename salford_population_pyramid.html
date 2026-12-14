@@ -85,11 +85,20 @@
         totalEl.text(fmt(sum));
         male.selectAll('rect').data(values,d=>d.age).join('rect').attr('class','bar')
           .attr('fill','#fa69b3').attr('x',d=>xLeft(d.m)).attr('y',d=>y(d.age))
-          .attr('width',d=>xLeft(0)-xLeft(d.m)).attr('height',y.bandwidth())
+          .attr('height',y.bandwidth())
+          .transition()
+          .duration(650)
+          .ease(d3.easeCubicInOut)
+          .attr('x',d=>xLeft(d.m))
+          .attr('width',d=>xLeft(0)-xLeft(d.m))
           .each(function(d){d3.select(this).selectAll('title').data([d]).join('title').text(v=>`${year}, age ${v.age}, male: ${fmt(v.m)}`)});
         female.selectAll('rect').data(values,d=>d.age).join('rect').attr('class','bar')
           .attr('fill','#650032').attr('x',xRight(0)).attr('y',d=>y(d.age))
-          .attr('width',d=>xRight(d.f)-xRight(0)).attr('height',y.bandwidth())
+          .attr('height',y.bandwidth())
+          .transition()
+          .duration(650)
+          .ease(d3.easeCubicInOut)
+          .attr('width',d=>xRight(d.f)-xRight(0))
           .each(function(d){d3.select(this).selectAll('title').data([d]).join('title').text(v=>`${year}, age ${v.age}, female: ${fmt(v.f)}`)});
         svg.attr('aria-label',`Salford population pyramid for ${year}, total population ${fmt(sum)}. Male population left, female population right.`);
       }
