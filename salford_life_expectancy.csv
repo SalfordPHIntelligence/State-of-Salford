@@ -1,0 +1,1657 @@
+Year,Area name,Area code,Sex,Age group,LE,LCI,UCI
+2001-03,Kingston upon Hull,E06000010,Female,Birth,79.4,79.0,79.8
+2001-03,Derby,E06000015,Female,Birth,80.3,79.8,80.7
+2001-03,Stoke-on-Trent,E06000021,Female,Birth,78.9,78.4,79.3
+2001-03,Plymouth,E06000026,Female,Birth,80.4,80.0,80.9
+2001-03,Portsmouth,E06000044,Female,Birth,79.8,79.3,80.3
+2001-03,Southampton,E06000045,Female,Birth,80.6,80.1,81.1
+2001-03,Manchester,E08000003,Female,Birth,77.8,77.4,78.1
+2001-03,Salford,E08000006,Female,Birth,78.0,77.5,78.4
+2001-03,Tameside,E08000008,Female,Birth,79.1,78.6,79.5
+2001-03,Knowsley,E08000011,Female,Birth,78.0,77.4,78.5
+2001-03,Liverpool,E08000012,Female,Birth,77.7,77.4,78.0
+2001-03,Wirral,E08000015,Female,Birth,80.0,79.6,80.3
+2001-03,Newcastle upon Tyne,E08000021,Female,Birth,79.6,79.2,79.9
+2001-03,Coventry,E08000026,Female,Birth,80.0,79.6,80.4
+2001-03,Wakefield,E08000036,Female,Birth,79.6,79.3,80.0
+2001-03,Greenwich,E09000011,Female,Birth,79.9,79.5,80.4
+2001-03,Greater Manchester,E47000001,Female,Birth,79.1,79.0,79.2
+2001-03,England,E92000001,Female,Birth,80.7,80.7,80.7
+2002-04,Kingston upon Hull,E06000010,Female,Birth,79.1,78.7,79.5
+2002-04,Derby,E06000015,Female,Birth,80.6,80.2,81.0
+2002-04,Stoke-on-Trent,E06000021,Female,Birth,78.6,78.2,79.1
+2002-04,Plymouth,E06000026,Female,Birth,80.6,80.2,81.1
+2002-04,Portsmouth,E06000044,Female,Birth,80.4,79.9,80.9
+2002-04,Southampton,E06000045,Female,Birth,80.7,80.3,81.2
+2002-04,Manchester,E08000003,Female,Birth,77.9,77.5,78.2
+2002-04,Salford,E08000006,Female,Birth,78.4,77.9,78.8
+2002-04,Tameside,E08000008,Female,Birth,79.4,79.0,79.8
+2002-04,Knowsley,E08000011,Female,Birth,78.2,77.6,78.7
+2002-04,Liverpool,E08000012,Female,Birth,78.0,77.7,78.3
+2002-04,Wirral,E08000015,Female,Birth,80.2,79.8,80.5
+2002-04,Newcastle upon Tyne,E08000021,Female,Birth,79.7,79.3,80.1
+2002-04,Coventry,E08000026,Female,Birth,80.2,79.8,80.6
+2002-04,Wakefield,E08000036,Female,Birth,79.8,79.4,80.1
+2002-04,Greenwich,E09000011,Female,Birth,80.0,79.5,80.5
+2002-04,Greater Manchester,E47000001,Female,Birth,79.3,79.2,79.4
+2002-04,England,E92000001,Female,Birth,80.9,80.9,80.9
+2003-05,Kingston upon Hull,E06000010,Female,Birth,79.0,78.5,79.4
+2003-05,Derby,E06000015,Female,Birth,81.3,80.9,81.7
+2003-05,Stoke-on-Trent,E06000021,Female,Birth,79.1,78.6,79.5
+2003-05,Plymouth,E06000026,Female,Birth,80.9,80.5,81.3
+2003-05,Portsmouth,E06000044,Female,Birth,80.8,80.3,81.3
+2003-05,Southampton,E06000045,Female,Birth,81.0,80.5,81.4
+2003-05,Manchester,E08000003,Female,Birth,78.2,77.9,78.6
+2003-05,Salford,E08000006,Female,Birth,78.4,77.9,78.8
+2003-05,Tameside,E08000008,Female,Birth,79.5,79.1,79.9
+2003-05,Knowsley,E08000011,Female,Birth,78.4,77.8,78.9
+2003-05,Liverpool,E08000012,Female,Birth,78.1,77.8,78.5
+2003-05,Wirral,E08000015,Female,Birth,80.3,79.9,80.6
+2003-05,Newcastle upon Tyne,E08000021,Female,Birth,80.0,79.6,80.4
+2003-05,Coventry,E08000026,Female,Birth,80.5,80.1,80.8
+2003-05,Wakefield,E08000036,Female,Birth,79.9,79.5,80.2
+2003-05,Greenwich,E09000011,Female,Birth,80.1,79.6,80.5
+2003-05,Greater Manchester,E47000001,Female,Birth,79.5,79.3,79.6
+2003-05,England,E92000001,Female,Birth,81.1,81.1,81.2
+2004-06,Kingston upon Hull,E06000010,Female,Birth,79.0,78.5,79.4
+2004-06,Derby,E06000015,Female,Birth,81.6,81.1,82.0
+2004-06,Stoke-on-Trent,E06000021,Female,Birth,79.4,79.0,79.9
+2004-06,Plymouth,E06000026,Female,Birth,81.5,81.1,82.0
+2004-06,Portsmouth,E06000044,Female,Birth,81.4,80.9,81.9
+2004-06,Southampton,E06000045,Female,Birth,81.4,80.9,81.9
+2004-06,Manchester,E08000003,Female,Birth,78.4,78.1,78.8
+2004-06,Salford,E08000006,Female,Birth,78.7,78.2,79.1
+2004-06,Tameside,E08000008,Female,Birth,79.7,79.3,80.2
+2004-06,Knowsley,E08000011,Female,Birth,78.8,78.3,79.4
+2004-06,Liverpool,E08000012,Female,Birth,78.4,78.1,78.7
+2004-06,Wirral,E08000015,Female,Birth,80.7,80.4,81.1
+2004-06,Newcastle upon Tyne,E08000021,Female,Birth,80.1,79.7,80.5
+2004-06,Coventry,E08000026,Female,Birth,80.5,80.1,80.9
+2004-06,Wakefield,E08000036,Female,Birth,80.2,79.8,80.6
+2004-06,Greenwich,E09000011,Female,Birth,80.5,80.1,81.0
+2004-06,Greater Manchester,E47000001,Female,Birth,79.7,79.6,79.9
+2004-06,England,E92000001,Female,Birth,81.5,81.5,81.5
+2005-07,Kingston upon Hull,E06000010,Female,Birth,79.0,78.6,79.5
+2005-07,Derby,E06000015,Female,Birth,81.6,81.2,82.0
+2005-07,Stoke-on-Trent,E06000021,Female,Birth,79.8,79.3,80.2
+2005-07,Plymouth,E06000026,Female,Birth,81.7,81.3,82.1
+2005-07,Portsmouth,E06000044,Female,Birth,81.6,81.1,82.1
+2005-07,Southampton,E06000045,Female,Birth,81.6,81.1,82.1
+2005-07,Manchester,E08000003,Female,Birth,78.7,78.3,79.0
+2005-07,Salford,E08000006,Female,Birth,79.0,78.5,79.4
+2005-07,Tameside,E08000008,Female,Birth,79.5,79.1,79.9
+2005-07,Knowsley,E08000011,Female,Birth,78.9,78.4,79.5
+2005-07,Liverpool,E08000012,Female,Birth,78.8,78.5,79.2
+2005-07,Wirral,E08000015,Female,Birth,80.9,80.5,81.2
+2005-07,Newcastle upon Tyne,E08000021,Female,Birth,80.2,79.8,80.6
+2005-07,Coventry,E08000026,Female,Birth,80.6,80.2,81.0
+2005-07,Wakefield,E08000036,Female,Birth,80.4,80.1,80.8
+2005-07,Greenwich,E09000011,Female,Birth,81.1,80.7,81.6
+2005-07,Greater Manchester,E47000001,Female,Birth,79.9,79.8,80.0
+2005-07,England,E92000001,Female,Birth,81.7,81.7,81.7
+2006-08,Kingston upon Hull,E06000010,Female,Birth,79.4,79.0,79.8
+2006-08,Derby,E06000015,Female,Birth,81.2,80.8,81.6
+2006-08,Stoke-on-Trent,E06000021,Female,Birth,79.5,79.1,80.0
+2006-08,Plymouth,E06000026,Female,Birth,81.8,81.4,82.2
+2006-08,Portsmouth,E06000044,Female,Birth,81.6,81.1,82.1
+2006-08,Southampton,E06000045,Female,Birth,81.7,81.2,82.1
+2006-08,Manchester,E08000003,Female,Birth,78.6,78.3,79.0
+2006-08,Salford,E08000006,Female,Birth,78.9,78.5,79.4
+2006-08,Tameside,E08000008,Female,Birth,79.5,79.0,79.9
+2006-08,Knowsley,E08000011,Female,Birth,78.9,78.3,79.4
+2006-08,Liverpool,E08000012,Female,Birth,79.0,78.7,79.3
+2006-08,Wirral,E08000015,Female,Birth,80.9,80.6,81.3
+2006-08,Newcastle upon Tyne,E08000021,Female,Birth,80.1,79.7,80.5
+2006-08,Coventry,E08000026,Female,Birth,80.7,80.3,81.1
+2006-08,Wakefield,E08000036,Female,Birth,80.5,80.1,80.8
+2006-08,Greenwich,E09000011,Female,Birth,81.4,81.0,81.9
+2006-08,Greater Manchester,E47000001,Female,Birth,80.1,79.9,80.2
+2006-08,England,E92000001,Female,Birth,81.9,81.8,81.9
+2007-09,Kingston upon Hull,E06000010,Female,Birth,79.9,79.4,80.3
+2007-09,Derby,E06000015,Female,Birth,81.1,80.7,81.6
+2007-09,Stoke-on-Trent,E06000021,Female,Birth,79.6,79.2,80.0
+2007-09,Plymouth,E06000026,Female,Birth,81.7,81.3,82.2
+2007-09,Portsmouth,E06000044,Female,Birth,82.0,81.5,82.5
+2007-09,Southampton,E06000045,Female,Birth,81.9,81.4,82.3
+2007-09,Manchester,E08000003,Female,Birth,78.8,78.4,79.1
+2007-09,Salford,E08000006,Female,Birth,79.5,79.0,79.9
+2007-09,Tameside,E08000008,Female,Birth,79.6,79.1,80.0
+2007-09,Knowsley,E08000011,Female,Birth,79.4,78.8,79.9
+2007-09,Liverpool,E08000012,Female,Birth,79.4,79.1,79.7
+2007-09,Wirral,E08000015,Female,Birth,80.9,80.5,81.3
+2007-09,Newcastle upon Tyne,E08000021,Female,Birth,80.4,80.0,80.8
+2007-09,Coventry,E08000026,Female,Birth,81.0,80.6,81.4
+2007-09,Wakefield,E08000036,Female,Birth,80.8,80.4,81.1
+2007-09,Greenwich,E09000011,Female,Birth,81.6,81.1,82.0
+2007-09,Greater Manchester,E47000001,Female,Birth,80.3,80.2,80.5
+2007-09,England,E92000001,Female,Birth,82.1,82.1,82.1
+2008-10,Kingston upon Hull,E06000010,Female,Birth,80.1,79.7,80.5
+2008-10,Derby,E06000015,Female,Birth,81.4,81.0,81.9
+2008-10,Stoke-on-Trent,E06000021,Female,Birth,79.9,79.5,80.3
+2008-10,Plymouth,E06000026,Female,Birth,81.7,81.3,82.1
+2008-10,Portsmouth,E06000044,Female,Birth,82.5,82.0,83.0
+2008-10,Southampton,E06000045,Female,Birth,82.1,81.6,82.6
+2008-10,Manchester,E08000003,Female,Birth,78.8,78.4,79.1
+2008-10,Salford,E08000006,Female,Birth,79.8,79.3,80.2
+2008-10,Tameside,E08000008,Female,Birth,80.1,79.7,80.5
+2008-10,Knowsley,E08000011,Female,Birth,79.7,79.2,80.3
+2008-10,Liverpool,E08000012,Female,Birth,79.5,79.1,79.8
+2008-10,Wirral,E08000015,Female,Birth,80.9,80.5,81.2
+2008-10,Newcastle upon Tyne,E08000021,Female,Birth,80.4,80.0,80.8
+2008-10,Coventry,E08000026,Female,Birth,81.2,80.8,81.6
+2008-10,Wakefield,E08000036,Female,Birth,80.9,80.5,81.2
+2008-10,Greenwich,E09000011,Female,Birth,81.5,81.0,81.9
+2008-10,Greater Manchester,E47000001,Female,Birth,80.6,80.5,80.7
+2008-10,England,E92000001,Female,Birth,82.3,82.3,82.4
+2009-11,Kingston upon Hull,E06000010,Female,Birth,80.2,79.8,80.7
+2009-11,Derby,E06000015,Female,Birth,82.2,81.7,82.6
+2009-11,Stoke-on-Trent,E06000021,Female,Birth,80.3,79.9,80.7
+2009-11,Plymouth,E06000026,Female,Birth,82.0,81.6,82.5
+2009-11,Portsmouth,E06000044,Female,Birth,82.6,82.1,83.1
+2009-11,Southampton,E06000045,Female,Birth,82.7,82.2,83.2
+2009-11,Manchester,E08000003,Female,Birth,79.2,78.9,79.6
+2009-11,Salford,E08000006,Female,Birth,80.3,79.8,80.7
+2009-11,Tameside,E08000008,Female,Birth,80.4,80.0,80.9
+2009-11,Knowsley,E08000011,Female,Birth,80.6,80.0,81.1
+2009-11,Liverpool,E08000012,Female,Birth,80.0,79.7,80.3
+2009-11,Wirral,E08000015,Female,Birth,81.5,81.2,81.9
+2009-11,Newcastle upon Tyne,E08000021,Female,Birth,81.1,80.7,81.5
+2009-11,Coventry,E08000026,Female,Birth,81.7,81.3,82.1
+2009-11,Wakefield,E08000036,Female,Birth,81.3,81.0,81.7
+2009-11,Greenwich,E09000011,Female,Birth,82.0,81.5,82.5
+2009-11,Greater Manchester,E47000001,Female,Birth,81.0,80.8,81.1
+2009-11,England,E92000001,Female,Birth,82.7,82.7,82.7
+2010-12,Kingston upon Hull,E06000010,Female,Birth,80.4,80.0,80.8
+2010-12,Derby,E06000015,Female,Birth,82.5,82.1,83.0
+2010-12,Stoke-on-Trent,E06000021,Female,Birth,80.4,79.9,80.8
+2010-12,Plymouth,E06000026,Female,Birth,82.1,81.7,82.5
+2010-12,Portsmouth,E06000044,Female,Birth,82.5,82.0,83.0
+2010-12,Southampton,E06000045,Female,Birth,82.6,82.1,83.1
+2010-12,Manchester,E08000003,Female,Birth,79.5,79.1,79.8
+2010-12,Salford,E08000006,Female,Birth,80.4,80.0,80.8
+2010-12,Tameside,E08000008,Female,Birth,80.6,80.2,81.1
+2010-12,Knowsley,E08000011,Female,Birth,80.5,80.0,81.0
+2010-12,Liverpool,E08000012,Female,Birth,80.1,79.8,80.4
+2010-12,Wirral,E08000015,Female,Birth,81.8,81.4,82.1
+2010-12,Newcastle upon Tyne,E08000021,Female,Birth,81.3,80.9,81.7
+2010-12,Coventry,E08000026,Female,Birth,82.0,81.6,82.4
+2010-12,Wakefield,E08000036,Female,Birth,81.2,80.9,81.6
+2010-12,Greenwich,E09000011,Female,Birth,82.1,81.6,82.6
+2010-12,Greater Manchester,E47000001,Female,Birth,81.1,81.0,81.3
+2010-12,England,E92000001,Female,Birth,82.9,82.8,82.9
+2011-13,Kingston upon Hull,E06000010,Female,Birth,80.7,80.2,81.1
+2011-13,Derby,E06000015,Female,Birth,82.4,82.0,82.9
+2011-13,Stoke-on-Trent,E06000021,Female,Birth,80.5,80.0,80.9
+2011-13,Plymouth,E06000026,Female,Birth,82.4,82.0,82.8
+2011-13,Portsmouth,E06000044,Female,Birth,82.2,81.7,82.6
+2011-13,Southampton,E06000045,Female,Birth,82.6,82.1,83.1
+2011-13,Manchester,E08000003,Female,Birth,79.9,79.6,80.3
+2011-13,Salford,E08000006,Female,Birth,80.4,80.0,80.8
+2011-13,Tameside,E08000008,Female,Birth,80.4,80.0,80.8
+2011-13,Knowsley,E08000011,Female,Birth,80.6,80.1,81.2
+2011-13,Liverpool,E08000012,Female,Birth,80.4,80.1,80.7
+2011-13,Wirral,E08000015,Female,Birth,82.2,81.9,82.6
+2011-13,Newcastle upon Tyne,E08000021,Female,Birth,81.7,81.3,82.1
+2011-13,Coventry,E08000026,Female,Birth,82.3,81.9,82.7
+2011-13,Wakefield,E08000036,Female,Birth,81.7,81.3,82.0
+2011-13,Greenwich,E09000011,Female,Birth,82.6,82.2,83.1
+2011-13,Greater Manchester,E47000001,Female,Birth,81.3,81.2,81.4
+2011-13,England,E92000001,Female,Birth,83.0,83.0,83.0
+2012-14,Kingston upon Hull,E06000010,Female,Birth,80.5,80.1,80.9
+2012-14,Derby,E06000015,Female,Birth,82.5,82.1,82.9
+2012-14,Stoke-on-Trent,E06000021,Female,Birth,80.9,80.5,81.3
+2012-14,Plymouth,E06000026,Female,Birth,82.5,82.1,82.9
+2012-14,Portsmouth,E06000044,Female,Birth,82.2,81.7,82.7
+2012-14,Southampton,E06000045,Female,Birth,82.9,82.5,83.4
+2012-14,Manchester,E08000003,Female,Birth,79.9,79.5,80.2
+2012-14,Salford,E08000006,Female,Birth,80.6,80.2,81.1
+2012-14,Tameside,E08000008,Female,Birth,80.7,80.3,81.1
+2012-14,Knowsley,E08000011,Female,Birth,80.3,79.8,80.9
+2012-14,Liverpool,E08000012,Female,Birth,80.4,80.1,80.8
+2012-14,Wirral,E08000015,Female,Birth,82.1,81.7,82.4
+2012-14,Newcastle upon Tyne,E08000021,Female,Birth,81.8,81.4,82.2
+2012-14,Coventry,E08000026,Female,Birth,82.2,81.8,82.6
+2012-14,Wakefield,E08000036,Female,Birth,81.9,81.5,82.3
+2012-14,Greenwich,E09000011,Female,Birth,82.4,82.0,82.9
+2012-14,Greater Manchester,E47000001,Female,Birth,81.4,81.2,81.5
+2012-14,England,E92000001,Female,Birth,83.1,83.1,83.1
+2013-15,Kingston upon Hull,E06000010,Female,Birth,80.3,79.9,80.7
+2013-15,Derby,E06000015,Female,Birth,82.6,82.2,83.1
+2013-15,Stoke-on-Trent,E06000021,Female,Birth,81.0,80.6,81.5
+2013-15,Plymouth,E06000026,Female,Birth,82.8,82.4,83.2
+2013-15,Portsmouth,E06000044,Female,Birth,82.3,81.8,82.7
+2013-15,Southampton,E06000045,Female,Birth,82.8,82.4,83.3
+2013-15,Manchester,E08000003,Female,Birth,79.8,79.5,80.1
+2013-15,Salford,E08000006,Female,Birth,80.8,80.4,81.2
+2013-15,Tameside,E08000008,Female,Birth,80.7,80.3,81.1
+2013-15,Knowsley,E08000011,Female,Birth,80.3,79.8,80.8
+2013-15,Liverpool,E08000012,Female,Birth,80.4,80.1,80.7
+2013-15,Wirral,E08000015,Female,Birth,81.9,81.5,82.2
+2013-15,Newcastle upon Tyne,E08000021,Female,Birth,81.5,81.1,81.9
+2013-15,Coventry,E08000026,Female,Birth,82.3,81.9,82.7
+2013-15,Wakefield,E08000036,Female,Birth,82.0,81.6,82.3
+2013-15,Greenwich,E09000011,Female,Birth,82.5,82.1,83.0
+2013-15,Greater Manchester,E47000001,Female,Birth,81.3,81.2,81.5
+2013-15,England,E92000001,Female,Birth,83.1,83.1,83.1
+2014-16,Kingston upon Hull,E06000010,Female,Birth,80.2,79.8,80.7
+2014-16,Derby,E06000015,Female,Birth,82.7,82.2,83.1
+2014-16,Stoke-on-Trent,E06000021,Female,Birth,81.2,80.8,81.7
+2014-16,Plymouth,E06000026,Female,Birth,82.7,82.3,83.1
+2014-16,Portsmouth,E06000044,Female,Birth,82.3,81.8,82.8
+2014-16,Southampton,E06000045,Female,Birth,82.7,82.3,83.2
+2014-16,Manchester,E08000003,Female,Birth,79.4,79.1,79.7
+2014-16,Salford,E08000006,Female,Birth,80.9,80.5,81.3
+2014-16,Tameside,E08000008,Female,Birth,81.0,80.6,81.4
+2014-16,Knowsley,E08000011,Female,Birth,80.2,79.7,80.7
+2014-16,Liverpool,E08000012,Female,Birth,80.3,80.0,80.6
+2014-16,Wirral,E08000015,Female,Birth,81.6,81.2,81.9
+2014-16,Newcastle upon Tyne,E08000021,Female,Birth,81.4,81.0,81.8
+2014-16,Coventry,E08000026,Female,Birth,82.4,82.0,82.8
+2014-16,Wakefield,E08000036,Female,Birth,81.8,81.5,82.2
+2014-16,Greenwich,E09000011,Female,Birth,82.3,81.9,82.8
+2014-16,Greater Manchester,E47000001,Female,Birth,81.3,81.2,81.5
+2014-16,England,E92000001,Female,Birth,83.1,83.1,83.1
+2015-17,Kingston upon Hull,E06000010,Female,Birth,80.1,79.7,80.5
+2015-17,Derby,E06000015,Female,Birth,82.6,82.2,83.0
+2015-17,Stoke-on-Trent,E06000021,Female,Birth,80.9,80.5,81.3
+2015-17,Plymouth,E06000026,Female,Birth,82.2,81.8,82.6
+2015-17,Portsmouth,E06000044,Female,Birth,82.3,81.8,82.8
+2015-17,Southampton,E06000045,Female,Birth,82.4,82.0,82.8
+2015-17,Manchester,E08000003,Female,Birth,79.5,79.1,79.8
+2015-17,Salford,E08000006,Female,Birth,80.9,80.5,81.3
+2015-17,Tameside,E08000008,Female,Birth,80.9,80.4,81.3
+2015-17,Knowsley,E08000011,Female,Birth,80.4,79.9,80.9
+2015-17,Liverpool,E08000012,Female,Birth,80.2,79.9,80.5
+2015-17,Wirral,E08000015,Female,Birth,81.7,81.3,82.1
+2015-17,Newcastle upon Tyne,E08000021,Female,Birth,81.3,80.9,81.7
+2015-17,Coventry,E08000026,Female,Birth,82.4,82.0,82.8
+2015-17,Wakefield,E08000036,Female,Birth,81.8,81.4,82.1
+2015-17,Greenwich,E09000011,Female,Birth,82.7,82.2,83.1
+2015-17,Greater Manchester,E47000001,Female,Birth,81.3,81.2,81.4
+2015-17,England,E92000001,Female,Birth,83.1,83.1,83.1
+2016-18,Kingston upon Hull,E06000010,Female,Birth,80.4,80.0,80.8
+2016-18,Derby,E06000015,Female,Birth,82.2,81.8,82.7
+2016-18,Stoke-on-Trent,E06000021,Female,Birth,80.4,80.0,80.8
+2016-18,Plymouth,E06000026,Female,Birth,82.2,81.8,82.5
+2016-18,Portsmouth,E06000044,Female,Birth,82.1,81.6,82.5
+2016-18,Southampton,E06000045,Female,Birth,82.6,82.1,83.0
+2016-18,Manchester,E08000003,Female,Birth,79.8,79.4,80.1
+2016-18,Salford,E08000006,Female,Birth,80.8,80.3,81.2
+2016-18,Tameside,E08000008,Female,Birth,80.8,80.4,81.2
+2016-18,Knowsley,E08000011,Female,Birth,80.2,79.7,80.8
+2016-18,Liverpool,E08000012,Female,Birth,80.1,79.8,80.4
+2016-18,Wirral,E08000015,Female,Birth,82.0,81.6,82.3
+2016-18,Newcastle upon Tyne,E08000021,Female,Birth,81.8,81.4,82.2
+2016-18,Coventry,E08000026,Female,Birth,82.4,82.0,82.8
+2016-18,Wakefield,E08000036,Female,Birth,81.8,81.5,82.2
+2016-18,Greenwich,E09000011,Female,Birth,82.9,82.4,83.3
+2016-18,Greater Manchester,E47000001,Female,Birth,81.5,81.4,81.6
+2016-18,England,E92000001,Female,Birth,83.2,83.1,83.2
+2017-19,Kingston upon Hull,E06000010,Female,Birth,80.4,80.0,80.8
+2017-19,Derby,E06000015,Female,Birth,82.1,81.6,82.5
+2017-19,Stoke-on-Trent,E06000021,Female,Birth,80.3,79.9,80.7
+2017-19,Plymouth,E06000026,Female,Birth,82.3,81.9,82.7
+2017-19,Portsmouth,E06000044,Female,Birth,82.0,81.6,82.5
+2017-19,Southampton,E06000045,Female,Birth,82.5,82.0,82.9
+2017-19,Manchester,E08000003,Female,Birth,80.2,79.9,80.5
+2017-19,Salford,E08000006,Female,Birth,81.0,80.6,81.4
+2017-19,Tameside,E08000008,Female,Birth,80.8,80.3,81.2
+2017-19,Knowsley,E08000011,Female,Birth,80.3,79.8,80.8
+2017-19,Liverpool,E08000012,Female,Birth,80.4,80.1,80.7
+2017-19,Wirral,E08000015,Female,Birth,82.2,81.8,82.5
+2017-19,Newcastle upon Tyne,E08000021,Female,Birth,82.1,81.7,82.5
+2017-19,Coventry,E08000026,Female,Birth,82.2,81.8,82.6
+2017-19,Wakefield,E08000036,Female,Birth,81.8,81.5,82.2
+2017-19,Greenwich,E09000011,Female,Birth,83.3,82.9,83.7
+2017-19,Greater Manchester,E47000001,Female,Birth,81.7,81.5,81.8
+2017-19,England,E92000001,Female,Birth,83.3,83.3,83.3
+2018-20,Kingston upon Hull,E06000010,Female,Birth,80.4,80.0,80.8
+2018-20,Derby,E06000015,Female,Birth,81.5,81.1,81.9
+2018-20,Stoke-on-Trent,E06000021,Female,Birth,79.9,79.5,80.3
+2018-20,Plymouth,E06000026,Female,Birth,82.6,82.2,83.0
+2018-20,Portsmouth,E06000044,Female,Birth,82.5,82.0,82.9
+2018-20,Southampton,E06000045,Female,Birth,82.4,82.0,82.9
+2018-20,Manchester,E08000003,Female,Birth,79.8,79.5,80.1
+2018-20,Salford,E08000006,Female,Birth,80.4,80.0,80.8
+2018-20,Tameside,E08000008,Female,Birth,80.3,79.9,80.7
+2018-20,Knowsley,E08000011,Female,Birth,79.6,79.1,80.1
+2018-20,Liverpool,E08000012,Female,Birth,79.9,79.6,80.2
+2018-20,Wirral,E08000015,Female,Birth,81.5,81.1,81.8
+2018-20,Newcastle upon Tyne,E08000021,Female,Birth,81.8,81.4,82.2
+2018-20,Coventry,E08000026,Female,Birth,82.0,81.7,82.4
+2018-20,Wakefield,E08000036,Female,Birth,81.3,80.9,81.6
+2018-20,Greenwich,E09000011,Female,Birth,82.7,82.2,83.1
+2018-20,Greater Manchester,E47000001,Female,Birth,81.3,81.2,81.4
+2018-20,England,E92000001,Female,Birth,83.1,83.0,83.1
+2019-21,Kingston upon Hull,E06000010,Female,Birth,80.1,79.7,80.5
+2019-21,Derby,E06000015,Female,Birth,81.4,81.0,81.9
+2019-21,Stoke-on-Trent,E06000021,Female,Birth,79.9,79.4,80.3
+2019-21,Plymouth,E06000026,Female,Birth,82.3,81.9,82.7
+2019-21,Portsmouth,E06000044,Female,Birth,82.4,82.0,82.9
+2019-21,Southampton,E06000045,Female,Birth,82.3,81.8,82.7
+2019-21,Manchester,E08000003,Female,Birth,79.4,79.1,79.7
+2019-21,Salford,E08000006,Female,Birth,80.5,80.1,80.9
+2019-21,Tameside,E08000008,Female,Birth,80.2,79.7,80.6
+2019-21,Knowsley,E08000011,Female,Birth,79.2,78.7,79.7
+2019-21,Liverpool,E08000012,Female,Birth,79.5,79.2,79.8
+2019-21,Wirral,E08000015,Female,Birth,81.5,81.1,81.8
+2019-21,Newcastle upon Tyne,E08000021,Female,Birth,81.8,81.4,82.2
+2019-21,Coventry,E08000026,Female,Birth,81.8,81.4,82.1
+2019-21,Wakefield,E08000036,Female,Birth,81.1,80.8,81.5
+2019-21,Greenwich,E09000011,Female,Birth,82.3,81.8,82.7
+2019-21,Greater Manchester,E47000001,Female,Birth,81.1,81.0,81.2
+2019-21,England,E92000001,Female,Birth,82.9,82.9,83.0
+2020-22,Kingston upon Hull,E06000010,Female,Birth,79.9,79.5,80.3
+2020-22,Derby,E06000015,Female,Birth,81.4,81.0,81.8
+2020-22,Stoke-on-Trent,E06000021,Female,Birth,79.9,79.4,80.3
+2020-22,Plymouth,E06000026,Female,Birth,82.3,81.9,82.7
+2020-22,Portsmouth,E06000044,Female,Birth,82.3,81.9,82.8
+2020-22,Southampton,E06000045,Female,Birth,82.4,82.0,82.8
+2020-22,Manchester,E08000003,Female,Birth,79.2,78.9,79.5
+2020-22,Salford,E08000006,Female,Birth,80.1,79.7,80.5
+2020-22,Tameside,E08000008,Female,Birth,80.1,79.7,80.6
+2020-22,Knowsley,E08000011,Female,Birth,79.3,78.8,79.8
+2020-22,Liverpool,E08000012,Female,Birth,79.3,79.0,79.6
+2020-22,Wirral,E08000015,Female,Birth,81.5,81.1,81.9
+2020-22,Newcastle upon Tyne,E08000021,Female,Birth,81.7,81.3,82.1
+2020-22,Coventry,E08000026,Female,Birth,81.6,81.2,82.0
+2020-22,Wakefield,E08000036,Female,Birth,80.9,80.6,81.3
+2020-22,Greenwich,E09000011,Female,Birth,82.2,81.8,82.6
+2020-22,Greater Manchester,E47000001,Female,Birth,80.9,80.8,81.0
+2020-22,England,E92000001,Female,Birth,82.8,82.8,82.9
+2021-23,Kingston upon Hull,E06000010,Female,Birth,80.2,79.8,80.6
+2021-23,Derby,E06000015,Female,Birth,81.6,81.2,82.0
+2021-23,Stoke-on-Trent,E06000021,Female,Birth,80.1,79.7,80.5
+2021-23,Plymouth,E06000026,Female,Birth,82.5,82.1,82.8
+2021-23,Portsmouth,E06000044,Female,Birth,82.2,81.8,82.7
+2021-23,Southampton,E06000045,Female,Birth,82.3,81.8,82.7
+2021-23,Manchester,E08000003,Female,Birth,79.7,79.3,80.0
+2021-23,Salford,E08000006,Female,Birth,80.9,80.5,81.3
+2021-23,Tameside,E08000008,Female,Birth,80.6,80.1,81.0
+2021-23,Knowsley,E08000011,Female,Birth,79.5,79.0,80.0
+2021-23,Liverpool,E08000012,Female,Birth,79.7,79.4,80.0
+2021-23,Wirral,E08000015,Female,Birth,81.9,81.6,82.3
+2021-23,Newcastle upon Tyne,E08000021,Female,Birth,81.9,81.5,82.3
+2021-23,Coventry,E08000026,Female,Birth,81.7,81.4,82.1
+2021-23,Wakefield,E08000036,Female,Birth,81.4,81.0,81.7
+2021-23,Greenwich,E09000011,Female,Birth,82.6,82.2,83.0
+2021-23,Greater Manchester,E47000001,Female,Birth,81.3,81.2,81.4
+2021-23,England,E92000001,Female,Birth,83.1,83.0,83.1
+2022-24,Kingston upon Hull,E06000010,Female,Birth,80.4,80.0,80.9
+2022-24,Derby,E06000015,Female,Birth,81.8,81.4,82.2
+2022-24,Stoke-on-Trent,E06000021,Female,Birth,80.7,80.2,81.1
+2022-24,Plymouth,E06000026,Female,Birth,82.6,82.2,83.0
+2022-24,Portsmouth,E06000044,Female,Birth,82.6,82.1,83.0
+2022-24,Southampton,E06000045,Female,Birth,82.6,82.2,83.1
+2022-24,Manchester,E08000003,Female,Birth,80.1,79.8,80.4
+2022-24,Salford,E08000006,Female,Birth,80.9,80.5,81.3
+2022-24,Tameside,E08000008,Female,Birth,81.1,80.7,81.5
+2022-24,Knowsley,E08000011,Female,Birth,80.3,79.7,80.8
+2022-24,Liverpool,E08000012,Female,Birth,80.4,80.1,80.7
+2022-24,Wirral,E08000015,Female,Birth,82.0,81.6,82.3
+2022-24,Newcastle upon Tyne,E08000021,Female,Birth,81.9,81.5,82.3
+2022-24,Coventry,E08000026,Female,Birth,81.8,81.4,82.2
+2022-24,Wakefield,E08000036,Female,Birth,81.4,81.1,81.8
+2022-24,Greenwich,E09000011,Female,Birth,83.0,82.6,83.4
+2022-24,Greater Manchester,E47000001,Female,Birth,81.6,81.5,81.7
+2022-24,England,E92000001,Female,Birth,83.4,83.3,83.4
+2023-25,Kingston upon Hull,E06000010,Female,Birth,80.8,80.3,81.2
+2023-25,Derby,E06000015,Female,Birth,82.2,81.8,82.7
+2023-25,Stoke-on-Trent,E06000021,Female,Birth,80.5,80.1,81.0
+2023-25,Plymouth,E06000026,Female,Birth,82.4,82.0,82.8
+2023-25,Portsmouth,E06000044,Female,Birth,82.5,82.1,83.0
+2023-25,Southampton,E06000045,Female,Birth,82.6,82.1,83.0
+2023-25,Manchester,E08000003,Female,Birth,80.5,80.2,80.8
+2023-25,Salford,E08000006,Female,Birth,81.2,80.8,81.6
+2023-25,Tameside,E08000008,Female,Birth,81.2,80.7,81.6
+2023-25,Knowsley,E08000011,Female,Birth,80.5,79.9,81.0
+2023-25,Liverpool,E08000012,Female,Birth,80.6,80.3,81.0
+2023-25,Wirral,E08000015,Female,Birth,82.1,81.7,82.4
+2023-25,Newcastle upon Tyne,E08000021,Female,Birth,82.1,81.7,82.5
+2023-25,Coventry,E08000026,Female,Birth,81.9,81.5,82.3
+2023-25,Wakefield,E08000036,Female,Birth,81.8,81.4,82.1
+2023-25,Greenwich,E09000011,Female,Birth,83.1,82.7,83.6
+2023-25,Greater Manchester,E47000001,Female,Birth,81.9,81.8,82.0
+2023-25,England,E92000001,Female,Birth,83.6,83.6,83.6
+2001-03,Kingston upon Hull,E06000010,Female,Age 65,18.1,17.9,18.4
+2001-03,Derby,E06000015,Female,Age 65,19.0,18.7,19.3
+2001-03,Stoke-on-Trent,E06000021,Female,Age 65,18.0,17.7,18.2
+2001-03,Plymouth,E06000026,Female,Age 65,19.2,19.0,19.5
+2001-03,Portsmouth,E06000044,Female,Age 65,18.9,18.6,19.3
+2001-03,Southampton,E06000045,Female,Age 65,19.6,19.3,20.0
+2001-03,Manchester,E08000003,Female,Age 65,17.7,17.5,17.9
+2001-03,Salford,E08000006,Female,Age 65,17.5,17.2,17.8
+2001-03,Tameside,E08000008,Female,Age 65,18.0,17.7,18.3
+2001-03,Knowsley,E08000011,Female,Age 65,17.4,17.1,17.8
+2001-03,Liverpool,E08000012,Female,Age 65,17.2,17.0,17.3
+2001-03,Wirral,E08000015,Female,Age 65,18.9,18.7,19.2
+2001-03,Newcastle upon Tyne,E08000021,Female,Age 65,18.2,18.0,18.5
+2001-03,Coventry,E08000026,Female,Age 65,19.2,18.9,19.5
+2001-03,Wakefield,E08000036,Female,Age 65,18.4,18.1,18.6
+2001-03,Greenwich,E09000011,Female,Age 65,18.9,18.5,19.2
+2001-03,Greater Manchester,E47000001,Female,Age 65,18.1,18.0,18.2
+2001-03,England,E92000001,Female,Age 65,19.2,19.2,19.3
+2002-04,Kingston upon Hull,E06000010,Female,Age 65,18.0,17.7,18.3
+2002-04,Derby,E06000015,Female,Age 65,19.2,18.9,19.5
+2002-04,Stoke-on-Trent,E06000021,Female,Age 65,18.1,17.8,18.4
+2002-04,Plymouth,E06000026,Female,Age 65,19.2,19.0,19.5
+2002-04,Portsmouth,E06000044,Female,Age 65,19.1,18.8,19.5
+2002-04,Southampton,E06000045,Female,Age 65,19.5,19.1,19.8
+2002-04,Manchester,E08000003,Female,Age 65,17.7,17.5,17.9
+2002-04,Salford,E08000006,Female,Age 65,17.5,17.2,17.8
+2002-04,Tameside,E08000008,Female,Age 65,18.2,17.9,18.5
+2002-04,Knowsley,E08000011,Female,Age 65,17.5,17.2,17.9
+2002-04,Liverpool,E08000012,Female,Age 65,17.3,17.1,17.5
+2002-04,Wirral,E08000015,Female,Age 65,19.1,18.9,19.3
+2002-04,Newcastle upon Tyne,E08000021,Female,Age 65,18.3,18.1,18.6
+2002-04,Coventry,E08000026,Female,Age 65,19.3,19.0,19.5
+2002-04,Wakefield,E08000036,Female,Age 65,18.6,18.3,18.8
+2002-04,Greenwich,E09000011,Female,Age 65,18.9,18.6,19.3
+2002-04,Greater Manchester,E47000001,Female,Age 65,18.2,18.2,18.3
+2002-04,England,E92000001,Female,Age 65,19.4,19.4,19.4
+2003-05,Kingston upon Hull,E06000010,Female,Age 65,18.1,17.8,18.4
+2003-05,Derby,E06000015,Female,Age 65,19.6,19.4,19.9
+2003-05,Stoke-on-Trent,E06000021,Female,Age 65,18.5,18.2,18.8
+2003-05,Plymouth,E06000026,Female,Age 65,19.5,19.3,19.8
+2003-05,Portsmouth,E06000044,Female,Age 65,19.3,18.9,19.6
+2003-05,Southampton,E06000045,Female,Age 65,19.6,19.2,19.9
+2003-05,Manchester,E08000003,Female,Age 65,18.1,17.8,18.3
+2003-05,Salford,E08000006,Female,Age 65,17.8,17.5,18.1
+2003-05,Tameside,E08000008,Female,Age 65,18.2,17.9,18.5
+2003-05,Knowsley,E08000011,Female,Age 65,17.6,17.2,17.9
+2003-05,Liverpool,E08000012,Female,Age 65,17.6,17.4,17.8
+2003-05,Wirral,E08000015,Female,Age 65,19.3,19.0,19.5
+2003-05,Newcastle upon Tyne,E08000021,Female,Age 65,18.5,18.2,18.8
+2003-05,Coventry,E08000026,Female,Age 65,19.4,19.1,19.7
+2003-05,Wakefield,E08000036,Female,Age 65,18.7,18.5,19.0
+2003-05,Greenwich,E09000011,Female,Age 65,19.0,18.7,19.3
+2003-05,Greater Manchester,E47000001,Female,Age 65,18.4,18.3,18.5
+2003-05,England,E92000001,Female,Age 65,19.6,19.5,19.6
+2004-06,Kingston upon Hull,E06000010,Female,Age 65,18.3,18.0,18.6
+2004-06,Derby,E06000015,Female,Age 65,19.9,19.6,20.2
+2004-06,Stoke-on-Trent,E06000021,Female,Age 65,18.8,18.5,19.1
+2004-06,Plymouth,E06000026,Female,Age 65,19.9,19.6,20.2
+2004-06,Portsmouth,E06000044,Female,Age 65,19.8,19.4,20.2
+2004-06,Southampton,E06000045,Female,Age 65,19.9,19.5,20.3
+2004-06,Manchester,E08000003,Female,Age 65,18.2,18.0,18.5
+2004-06,Salford,E08000006,Female,Age 65,18.1,17.8,18.4
+2004-06,Tameside,E08000008,Female,Age 65,18.3,18.0,18.6
+2004-06,Knowsley,E08000011,Female,Age 65,18.1,17.7,18.4
+2004-06,Liverpool,E08000012,Female,Age 65,17.8,17.6,18.1
+2004-06,Wirral,E08000015,Female,Age 65,19.6,19.4,19.9
+2004-06,Newcastle upon Tyne,E08000021,Female,Age 65,18.7,18.4,19.0
+2004-06,Coventry,E08000026,Female,Age 65,19.6,19.4,19.9
+2004-06,Wakefield,E08000036,Female,Age 65,19.0,18.7,19.2
+2004-06,Greenwich,E09000011,Female,Age 65,19.6,19.2,19.9
+2004-06,Greater Manchester,E47000001,Female,Age 65,18.7,18.6,18.8
+2004-06,England,E92000001,Female,Age 65,19.9,19.8,19.9
+2005-07,Kingston upon Hull,E06000010,Female,Age 65,18.3,18.0,18.6
+2005-07,Derby,E06000015,Female,Age 65,20.0,19.7,20.3
+2005-07,Stoke-on-Trent,E06000021,Female,Age 65,18.9,18.6,19.2
+2005-07,Plymouth,E06000026,Female,Age 65,20.1,19.8,20.4
+2005-07,Portsmouth,E06000044,Female,Age 65,20.1,19.8,20.5
+2005-07,Southampton,E06000045,Female,Age 65,20.1,19.7,20.5
+2005-07,Manchester,E08000003,Female,Age 65,18.3,18.1,18.6
+2005-07,Salford,E08000006,Female,Age 65,18.4,18.1,18.8
+2005-07,Tameside,E08000008,Female,Age 65,18.2,18.0,18.5
+2005-07,Knowsley,E08000011,Female,Age 65,18.0,17.7,18.4
+2005-07,Liverpool,E08000012,Female,Age 65,18.2,18.0,18.4
+2005-07,Wirral,E08000015,Female,Age 65,19.7,19.5,20.0
+2005-07,Newcastle upon Tyne,E08000021,Female,Age 65,18.8,18.6,19.1
+2005-07,Coventry,E08000026,Female,Age 65,19.7,19.5,20.0
+2005-07,Wakefield,E08000036,Female,Age 65,19.1,18.9,19.4
+2005-07,Greenwich,E09000011,Female,Age 65,19.8,19.5,20.2
+2005-07,Greater Manchester,E47000001,Female,Age 65,18.9,18.8,19.0
+2005-07,England,E92000001,Female,Age 65,20.0,20.0,20.0
+2006-08,Kingston upon Hull,E06000010,Female,Age 65,18.5,18.2,18.8
+2006-08,Derby,E06000015,Female,Age 65,19.9,19.6,20.2
+2006-08,Stoke-on-Trent,E06000021,Female,Age 65,18.6,18.4,18.9
+2006-08,Plymouth,E06000026,Female,Age 65,20.2,19.9,20.5
+2006-08,Portsmouth,E06000044,Female,Age 65,20.3,20.0,20.7
+2006-08,Southampton,E06000045,Female,Age 65,20.0,19.6,20.4
+2006-08,Manchester,E08000003,Female,Age 65,18.0,17.8,18.3
+2006-08,Salford,E08000006,Female,Age 65,18.2,17.9,18.5
+2006-08,Tameside,E08000008,Female,Age 65,18.3,18.0,18.6
+2006-08,Knowsley,E08000011,Female,Age 65,18.1,17.8,18.5
+2006-08,Liverpool,E08000012,Female,Age 65,18.2,18.0,18.4
+2006-08,Wirral,E08000015,Female,Age 65,19.7,19.5,19.9
+2006-08,Newcastle upon Tyne,E08000021,Female,Age 65,19.0,18.7,19.3
+2006-08,Coventry,E08000026,Female,Age 65,19.9,19.6,20.2
+2006-08,Wakefield,E08000036,Female,Age 65,19.2,18.9,19.4
+2006-08,Greenwich,E09000011,Female,Age 65,19.8,19.5,20.2
+2006-08,Greater Manchester,E47000001,Female,Age 65,18.9,18.8,19.0
+2006-08,England,E92000001,Female,Age 65,20.2,20.1,20.2
+2007-09,Kingston upon Hull,E06000010,Female,Age 65,18.8,18.5,19.1
+2007-09,Derby,E06000015,Female,Age 65,20.1,19.8,20.4
+2007-09,Stoke-on-Trent,E06000021,Female,Age 65,18.7,18.4,19.0
+2007-09,Plymouth,E06000026,Female,Age 65,20.2,19.9,20.4
+2007-09,Portsmouth,E06000044,Female,Age 65,20.5,20.1,20.8
+2007-09,Southampton,E06000045,Female,Age 65,20.5,20.1,20.8
+2007-09,Manchester,E08000003,Female,Age 65,18.2,17.9,18.4
+2007-09,Salford,E08000006,Female,Age 65,18.3,18.0,18.6
+2007-09,Tameside,E08000008,Female,Age 65,18.3,18.0,18.6
+2007-09,Knowsley,E08000011,Female,Age 65,18.3,18.0,18.7
+2007-09,Liverpool,E08000012,Female,Age 65,18.5,18.3,18.7
+2007-09,Wirral,E08000015,Female,Age 65,19.6,19.4,19.9
+2007-09,Newcastle upon Tyne,E08000021,Female,Age 65,19.2,18.9,19.5
+2007-09,Coventry,E08000026,Female,Age 65,20.1,19.8,20.3
+2007-09,Wakefield,E08000036,Female,Age 65,19.4,19.2,19.7
+2007-09,Greenwich,E09000011,Female,Age 65,19.8,19.4,20.1
+2007-09,Greater Manchester,E47000001,Female,Age 65,19.0,19.0,19.1
+2007-09,England,E92000001,Female,Age 65,20.3,20.3,20.4
+2008-10,Kingston upon Hull,E06000010,Female,Age 65,19.1,18.8,19.4
+2008-10,Derby,E06000015,Female,Age 65,20.3,20.0,20.6
+2008-10,Stoke-on-Trent,E06000021,Female,Age 65,18.9,18.6,19.2
+2008-10,Plymouth,E06000026,Female,Age 65,20.2,20.0,20.5
+2008-10,Portsmouth,E06000044,Female,Age 65,20.6,20.3,21.0
+2008-10,Southampton,E06000045,Female,Age 65,20.7,20.4,21.1
+2008-10,Manchester,E08000003,Female,Age 65,18.2,17.9,18.5
+2008-10,Salford,E08000006,Female,Age 65,18.5,18.2,18.8
+2008-10,Tameside,E08000008,Female,Age 65,18.7,18.4,19.0
+2008-10,Knowsley,E08000011,Female,Age 65,18.7,18.3,19.1
+2008-10,Liverpool,E08000012,Female,Age 65,18.6,18.4,18.8
+2008-10,Wirral,E08000015,Female,Age 65,19.7,19.5,20.0
+2008-10,Newcastle upon Tyne,E08000021,Female,Age 65,19.3,19.0,19.6
+2008-10,Coventry,E08000026,Female,Age 65,20.3,20.0,20.6
+2008-10,Wakefield,E08000036,Female,Age 65,19.5,19.3,19.8
+2008-10,Greenwich,E09000011,Female,Age 65,19.8,19.4,20.2
+2008-10,Greater Manchester,E47000001,Female,Age 65,19.3,19.2,19.4
+2008-10,England,E92000001,Female,Age 65,20.5,20.5,20.6
+2009-11,Kingston upon Hull,E06000010,Female,Age 65,19.3,19.0,19.6
+2009-11,Derby,E06000015,Female,Age 65,20.8,20.4,21.1
+2009-11,Stoke-on-Trent,E06000021,Female,Age 65,19.4,19.1,19.7
+2009-11,Plymouth,E06000026,Female,Age 65,20.5,20.2,20.8
+2009-11,Portsmouth,E06000044,Female,Age 65,20.7,20.3,21.0
+2009-11,Southampton,E06000045,Female,Age 65,21.3,20.9,21.7
+2009-11,Manchester,E08000003,Female,Age 65,18.6,18.4,18.9
+2009-11,Salford,E08000006,Female,Age 65,19.0,18.7,19.3
+2009-11,Tameside,E08000008,Female,Age 65,19.0,18.7,19.3
+2009-11,Knowsley,E08000011,Female,Age 65,19.1,18.7,19.5
+2009-11,Liverpool,E08000012,Female,Age 65,18.9,18.7,19.1
+2009-11,Wirral,E08000015,Female,Age 65,20.1,19.8,20.3
+2009-11,Newcastle upon Tyne,E08000021,Female,Age 65,19.7,19.4,20.0
+2009-11,Coventry,E08000026,Female,Age 65,20.5,20.2,20.8
+2009-11,Wakefield,E08000036,Female,Age 65,19.8,19.6,20.1
+2009-11,Greenwich,E09000011,Female,Age 65,20.3,19.9,20.6
+2009-11,Greater Manchester,E47000001,Female,Age 65,19.6,19.5,19.7
+2009-11,England,E92000001,Female,Age 65,20.9,20.8,20.9
+2010-12,Kingston upon Hull,E06000010,Female,Age 65,19.3,19.0,19.6
+2010-12,Derby,E06000015,Female,Age 65,21.0,20.6,21.3
+2010-12,Stoke-on-Trent,E06000021,Female,Age 65,19.6,19.3,19.9
+2010-12,Plymouth,E06000026,Female,Age 65,20.4,20.2,20.7
+2010-12,Portsmouth,E06000044,Female,Age 65,20.6,20.2,21.0
+2010-12,Southampton,E06000045,Female,Age 65,20.9,20.5,21.2
+2010-12,Manchester,E08000003,Female,Age 65,18.7,18.4,18.9
+2010-12,Salford,E08000006,Female,Age 65,19.2,18.8,19.5
+2010-12,Tameside,E08000008,Female,Age 65,19.1,18.8,19.4
+2010-12,Knowsley,E08000011,Female,Age 65,19.1,18.7,19.5
+2010-12,Liverpool,E08000012,Female,Age 65,19.0,18.8,19.2
+2010-12,Wirral,E08000015,Female,Age 65,20.2,19.9,20.4
+2010-12,Newcastle upon Tyne,E08000021,Female,Age 65,19.8,19.5,20.1
+2010-12,Coventry,E08000026,Female,Age 65,20.7,20.4,21.0
+2010-12,Wakefield,E08000036,Female,Age 65,19.8,19.5,20.0
+2010-12,Greenwich,E09000011,Female,Age 65,20.3,20.0,20.7
+2010-12,Greater Manchester,E47000001,Female,Age 65,19.8,19.7,19.9
+2010-12,England,E92000001,Female,Age 65,20.9,20.9,21.0
+2011-13,Kingston upon Hull,E06000010,Female,Age 65,19.3,19.0,19.6
+2011-13,Derby,E06000015,Female,Age 65,20.8,20.5,21.1
+2011-13,Stoke-on-Trent,E06000021,Female,Age 65,19.7,19.4,20.0
+2011-13,Plymouth,E06000026,Female,Age 65,20.6,20.3,20.9
+2011-13,Portsmouth,E06000044,Female,Age 65,20.3,20.0,20.7
+2011-13,Southampton,E06000045,Female,Age 65,20.8,20.4,21.1
+2011-13,Manchester,E08000003,Female,Age 65,18.8,18.6,19.1
+2011-13,Salford,E08000006,Female,Age 65,19.1,18.7,19.4
+2011-13,Tameside,E08000008,Female,Age 65,18.9,18.7,19.2
+2011-13,Knowsley,E08000011,Female,Age 65,19.2,18.8,19.6
+2011-13,Liverpool,E08000012,Female,Age 65,19.1,18.9,19.3
+2011-13,Wirral,E08000015,Female,Age 65,20.3,20.1,20.5
+2011-13,Newcastle upon Tyne,E08000021,Female,Age 65,20.1,19.8,20.4
+2011-13,Coventry,E08000026,Female,Age 65,20.7,20.4,21.0
+2011-13,Wakefield,E08000036,Female,Age 65,20.0,19.7,20.2
+2011-13,Greenwich,E09000011,Female,Age 65,20.7,20.3,21.1
+2011-13,Greater Manchester,E47000001,Female,Age 65,19.8,19.7,19.9
+2011-13,England,E92000001,Female,Age 65,21.0,21.0,21.0
+2012-14,Kingston upon Hull,E06000010,Female,Age 65,19.2,18.9,19.5
+2012-14,Derby,E06000015,Female,Age 65,20.9,20.6,21.3
+2012-14,Stoke-on-Trent,E06000021,Female,Age 65,19.8,19.5,20.1
+2012-14,Plymouth,E06000026,Female,Age 65,20.6,20.3,20.9
+2012-14,Portsmouth,E06000044,Female,Age 65,20.3,20.0,20.7
+2012-14,Southampton,E06000045,Female,Age 65,21.0,20.6,21.3
+2012-14,Manchester,E08000003,Female,Age 65,18.7,18.5,19.0
+2012-14,Salford,E08000006,Female,Age 65,19.1,18.8,19.4
+2012-14,Tameside,E08000008,Female,Age 65,19.1,18.8,19.4
+2012-14,Knowsley,E08000011,Female,Age 65,19.1,18.7,19.4
+2012-14,Liverpool,E08000012,Female,Age 65,19.3,19.1,19.6
+2012-14,Wirral,E08000015,Female,Age 65,20.4,20.1,20.6
+2012-14,Newcastle upon Tyne,E08000021,Female,Age 65,20.0,19.7,20.3
+2012-14,Coventry,E08000026,Female,Age 65,20.8,20.5,21.1
+2012-14,Wakefield,E08000036,Female,Age 65,20.2,20.0,20.5
+2012-14,Greenwich,E09000011,Female,Age 65,20.5,20.1,20.8
+2012-14,Greater Manchester,E47000001,Female,Age 65,19.8,19.8,19.9
+2012-14,England,E92000001,Female,Age 65,21.1,21.1,21.1
+2013-15,Kingston upon Hull,E06000010,Female,Age 65,19.0,18.7,19.3
+2013-15,Derby,E06000015,Female,Age 65,20.9,20.6,21.2
+2013-15,Stoke-on-Trent,E06000021,Female,Age 65,19.8,19.5,20.1
+2013-15,Plymouth,E06000026,Female,Age 65,20.9,20.6,21.1
+2013-15,Portsmouth,E06000044,Female,Age 65,20.5,20.1,20.8
+2013-15,Southampton,E06000045,Female,Age 65,20.9,20.5,21.2
+2013-15,Manchester,E08000003,Female,Age 65,18.7,18.5,19.0
+2013-15,Salford,E08000006,Female,Age 65,19.1,18.8,19.4
+2013-15,Tameside,E08000008,Female,Age 65,19.2,18.9,19.5
+2013-15,Knowsley,E08000011,Female,Age 65,18.9,18.6,19.3
+2013-15,Liverpool,E08000012,Female,Age 65,19.4,19.1,19.6
+2013-15,Wirral,E08000015,Female,Age 65,20.3,20.1,20.5
+2013-15,Newcastle upon Tyne,E08000021,Female,Age 65,19.8,19.5,20.1
+2013-15,Coventry,E08000026,Female,Age 65,20.6,20.3,20.9
+2013-15,Wakefield,E08000036,Female,Age 65,20.3,20.0,20.5
+2013-15,Greenwich,E09000011,Female,Age 65,20.6,20.2,21.0
+2013-15,Greater Manchester,E47000001,Female,Age 65,19.8,19.7,19.9
+2013-15,England,E92000001,Female,Age 65,21.0,21.0,21.1
+2014-16,Kingston upon Hull,E06000010,Female,Age 65,19.0,18.7,19.3
+2014-16,Derby,E06000015,Female,Age 65,21.1,20.8,21.4
+2014-16,Stoke-on-Trent,E06000021,Female,Age 65,19.9,19.6,20.2
+2014-16,Plymouth,E06000026,Female,Age 65,20.8,20.5,21.1
+2014-16,Portsmouth,E06000044,Female,Age 65,20.6,20.2,21.0
+2014-16,Southampton,E06000045,Female,Age 65,20.8,20.4,21.1
+2014-16,Manchester,E08000003,Female,Age 65,18.6,18.4,18.9
+2014-16,Salford,E08000006,Female,Age 65,19.3,18.9,19.6
+2014-16,Tameside,E08000008,Female,Age 65,19.4,19.1,19.7
+2014-16,Knowsley,E08000011,Female,Age 65,18.8,18.5,19.2
+2014-16,Liverpool,E08000012,Female,Age 65,19.4,19.2,19.7
+2014-16,Wirral,E08000015,Female,Age 65,20.3,20.1,20.6
+2014-16,Newcastle upon Tyne,E08000021,Female,Age 65,19.6,19.3,19.9
+2014-16,Coventry,E08000026,Female,Age 65,20.6,20.3,20.9
+2014-16,Wakefield,E08000036,Female,Age 65,20.3,20.0,20.5
+2014-16,Greenwich,E09000011,Female,Age 65,20.4,20.0,20.7
+2014-16,Greater Manchester,E47000001,Female,Age 65,19.8,19.7,19.9
+2014-16,England,E92000001,Female,Age 65,21.1,21.1,21.1
+2015-17,Kingston upon Hull,E06000010,Female,Age 65,18.9,18.7,19.2
+2015-17,Derby,E06000015,Female,Age 65,20.9,20.6,21.2
+2015-17,Stoke-on-Trent,E06000021,Female,Age 65,19.6,19.3,19.8
+2015-17,Plymouth,E06000026,Female,Age 65,20.4,20.1,20.7
+2015-17,Portsmouth,E06000044,Female,Age 65,20.6,20.2,20.9
+2015-17,Southampton,E06000045,Female,Age 65,20.5,20.2,20.8
+2015-17,Manchester,E08000003,Female,Age 65,18.5,18.3,18.8
+2015-17,Salford,E08000006,Female,Age 65,19.2,18.9,19.5
+2015-17,Tameside,E08000008,Female,Age 65,19.4,19.1,19.7
+2015-17,Knowsley,E08000011,Female,Age 65,19.0,18.6,19.3
+2015-17,Liverpool,E08000012,Female,Age 65,19.3,19.1,19.5
+2015-17,Wirral,E08000015,Female,Age 65,20.4,20.1,20.6
+2015-17,Newcastle upon Tyne,E08000021,Female,Age 65,19.6,19.3,19.9
+2015-17,Coventry,E08000026,Female,Age 65,20.6,20.3,20.9
+2015-17,Wakefield,E08000036,Female,Age 65,20.1,19.8,20.3
+2015-17,Greenwich,E09000011,Female,Age 65,20.6,20.2,21.0
+2015-17,Greater Manchester,E47000001,Female,Age 65,19.8,19.7,19.9
+2015-17,England,E92000001,Female,Age 65,21.0,21.0,21.1
+2016-18,Kingston upon Hull,E06000010,Female,Age 65,19.0,18.7,19.3
+2016-18,Derby,E06000015,Female,Age 65,20.7,20.4,21.0
+2016-18,Stoke-on-Trent,E06000021,Female,Age 65,19.3,19.1,19.6
+2016-18,Plymouth,E06000026,Female,Age 65,20.3,20.0,20.6
+2016-18,Portsmouth,E06000044,Female,Age 65,20.4,20.0,20.7
+2016-18,Southampton,E06000045,Female,Age 65,20.5,20.2,20.9
+2016-18,Manchester,E08000003,Female,Age 65,18.7,18.4,19.0
+2016-18,Salford,E08000006,Female,Age 65,19.3,19.0,19.6
+2016-18,Tameside,E08000008,Female,Age 65,19.2,19.0,19.5
+2016-18,Knowsley,E08000011,Female,Age 65,19.0,18.6,19.3
+2016-18,Liverpool,E08000012,Female,Age 65,19.3,19.1,19.5
+2016-18,Wirral,E08000015,Female,Age 65,20.5,20.2,20.7
+2016-18,Newcastle upon Tyne,E08000021,Female,Age 65,19.9,19.6,20.2
+2016-18,Coventry,E08000026,Female,Age 65,20.7,20.4,21.0
+2016-18,Wakefield,E08000036,Female,Age 65,20.0,19.8,20.3
+2016-18,Greenwich,E09000011,Female,Age 65,20.7,20.4,21.1
+2016-18,Greater Manchester,E47000001,Female,Age 65,19.9,19.9,20.0
+2016-18,England,E92000001,Female,Age 65,21.1,21.1,21.1
+2017-19,Kingston upon Hull,E06000010,Female,Age 65,19.0,18.7,19.3
+2017-19,Derby,E06000015,Female,Age 65,20.5,20.2,20.8
+2017-19,Stoke-on-Trent,E06000021,Female,Age 65,19.4,19.1,19.7
+2017-19,Plymouth,E06000026,Female,Age 65,20.3,20.1,20.6
+2017-19,Portsmouth,E06000044,Female,Age 65,20.3,20.0,20.7
+2017-19,Southampton,E06000045,Female,Age 65,20.6,20.3,20.9
+2017-19,Manchester,E08000003,Female,Age 65,18.8,18.6,19.1
+2017-19,Salford,E08000006,Female,Age 65,19.4,19.1,19.8
+2017-19,Tameside,E08000008,Female,Age 65,19.2,18.9,19.5
+2017-19,Knowsley,E08000011,Female,Age 65,19.0,18.6,19.3
+2017-19,Liverpool,E08000012,Female,Age 65,19.4,19.1,19.6
+2017-19,Wirral,E08000015,Female,Age 65,20.6,20.3,20.8
+2017-19,Newcastle upon Tyne,E08000021,Female,Age 65,20.0,19.7,20.3
+2017-19,Coventry,E08000026,Female,Age 65,20.5,20.3,20.8
+2017-19,Wakefield,E08000036,Female,Age 65,20.2,19.9,20.4
+2017-19,Greenwich,E09000011,Female,Age 65,21.1,20.7,21.5
+2017-19,Greater Manchester,E47000001,Female,Age 65,20.1,20.0,20.2
+2017-19,England,E92000001,Female,Age 65,21.2,21.2,21.3
+2018-20,Kingston upon Hull,E06000010,Female,Age 65,19.0,18.7,19.3
+2018-20,Derby,E06000015,Female,Age 65,20.2,19.9,20.5
+2018-20,Stoke-on-Trent,E06000021,Female,Age 65,19.1,18.8,19.4
+2018-20,Plymouth,E06000026,Female,Age 65,20.5,20.3,20.8
+2018-20,Portsmouth,E06000044,Female,Age 65,20.6,20.2,20.9
+2018-20,Southampton,E06000045,Female,Age 65,20.5,20.2,20.9
+2018-20,Manchester,E08000003,Female,Age 65,18.5,18.2,18.8
+2018-20,Salford,E08000006,Female,Age 65,19.0,18.7,19.3
+2018-20,Tameside,E08000008,Female,Age 65,18.7,18.4,19.0
+2018-20,Knowsley,E08000011,Female,Age 65,18.5,18.2,18.9
+2018-20,Liverpool,E08000012,Female,Age 65,19.0,18.8,19.2
+2018-20,Wirral,E08000015,Female,Age 65,20.2,20.0,20.4
+2018-20,Newcastle upon Tyne,E08000021,Female,Age 65,20.0,19.7,20.3
+2018-20,Coventry,E08000026,Female,Age 65,20.3,20.1,20.6
+2018-20,Wakefield,E08000036,Female,Age 65,19.9,19.7,20.2
+2018-20,Greenwich,E09000011,Female,Age 65,20.7,20.3,21.1
+2018-20,Greater Manchester,E47000001,Female,Age 65,19.8,19.7,19.9
+2018-20,England,E92000001,Female,Age 65,21.0,21.0,21.1
+2019-21,Kingston upon Hull,E06000010,Female,Age 65,19.0,18.7,19.3
+2019-21,Derby,E06000015,Female,Age 65,20.1,19.8,20.4
+2019-21,Stoke-on-Trent,E06000021,Female,Age 65,19.3,19.0,19.5
+2019-21,Plymouth,E06000026,Female,Age 65,20.7,20.4,20.9
+2019-21,Portsmouth,E06000044,Female,Age 65,20.5,20.2,20.9
+2019-21,Southampton,E06000045,Female,Age 65,20.6,20.2,20.9
+2019-21,Manchester,E08000003,Female,Age 65,18.3,18.0,18.5
+2019-21,Salford,E08000006,Female,Age 65,19.1,18.8,19.4
+2019-21,Tameside,E08000008,Female,Age 65,18.9,18.7,19.2
+2019-21,Knowsley,E08000011,Female,Age 65,18.2,17.9,18.6
+2019-21,Liverpool,E08000012,Female,Age 65,18.7,18.5,18.9
+2019-21,Wirral,E08000015,Female,Age 65,20.2,20.0,20.4
+2019-21,Newcastle upon Tyne,E08000021,Female,Age 65,20.2,19.9,20.5
+2019-21,Coventry,E08000026,Female,Age 65,20.2,19.9,20.4
+2019-21,Wakefield,E08000036,Female,Age 65,19.9,19.7,20.1
+2019-21,Greenwich,E09000011,Female,Age 65,20.4,20.0,20.7
+2019-21,Greater Manchester,E47000001,Female,Age 65,19.8,19.7,19.8
+2019-21,England,E92000001,Female,Age 65,21.0,21.0,21.0
+2020-22,Kingston upon Hull,E06000010,Female,Age 65,18.8,18.6,19.1
+2020-22,Derby,E06000015,Female,Age 65,20.2,19.9,20.5
+2020-22,Stoke-on-Trent,E06000021,Female,Age 65,19.2,18.9,19.5
+2020-22,Plymouth,E06000026,Female,Age 65,20.7,20.4,20.9
+2020-22,Portsmouth,E06000044,Female,Age 65,20.7,20.3,21.0
+2020-22,Southampton,E06000045,Female,Age 65,20.4,20.1,20.7
+2020-22,Manchester,E08000003,Female,Age 65,18.2,17.9,18.4
+2020-22,Salford,E08000006,Female,Age 65,18.8,18.5,19.1
+2020-22,Tameside,E08000008,Female,Age 65,19.0,18.7,19.3
+2020-22,Knowsley,E08000011,Female,Age 65,18.3,18.0,18.6
+2020-22,Liverpool,E08000012,Female,Age 65,18.7,18.5,18.9
+2020-22,Wirral,E08000015,Female,Age 65,20.2,20.0,20.4
+2020-22,Newcastle upon Tyne,E08000021,Female,Age 65,20.2,19.9,20.5
+2020-22,Coventry,E08000026,Female,Age 65,20.2,19.9,20.5
+2020-22,Wakefield,E08000036,Female,Age 65,19.7,19.5,20.0
+2020-22,Greenwich,E09000011,Female,Age 65,20.2,19.8,20.5
+2020-22,Greater Manchester,E47000001,Female,Age 65,19.6,19.5,19.7
+2020-22,England,E92000001,Female,Age 65,20.9,20.9,20.9
+2021-23,Kingston upon Hull,E06000010,Female,Age 65,19.1,18.8,19.4
+2021-23,Derby,E06000015,Female,Age 65,20.3,20.0,20.6
+2021-23,Stoke-on-Trent,E06000021,Female,Age 65,19.4,19.1,19.7
+2021-23,Plymouth,E06000026,Female,Age 65,20.8,20.5,21.1
+2021-23,Portsmouth,E06000044,Female,Age 65,20.5,20.1,20.8
+2021-23,Southampton,E06000045,Female,Age 65,20.5,20.2,20.8
+2021-23,Manchester,E08000003,Female,Age 65,18.7,18.5,19.0
+2021-23,Salford,E08000006,Female,Age 65,19.4,19.1,19.7
+2021-23,Tameside,E08000008,Female,Age 65,19.6,19.3,19.9
+2021-23,Knowsley,E08000011,Female,Age 65,18.7,18.3,19.0
+2021-23,Liverpool,E08000012,Female,Age 65,19.0,18.8,19.2
+2021-23,Wirral,E08000015,Female,Age 65,20.4,20.2,20.6
+2021-23,Newcastle upon Tyne,E08000021,Female,Age 65,20.4,20.1,20.7
+2021-23,Coventry,E08000026,Female,Age 65,20.4,20.1,20.6
+2021-23,Wakefield,E08000036,Female,Age 65,19.9,19.7,20.2
+2021-23,Greenwich,E09000011,Female,Age 65,20.6,20.2,20.9
+2021-23,Greater Manchester,E47000001,Female,Age 65,20.0,19.9,20.1
+2021-23,England,E92000001,Female,Age 65,21.2,21.1,21.2
+2022-24,Kingston upon Hull,E06000010,Female,Age 65,19.3,19.0,19.6
+2022-24,Derby,E06000015,Female,Age 65,20.4,20.1,20.7
+2022-24,Stoke-on-Trent,E06000021,Female,Age 65,19.6,19.3,19.9
+2022-24,Plymouth,E06000026,Female,Age 65,20.6,20.4,20.9
+2022-24,Portsmouth,E06000044,Female,Age 65,20.7,20.3,21.0
+2022-24,Southampton,E06000045,Female,Age 65,20.7,20.4,21.0
+2022-24,Manchester,E08000003,Female,Age 65,19.1,18.9,19.4
+2022-24,Salford,E08000006,Female,Age 65,19.4,19.1,19.7
+2022-24,Tameside,E08000008,Female,Age 65,19.7,19.4,20.0
+2022-24,Knowsley,E08000011,Female,Age 65,19.1,18.8,19.5
+2022-24,Liverpool,E08000012,Female,Age 65,19.4,19.1,19.6
+2022-24,Wirral,E08000015,Female,Age 65,20.6,20.4,20.8
+2022-24,Newcastle upon Tyne,E08000021,Female,Age 65,20.4,20.1,20.7
+2022-24,Coventry,E08000026,Female,Age 65,20.4,20.2,20.7
+2022-24,Wakefield,E08000036,Female,Age 65,20.0,19.8,20.3
+2022-24,Greenwich,E09000011,Female,Age 65,20.8,20.5,21.2
+2022-24,Greater Manchester,E47000001,Female,Age 65,20.1,20.0,20.2
+2022-24,England,E92000001,Female,Age 65,21.4,21.4,21.4
+2023-25,Kingston upon Hull,E06000010,Female,Age 65,19.7,19.4,20.0
+2023-25,Derby,E06000015,Female,Age 65,20.5,20.2,20.8
+2023-25,Stoke-on-Trent,E06000021,Female,Age 65,19.7,19.4,19.9
+2023-25,Plymouth,E06000026,Female,Age 65,20.8,20.5,21.0
+2023-25,Portsmouth,E06000044,Female,Age 65,20.6,20.2,20.9
+2023-25,Southampton,E06000045,Female,Age 65,20.9,20.5,21.2
+2023-25,Manchester,E08000003,Female,Age 65,19.5,19.3,19.8
+2023-25,Salford,E08000006,Female,Age 65,19.6,19.3,19.9
+2023-25,Tameside,E08000008,Female,Age 65,19.8,19.5,20.1
+2023-25,Knowsley,E08000011,Female,Age 65,19.1,18.8,19.5
+2023-25,Liverpool,E08000012,Female,Age 65,19.5,19.3,19.7
+2023-25,Wirral,E08000015,Female,Age 65,20.7,20.5,20.9
+2023-25,Newcastle upon Tyne,E08000021,Female,Age 65,20.7,20.4,21.0
+2023-25,Coventry,E08000026,Female,Age 65,20.5,20.3,20.8
+2023-25,Wakefield,E08000036,Female,Age 65,20.2,19.9,20.4
+2023-25,Greenwich,E09000011,Female,Age 65,21.0,20.7,21.4
+2023-25,Greater Manchester,E47000001,Female,Age 65,20.4,20.3,20.5
+2023-25,England,E92000001,Female,Age 65,21.6,21.6,21.6
+2001-03,Kingston upon Hull,E06000010,Male,Birth,73.7,73.3,74.2
+2001-03,Derby,E06000015,Male,Birth,75.9,75.4,76.3
+2001-03,Stoke-on-Trent,E06000021,Male,Birth,73.3,72.9,73.8
+2001-03,Plymouth,E06000026,Male,Birth,75.7,75.2,76.1
+2001-03,Portsmouth,E06000044,Male,Birth,75.2,74.7,75.8
+2001-03,Southampton,E06000045,Male,Birth,75.8,75.4,76.3
+2001-03,Manchester,E08000003,Male,Birth,71.7,71.4,72.1
+2001-03,Salford,E08000006,Male,Birth,73.2,72.7,73.7
+2001-03,Tameside,E08000008,Male,Birth,73.6,73.1,74.1
+2001-03,Knowsley,E08000011,Male,Birth,73.4,72.8,74.0
+2001-03,Liverpool,E08000012,Male,Birth,72.7,72.4,73.1
+2001-03,Wirral,E08000015,Male,Birth,75.2,74.8,75.6
+2001-03,Newcastle upon Tyne,E08000021,Male,Birth,74.2,73.7,74.6
+2001-03,Coventry,E08000026,Male,Birth,75.5,75.1,75.9
+2001-03,Wakefield,E08000036,Male,Birth,75.0,74.7,75.4
+2001-03,Greenwich,E09000011,Male,Birth,74.1,73.6,74.6
+2001-03,Greater Manchester,E47000001,Male,Birth,74.2,74.0,74.3
+2001-03,England,E92000001,Male,Birth,76.2,76.2,76.2
+2002-04,Kingston upon Hull,E06000010,Male,Birth,74.2,73.8,74.7
+2002-04,Derby,E06000015,Male,Birth,76.0,75.6,76.5
+2002-04,Stoke-on-Trent,E06000021,Male,Birth,73.2,72.7,73.6
+2002-04,Plymouth,E06000026,Male,Birth,75.9,75.4,76.3
+2002-04,Portsmouth,E06000044,Male,Birth,75.4,74.9,75.9
+2002-04,Southampton,E06000045,Male,Birth,76.1,75.6,76.5
+2002-04,Manchester,E08000003,Male,Birth,72.2,71.9,72.6
+2002-04,Salford,E08000006,Male,Birth,73.4,72.9,73.9
+2002-04,Tameside,E08000008,Male,Birth,74.1,73.6,74.5
+2002-04,Knowsley,E08000011,Male,Birth,73.6,73.0,74.2
+2002-04,Liverpool,E08000012,Male,Birth,73.2,72.9,73.5
+2002-04,Wirral,E08000015,Male,Birth,75.4,75.0,75.8
+2002-04,Newcastle upon Tyne,E08000021,Male,Birth,74.2,73.8,74.7
+2002-04,Coventry,E08000026,Male,Birth,75.4,75.0,75.9
+2002-04,Wakefield,E08000036,Male,Birth,75.4,75.0,75.8
+2002-04,Greenwich,E09000011,Male,Birth,74.6,74.1,75.1
+2002-04,Greater Manchester,E47000001,Male,Birth,74.5,74.3,74.6
+2002-04,England,E92000001,Male,Birth,76.5,76.5,76.5
+2003-05,Kingston upon Hull,E06000010,Male,Birth,74.3,73.9,74.7
+2003-05,Derby,E06000015,Male,Birth,76.4,75.9,76.8
+2003-05,Stoke-on-Trent,E06000021,Male,Birth,73.7,73.2,74.1
+2003-05,Plymouth,E06000026,Male,Birth,76.0,75.6,76.4
+2003-05,Portsmouth,E06000044,Male,Birth,76.1,75.6,76.6
+2003-05,Southampton,E06000045,Male,Birth,76.2,75.8,76.7
+2003-05,Manchester,E08000003,Male,Birth,72.4,72.0,72.8
+2003-05,Salford,E08000006,Male,Birth,73.7,73.3,74.2
+2003-05,Tameside,E08000008,Male,Birth,74.5,74.0,75.0
+2003-05,Knowsley,E08000011,Male,Birth,73.8,73.3,74.4
+2003-05,Liverpool,E08000012,Male,Birth,73.4,73.1,73.8
+2003-05,Wirral,E08000015,Male,Birth,75.5,75.1,76.0
+2003-05,Newcastle upon Tyne,E08000021,Male,Birth,74.6,74.2,75.1
+2003-05,Coventry,E08000026,Male,Birth,75.2,74.8,75.6
+2003-05,Wakefield,E08000036,Male,Birth,75.7,75.3,76.1
+2003-05,Greenwich,E09000011,Male,Birth,74.8,74.3,75.3
+2003-05,Greater Manchester,E47000001,Male,Birth,74.8,74.6,74.9
+2003-05,England,E92000001,Male,Birth,76.8,76.8,76.9
+2004-06,Kingston upon Hull,E06000010,Male,Birth,74.6,74.1,75.0
+2004-06,Derby,E06000015,Male,Birth,76.6,76.1,77.1
+2004-06,Stoke-on-Trent,E06000021,Male,Birth,74.5,74.0,75.0
+2004-06,Plymouth,E06000026,Male,Birth,76.5,76.0,76.9
+2004-06,Portsmouth,E06000044,Male,Birth,76.2,75.7,76.8
+2004-06,Southampton,E06000045,Male,Birth,76.5,76.0,77.0
+2004-06,Manchester,E08000003,Male,Birth,72.8,72.4,73.1
+2004-06,Salford,E08000006,Male,Birth,74.1,73.6,74.6
+2004-06,Tameside,E08000008,Male,Birth,74.9,74.4,75.4
+2004-06,Knowsley,E08000011,Male,Birth,74.3,73.7,74.8
+2004-06,Liverpool,E08000012,Male,Birth,74.0,73.6,74.3
+2004-06,Wirral,E08000015,Male,Birth,75.8,75.4,76.2
+2004-06,Newcastle upon Tyne,E08000021,Male,Birth,74.9,74.5,75.4
+2004-06,Coventry,E08000026,Male,Birth,75.5,75.1,76.0
+2004-06,Wakefield,E08000036,Male,Birth,75.8,75.4,76.2
+2004-06,Greenwich,E09000011,Male,Birth,75.1,74.7,75.6
+2004-06,Greater Manchester,E47000001,Male,Birth,75.2,75.0,75.3
+2004-06,England,E92000001,Male,Birth,77.2,77.2,77.3
+2005-07,Kingston upon Hull,E06000010,Male,Birth,74.6,74.2,75.1
+2005-07,Derby,E06000015,Male,Birth,76.7,76.3,77.2
+2005-07,Stoke-on-Trent,E06000021,Male,Birth,74.9,74.5,75.4
+2005-07,Plymouth,E06000026,Male,Birth,76.7,76.3,77.2
+2005-07,Portsmouth,E06000044,Male,Birth,76.5,76.0,77.0
+2005-07,Southampton,E06000045,Male,Birth,76.7,76.2,77.2
+2005-07,Manchester,E08000003,Male,Birth,73.2,72.8,73.5
+2005-07,Salford,E08000006,Male,Birth,74.6,74.1,75.1
+2005-07,Tameside,E08000008,Male,Birth,75.2,74.8,75.7
+2005-07,Knowsley,E08000011,Male,Birth,74.7,74.1,75.3
+2005-07,Liverpool,E08000012,Male,Birth,74.1,73.8,74.5
+2005-07,Wirral,E08000015,Male,Birth,75.9,75.5,76.3
+2005-07,Newcastle upon Tyne,E08000021,Male,Birth,75.4,75.0,75.8
+2005-07,Coventry,E08000026,Male,Birth,75.9,75.5,76.3
+2005-07,Wakefield,E08000036,Male,Birth,76.2,75.8,76.6
+2005-07,Greenwich,E09000011,Male,Birth,75.1,74.6,75.5
+2005-07,Greater Manchester,E47000001,Male,Birth,75.5,75.3,75.6
+2005-07,England,E92000001,Male,Birth,77.5,77.5,77.6
+2006-08,Kingston upon Hull,E06000010,Male,Birth,74.8,74.3,75.2
+2006-08,Derby,E06000015,Male,Birth,76.8,76.4,77.3
+2006-08,Stoke-on-Trent,E06000021,Male,Birth,75.3,74.9,75.8
+2006-08,Plymouth,E06000026,Male,Birth,77.2,76.7,77.6
+2006-08,Portsmouth,E06000044,Male,Birth,76.5,76.0,77.0
+2006-08,Southampton,E06000045,Male,Birth,77.2,76.7,77.6
+2006-08,Manchester,E08000003,Male,Birth,73.5,73.1,73.8
+2006-08,Salford,E08000006,Male,Birth,74.5,74.0,74.9
+2006-08,Tameside,E08000008,Male,Birth,75.6,75.1,76.0
+2006-08,Knowsley,E08000011,Male,Birth,75.3,74.7,75.8
+2006-08,Liverpool,E08000012,Male,Birth,74.5,74.2,74.9
+2006-08,Wirral,E08000015,Male,Birth,76.1,75.7,76.5
+2006-08,Newcastle upon Tyne,E08000021,Male,Birth,75.4,74.9,75.8
+2006-08,Coventry,E08000026,Male,Birth,76.2,75.8,76.6
+2006-08,Wakefield,E08000036,Male,Birth,76.2,75.8,76.6
+2006-08,Greenwich,E09000011,Male,Birth,75.6,75.2,76.1
+2006-08,Greater Manchester,E47000001,Male,Birth,75.7,75.6,75.9
+2006-08,England,E92000001,Male,Birth,77.8,77.7,77.8
+2007-09,Kingston upon Hull,E06000010,Male,Birth,74.9,74.5,75.4
+2007-09,Derby,E06000015,Male,Birth,77.0,76.6,77.5
+2007-09,Stoke-on-Trent,E06000021,Male,Birth,75.4,75.0,75.8
+2007-09,Plymouth,E06000026,Male,Birth,77.3,76.8,77.7
+2007-09,Portsmouth,E06000044,Male,Birth,77.1,76.6,77.7
+2007-09,Southampton,E06000045,Male,Birth,78.0,77.5,78.4
+2007-09,Manchester,E08000003,Male,Birth,73.7,73.3,74.0
+2007-09,Salford,E08000006,Male,Birth,74.6,74.2,75.1
+2007-09,Tameside,E08000008,Male,Birth,75.6,75.2,76.1
+2007-09,Knowsley,E08000011,Male,Birth,75.7,75.2,76.3
+2007-09,Liverpool,E08000012,Male,Birth,74.8,74.4,75.1
+2007-09,Wirral,E08000015,Male,Birth,76.5,76.1,76.9
+2007-09,Newcastle upon Tyne,E08000021,Male,Birth,75.9,75.4,76.3
+2007-09,Coventry,E08000026,Male,Birth,76.6,76.2,77.0
+2007-09,Wakefield,E08000036,Male,Birth,76.4,76.0,76.8
+2007-09,Greenwich,E09000011,Male,Birth,76.1,75.6,76.6
+2007-09,Greater Manchester,E47000001,Male,Birth,76.0,75.8,76.1
+2007-09,England,E92000001,Male,Birth,78.1,78.0,78.1
+2008-10,Kingston upon Hull,E06000010,Male,Birth,75.4,75.0,75.9
+2008-10,Derby,E06000015,Male,Birth,77.4,76.9,77.9
+2008-10,Stoke-on-Trent,E06000021,Male,Birth,76.1,75.7,76.5
+2008-10,Plymouth,E06000026,Male,Birth,77.7,77.2,78.1
+2008-10,Portsmouth,E06000044,Male,Birth,77.4,76.9,77.9
+2008-10,Southampton,E06000045,Male,Birth,78.1,77.6,78.6
+2008-10,Manchester,E08000003,Male,Birth,73.7,73.3,74.0
+2008-10,Salford,E08000006,Male,Birth,74.7,74.2,75.1
+2008-10,Tameside,E08000008,Male,Birth,75.6,75.1,76.1
+2008-10,Knowsley,E08000011,Male,Birth,76.1,75.5,76.7
+2008-10,Liverpool,E08000012,Male,Birth,75.2,74.8,75.5
+2008-10,Wirral,E08000015,Male,Birth,77.2,76.9,77.6
+2008-10,Newcastle upon Tyne,E08000021,Male,Birth,76.3,75.9,76.8
+2008-10,Coventry,E08000026,Male,Birth,77.0,76.6,77.4
+2008-10,Wakefield,E08000036,Male,Birth,76.8,76.4,77.2
+2008-10,Greenwich,E09000011,Male,Birth,77.0,76.5,77.5
+2008-10,Greater Manchester,E47000001,Male,Birth,76.3,76.1,76.4
+2008-10,England,E92000001,Male,Birth,78.4,78.3,78.4
+2009-11,Kingston upon Hull,E06000010,Male,Birth,75.9,75.4,76.3
+2009-11,Derby,E06000015,Male,Birth,78.1,77.6,78.5
+2009-11,Stoke-on-Trent,E06000021,Male,Birth,76.4,75.9,76.9
+2009-11,Plymouth,E06000026,Male,Birth,77.9,77.4,78.3
+2009-11,Portsmouth,E06000044,Male,Birth,77.6,77.1,78.1
+2009-11,Southampton,E06000045,Male,Birth,78.5,78.0,79.0
+2009-11,Manchester,E08000003,Male,Birth,74.0,73.6,74.3
+2009-11,Salford,E08000006,Male,Birth,75.5,75.0,75.9
+2009-11,Tameside,E08000008,Male,Birth,75.8,75.3,76.3
+2009-11,Knowsley,E08000011,Male,Birth,76.3,75.7,76.9
+2009-11,Liverpool,E08000012,Male,Birth,75.6,75.3,76.0
+2009-11,Wirral,E08000015,Male,Birth,77.5,77.1,77.9
+2009-11,Newcastle upon Tyne,E08000021,Male,Birth,77.2,76.8,77.6
+2009-11,Coventry,E08000026,Male,Birth,77.5,77.1,77.9
+2009-11,Wakefield,E08000036,Male,Birth,77.4,77.0,77.8
+2009-11,Greenwich,E09000011,Male,Birth,77.8,77.3,78.2
+2009-11,Greater Manchester,E47000001,Male,Birth,76.7,76.6,76.9
+2009-11,England,E92000001,Male,Birth,78.8,78.8,78.8
+2010-12,Kingston upon Hull,E06000010,Male,Birth,76.6,76.1,77.0
+2010-12,Derby,E06000015,Male,Birth,78.5,78.0,78.9
+2010-12,Stoke-on-Trent,E06000021,Male,Birth,76.6,76.1,77.0
+2010-12,Plymouth,E06000026,Male,Birth,78.2,77.8,78.6
+2010-12,Portsmouth,E06000044,Male,Birth,78.1,77.6,78.6
+2010-12,Southampton,E06000045,Male,Birth,78.4,77.9,78.9
+2010-12,Manchester,E08000003,Male,Birth,74.8,74.4,75.1
+2010-12,Salford,E08000006,Male,Birth,76.0,75.5,76.4
+2010-12,Tameside,E08000008,Male,Birth,76.3,75.8,76.7
+2010-12,Knowsley,E08000011,Male,Birth,76.6,75.9,77.2
+2010-12,Liverpool,E08000012,Male,Birth,76.0,75.6,76.3
+2010-12,Wirral,E08000015,Male,Birth,77.8,77.4,78.2
+2010-12,Newcastle upon Tyne,E08000021,Male,Birth,77.4,77.0,77.9
+2010-12,Coventry,E08000026,Male,Birth,77.9,77.5,78.4
+2010-12,Wakefield,E08000036,Male,Birth,77.7,77.3,78.1
+2010-12,Greenwich,E09000011,Male,Birth,78.4,77.9,78.9
+2010-12,Greater Manchester,E47000001,Male,Birth,77.2,77.0,77.3
+2010-12,England,E92000001,Male,Birth,79.1,79.1,79.1
+2011-13,Kingston upon Hull,E06000010,Male,Birth,76.6,76.1,77.0
+2011-13,Derby,E06000015,Male,Birth,78.5,78.0,78.9
+2011-13,Stoke-on-Trent,E06000021,Male,Birth,76.5,76.0,76.9
+2011-13,Plymouth,E06000026,Male,Birth,78.1,77.6,78.5
+2011-13,Portsmouth,E06000044,Male,Birth,78.1,77.6,78.6
+2011-13,Southampton,E06000045,Male,Birth,78.1,77.6,78.6
+2011-13,Manchester,E08000003,Male,Birth,75.5,75.1,75.8
+2011-13,Salford,E08000006,Male,Birth,76.6,76.1,77.0
+2011-13,Tameside,E08000008,Male,Birth,76.8,76.4,77.3
+2011-13,Knowsley,E08000011,Male,Birth,76.6,76.0,77.2
+2011-13,Liverpool,E08000012,Male,Birth,76.2,75.8,76.5
+2011-13,Wirral,E08000015,Male,Birth,77.7,77.3,78.1
+2011-13,Newcastle upon Tyne,E08000021,Male,Birth,78.0,77.6,78.5
+2011-13,Coventry,E08000026,Male,Birth,78.1,77.7,78.5
+2011-13,Wakefield,E08000036,Male,Birth,77.8,77.4,78.2
+2011-13,Greenwich,E09000011,Male,Birth,78.6,78.1,79.0
+2011-13,Greater Manchester,E47000001,Male,Birth,77.6,77.4,77.7
+2011-13,England,E92000001,Male,Birth,79.3,79.3,79.3
+2012-14,Kingston upon Hull,E06000010,Male,Birth,76.7,76.3,77.1
+2012-14,Derby,E06000015,Male,Birth,78.2,77.8,78.7
+2012-14,Stoke-on-Trent,E06000021,Male,Birth,76.5,76.1,76.9
+2012-14,Plymouth,E06000026,Male,Birth,78.3,77.9,78.8
+2012-14,Portsmouth,E06000044,Male,Birth,78.1,77.6,78.6
+2012-14,Southampton,E06000045,Male,Birth,78.1,77.6,78.5
+2012-14,Manchester,E08000003,Male,Birth,75.8,75.5,76.1
+2012-14,Salford,E08000006,Male,Birth,76.6,76.2,77.1
+2012-14,Tameside,E08000008,Male,Birth,77.2,76.8,77.7
+2012-14,Knowsley,E08000011,Male,Birth,76.8,76.2,77.4
+2012-14,Liverpool,E08000012,Male,Birth,76.3,75.9,76.6
+2012-14,Wirral,E08000015,Male,Birth,77.9,77.6,78.3
+2012-14,Newcastle upon Tyne,E08000021,Male,Birth,77.7,77.3,78.1
+2012-14,Coventry,E08000026,Male,Birth,78.4,78.0,78.8
+2012-14,Wakefield,E08000036,Male,Birth,78.1,77.8,78.5
+2012-14,Greenwich,E09000011,Male,Birth,78.8,78.4,79.3
+2012-14,Greater Manchester,E47000001,Male,Birth,77.7,77.6,77.8
+2012-14,England,E92000001,Male,Birth,79.4,79.4,79.4
+2013-15,Kingston upon Hull,E06000010,Male,Birth,76.6,76.2,77.1
+2013-15,Derby,E06000015,Male,Birth,78.1,77.7,78.5
+2013-15,Stoke-on-Trent,E06000021,Male,Birth,76.5,76.0,76.9
+2013-15,Plymouth,E06000026,Male,Birth,78.5,78.1,78.9
+2013-15,Portsmouth,E06000044,Male,Birth,77.7,77.2,78.2
+2013-15,Southampton,E06000045,Male,Birth,78.2,77.8,78.7
+2013-15,Manchester,E08000003,Male,Birth,75.7,75.4,76.0
+2013-15,Salford,E08000006,Male,Birth,76.7,76.2,77.1
+2013-15,Tameside,E08000008,Male,Birth,77.3,76.8,77.7
+2013-15,Knowsley,E08000011,Male,Birth,76.7,76.2,77.3
+2013-15,Liverpool,E08000012,Male,Birth,76.3,76.0,76.6
+2013-15,Wirral,E08000015,Male,Birth,77.9,77.5,78.3
+2013-15,Newcastle upon Tyne,E08000021,Male,Birth,77.7,77.3,78.1
+2013-15,Coventry,E08000026,Male,Birth,78.4,78.0,78.8
+2013-15,Wakefield,E08000036,Male,Birth,77.9,77.6,78.3
+2013-15,Greenwich,E09000011,Male,Birth,78.8,78.4,79.3
+2013-15,Greater Manchester,E47000001,Male,Birth,77.7,77.6,77.8
+2013-15,England,E92000001,Male,Birth,79.4,79.4,79.5
+2014-16,Kingston upon Hull,E06000010,Male,Birth,76.5,76.0,76.9
+2014-16,Derby,E06000015,Male,Birth,78.3,77.8,78.7
+2014-16,Stoke-on-Trent,E06000021,Male,Birth,76.4,76.0,76.9
+2014-16,Plymouth,E06000026,Male,Birth,78.8,78.4,79.3
+2014-16,Portsmouth,E06000044,Male,Birth,77.8,77.3,78.3
+2014-16,Southampton,E06000045,Male,Birth,78.5,78.1,79.0
+2014-16,Manchester,E08000003,Male,Birth,75.6,75.3,76.0
+2014-16,Salford,E08000006,Male,Birth,76.7,76.3,77.2
+2014-16,Tameside,E08000008,Male,Birth,77.6,77.1,78.0
+2014-16,Knowsley,E08000011,Male,Birth,76.7,76.1,77.2
+2014-16,Liverpool,E08000012,Male,Birth,76.3,76.0,76.7
+2014-16,Wirral,E08000015,Male,Birth,78.0,77.7,78.4
+2014-16,Newcastle upon Tyne,E08000021,Male,Birth,77.3,76.9,77.7
+2014-16,Coventry,E08000026,Male,Birth,78.5,78.1,78.9
+2014-16,Wakefield,E08000036,Male,Birth,77.9,77.5,78.3
+2014-16,Greenwich,E09000011,Male,Birth,79.1,78.6,79.5
+2014-16,Greater Manchester,E47000001,Male,Birth,77.7,77.6,77.9
+2014-16,England,E92000001,Male,Birth,79.5,79.5,79.5
+2015-17,Kingston upon Hull,E06000010,Male,Birth,76.1,75.7,76.6
+2015-17,Derby,E06000015,Male,Birth,78.6,78.1,79.0
+2015-17,Stoke-on-Trent,E06000021,Male,Birth,76.5,76.1,77.0
+2015-17,Plymouth,E06000026,Male,Birth,78.9,78.4,79.3
+2015-17,Portsmouth,E06000044,Male,Birth,78.0,77.5,78.5
+2015-17,Southampton,E06000045,Male,Birth,78.4,78.0,78.9
+2015-17,Manchester,E08000003,Male,Birth,75.9,75.5,76.2
+2015-17,Salford,E08000006,Male,Birth,76.7,76.3,77.2
+2015-17,Tameside,E08000008,Male,Birth,77.5,77.1,78.0
+2015-17,Knowsley,E08000011,Male,Birth,76.7,76.1,77.2
+2015-17,Liverpool,E08000012,Male,Birth,76.0,75.7,76.4
+2015-17,Wirral,E08000015,Male,Birth,78.2,77.8,78.6
+2015-17,Newcastle upon Tyne,E08000021,Male,Birth,77.9,77.5,78.3
+2015-17,Coventry,E08000026,Male,Birth,78.3,77.9,78.6
+2015-17,Wakefield,E08000036,Male,Birth,77.9,77.5,78.3
+2015-17,Greenwich,E09000011,Male,Birth,78.8,78.4,79.3
+2015-17,Greater Manchester,E47000001,Male,Birth,77.8,77.6,77.9
+2015-17,England,E92000001,Male,Birth,79.5,79.5,79.5
+2016-18,Kingston upon Hull,E06000010,Male,Birth,76.3,75.8,76.7
+2016-18,Derby,E06000015,Male,Birth,78.7,78.2,79.1
+2016-18,Stoke-on-Trent,E06000021,Male,Birth,76.4,76.0,76.9
+2016-18,Plymouth,E06000026,Male,Birth,78.8,78.4,79.3
+2016-18,Portsmouth,E06000044,Male,Birth,78.4,77.9,78.8
+2016-18,Southampton,E06000045,Male,Birth,78.2,77.8,78.7
+2016-18,Manchester,E08000003,Male,Birth,76.3,75.9,76.6
+2016-18,Salford,E08000006,Male,Birth,77.1,76.7,77.6
+2016-18,Tameside,E08000008,Male,Birth,77.6,77.2,78.0
+2016-18,Knowsley,E08000011,Male,Birth,76.6,76.0,77.2
+2016-18,Liverpool,E08000012,Male,Birth,76.2,75.8,76.5
+2016-18,Wirral,E08000015,Male,Birth,78.1,77.7,78.5
+2016-18,Newcastle upon Tyne,E08000021,Male,Birth,77.7,77.3,78.2
+2016-18,Coventry,E08000026,Male,Birth,78.5,78.1,78.8
+2016-18,Wakefield,E08000036,Male,Birth,78.2,77.8,78.6
+2016-18,Greenwich,E09000011,Male,Birth,79.1,78.6,79.6
+2016-18,Greater Manchester,E47000001,Male,Birth,77.9,77.8,78.1
+2016-18,England,E92000001,Male,Birth,79.5,79.5,79.6
+2017-19,Kingston upon Hull,E06000010,Male,Birth,76.2,75.7,76.6
+2017-19,Derby,E06000015,Male,Birth,78.7,78.3,79.1
+2017-19,Stoke-on-Trent,E06000021,Male,Birth,76.5,76.1,77.0
+2017-19,Plymouth,E06000026,Male,Birth,78.8,78.3,79.2
+2017-19,Portsmouth,E06000044,Male,Birth,78.3,77.8,78.8
+2017-19,Southampton,E06000045,Male,Birth,78.6,78.1,79.1
+2017-19,Manchester,E08000003,Male,Birth,76.6,76.3,76.9
+2017-19,Salford,E08000006,Male,Birth,77.5,77.1,78.0
+2017-19,Tameside,E08000008,Male,Birth,77.5,77.1,77.9
+2017-19,Knowsley,E08000011,Male,Birth,76.8,76.3,77.4
+2017-19,Liverpool,E08000012,Male,Birth,76.5,76.1,76.8
+2017-19,Wirral,E08000015,Male,Birth,78.4,78.0,78.8
+2017-19,Newcastle upon Tyne,E08000021,Male,Birth,77.8,77.4,78.2
+2017-19,Coventry,E08000026,Male,Birth,78.6,78.2,79.0
+2017-19,Wakefield,E08000036,Male,Birth,77.9,77.5,78.2
+2017-19,Greenwich,E09000011,Male,Birth,79.1,78.7,79.6
+2017-19,Greater Manchester,E47000001,Male,Birth,78.0,77.9,78.1
+2017-19,England,E92000001,Male,Birth,79.7,79.6,79.7
+2018-20,Kingston upon Hull,E06000010,Male,Birth,75.9,75.5,76.4
+2018-20,Derby,E06000015,Male,Birth,77.8,77.4,78.3
+2018-20,Stoke-on-Trent,E06000021,Male,Birth,75.9,75.4,76.3
+2018-20,Plymouth,E06000026,Male,Birth,78.6,78.2,79.0
+2018-20,Portsmouth,E06000044,Male,Birth,78.4,77.9,78.8
+2018-20,Southampton,E06000045,Male,Birth,78.4,78.0,78.9
+2018-20,Manchester,E08000003,Male,Birth,75.7,75.4,76.1
+2018-20,Salford,E08000006,Male,Birth,77.0,76.6,77.5
+2018-20,Tameside,E08000008,Male,Birth,76.9,76.5,77.3
+2018-20,Knowsley,E08000011,Male,Birth,76.3,75.8,76.9
+2018-20,Liverpool,E08000012,Male,Birth,76.0,75.7,76.3
+2018-20,Wirral,E08000015,Male,Birth,77.7,77.3,78.1
+2018-20,Newcastle upon Tyne,E08000021,Male,Birth,77.2,76.7,77.6
+2018-20,Coventry,E08000026,Male,Birth,77.8,77.5,78.2
+2018-20,Wakefield,E08000036,Male,Birth,77.2,76.8,77.6
+2018-20,Greenwich,E09000011,Male,Birth,78.6,78.2,79.1
+2018-20,Greater Manchester,E47000001,Male,Birth,77.5,77.4,77.6
+2018-20,England,E92000001,Male,Birth,79.3,79.3,79.3
+2019-21,Kingston upon Hull,E06000010,Male,Birth,75.2,74.8,75.6
+2019-21,Derby,E06000015,Male,Birth,77.2,76.8,77.7
+2019-21,Stoke-on-Trent,E06000021,Male,Birth,75.4,75.0,75.9
+2019-21,Plymouth,E06000026,Male,Birth,78.6,78.2,79.1
+2019-21,Portsmouth,E06000044,Male,Birth,77.6,77.1,78.1
+2019-21,Southampton,E06000045,Male,Birth,78.1,77.7,78.6
+2019-21,Manchester,E08000003,Male,Birth,75.1,74.8,75.4
+2019-21,Salford,E08000006,Male,Birth,76.4,76.0,76.9
+2019-21,Tameside,E08000008,Male,Birth,76.7,76.3,77.1
+2019-21,Knowsley,E08000011,Male,Birth,76.0,75.5,76.6
+2019-21,Liverpool,E08000012,Male,Birth,75.7,75.4,76.0
+2019-21,Wirral,E08000015,Male,Birth,77.3,76.9,77.7
+2019-21,Newcastle upon Tyne,E08000021,Male,Birth,77.2,76.8,77.6
+2019-21,Coventry,E08000026,Male,Birth,77.2,76.8,77.6
+2019-21,Wakefield,E08000036,Male,Birth,76.9,76.6,77.3
+2019-21,Greenwich,E09000011,Male,Birth,78.1,77.6,78.5
+2019-21,Greater Manchester,E47000001,Male,Birth,77.0,76.9,77.2
+2019-21,England,E92000001,Male,Birth,79.0,79.0,79.1
+2020-22,Kingston upon Hull,E06000010,Male,Birth,75.0,74.6,75.5
+2020-22,Derby,E06000015,Male,Birth,77.0,76.5,77.4
+2020-22,Stoke-on-Trent,E06000021,Male,Birth,75.6,75.1,76.0
+2020-22,Plymouth,E06000026,Male,Birth,78.4,78.0,78.9
+2020-22,Portsmouth,E06000044,Male,Birth,77.7,77.2,78.1
+2020-22,Southampton,E06000045,Male,Birth,77.8,77.4,78.2
+2020-22,Manchester,E08000003,Male,Birth,74.8,74.5,75.1
+2020-22,Salford,E08000006,Male,Birth,75.9,75.5,76.3
+2020-22,Tameside,E08000008,Male,Birth,76.3,75.8,76.7
+2020-22,Knowsley,E08000011,Male,Birth,75.9,75.3,76.4
+2020-22,Liverpool,E08000012,Male,Birth,75.3,75.0,75.6
+2020-22,Wirral,E08000015,Male,Birth,77.0,76.6,77.4
+2020-22,Newcastle upon Tyne,E08000021,Male,Birth,77.1,76.7,77.6
+2020-22,Coventry,E08000026,Male,Birth,76.8,76.4,77.2
+2020-22,Wakefield,E08000036,Male,Birth,77.0,76.6,77.3
+2020-22,Greenwich,E09000011,Male,Birth,78.2,77.7,78.6
+2020-22,Greater Manchester,E47000001,Male,Birth,76.7,76.6,76.9
+2020-22,England,E92000001,Male,Birth,78.9,78.8,78.9
+2021-23,Kingston upon Hull,E06000010,Male,Birth,75.3,74.9,75.7
+2021-23,Derby,E06000015,Male,Birth,77.7,77.3,78.1
+2021-23,Stoke-on-Trent,E06000021,Male,Birth,76.3,75.9,76.8
+2021-23,Plymouth,E06000026,Male,Birth,78.5,78.1,78.9
+2021-23,Portsmouth,E06000044,Male,Birth,77.6,77.1,78.0
+2021-23,Southampton,E06000045,Male,Birth,77.9,77.4,78.3
+2021-23,Manchester,E08000003,Male,Birth,75.3,74.9,75.6
+2021-23,Salford,E08000006,Male,Birth,76.3,75.9,76.7
+2021-23,Tameside,E08000008,Male,Birth,76.5,76.0,77.0
+2021-23,Knowsley,E08000011,Male,Birth,76.3,75.8,76.9
+2021-23,Liverpool,E08000012,Male,Birth,75.9,75.5,76.2
+2021-23,Wirral,E08000015,Male,Birth,77.5,77.1,77.9
+2021-23,Newcastle upon Tyne,E08000021,Male,Birth,77.4,77.0,77.8
+2021-23,Coventry,E08000026,Male,Birth,77.4,77.0,77.8
+2021-23,Wakefield,E08000036,Male,Birth,77.5,77.1,77.9
+2021-23,Greenwich,E09000011,Male,Birth,78.9,78.5,79.4
+2021-23,Greater Manchester,E47000001,Male,Birth,77.1,76.9,77.2
+2021-23,England,E92000001,Male,Birth,79.1,79.1,79.2
+2022-24,Kingston upon Hull,E06000010,Male,Birth,75.5,75.1,75.9
+2022-24,Derby,E06000015,Male,Birth,78.3,77.8,78.7
+2022-24,Stoke-on-Trent,E06000021,Male,Birth,77.1,76.7,77.5
+2022-24,Plymouth,E06000026,Male,Birth,78.7,78.3,79.1
+2022-24,Portsmouth,E06000044,Male,Birth,78.1,77.6,78.6
+2022-24,Southampton,E06000045,Male,Birth,78.0,77.6,78.5
+2022-24,Manchester,E08000003,Male,Birth,75.6,75.3,75.9
+2022-24,Salford,E08000006,Male,Birth,76.7,76.3,77.1
+2022-24,Tameside,E08000008,Male,Birth,76.9,76.4,77.3
+2022-24,Knowsley,E08000011,Male,Birth,77.2,76.6,77.7
+2022-24,Liverpool,E08000012,Male,Birth,76.2,75.8,76.5
+2022-24,Wirral,E08000015,Male,Birth,78.2,77.8,78.6
+2022-24,Newcastle upon Tyne,E08000021,Male,Birth,77.5,77.1,77.9
+2022-24,Coventry,E08000026,Male,Birth,77.4,77.0,77.8
+2022-24,Wakefield,E08000036,Male,Birth,77.7,77.3,78.0
+2022-24,Greenwich,E09000011,Male,Birth,79.5,79.1,80.0
+2022-24,Greater Manchester,E47000001,Male,Birth,77.5,77.3,77.6
+2022-24,England,E92000001,Male,Birth,79.5,79.5,79.5
+2023-25,Kingston upon Hull,E06000010,Male,Birth,75.6,75.1,76.0
+2023-25,Derby,E06000015,Male,Birth,78.5,78.0,78.9
+2023-25,Stoke-on-Trent,E06000021,Male,Birth,77.2,76.8,77.6
+2023-25,Plymouth,E06000026,Male,Birth,78.6,78.2,79.0
+2023-25,Portsmouth,E06000044,Male,Birth,78.0,77.6,78.5
+2023-25,Southampton,E06000045,Male,Birth,77.9,77.4,78.3
+2023-25,Manchester,E08000003,Male,Birth,76.0,75.7,76.4
+2023-25,Salford,E08000006,Male,Birth,77.0,76.6,77.4
+2023-25,Tameside,E08000008,Male,Birth,77.2,76.8,77.7
+2023-25,Knowsley,E08000011,Male,Birth,77.5,77.0,78.1
+2023-25,Liverpool,E08000012,Male,Birth,76.7,76.4,77.0
+2023-25,Wirral,E08000015,Male,Birth,78.4,78.0,78.8
+2023-25,Newcastle upon Tyne,E08000021,Male,Birth,77.7,77.3,78.1
+2023-25,Coventry,E08000026,Male,Birth,77.6,77.2,78.0
+2023-25,Wakefield,E08000036,Male,Birth,77.8,77.4,78.2
+2023-25,Greenwich,E09000011,Male,Birth,79.7,79.2,80.1
+2023-25,Greater Manchester,E47000001,Male,Birth,77.9,77.7,78.0
+2023-25,England,E92000001,Male,Birth,79.7,79.7,79.7
+2001-03,Kingston upon Hull,E06000010,Male,Age 65,15.2,14.9,15.5
+2001-03,Derby,E06000015,Male,Age 65,16.2,15.9,16.5
+2001-03,Stoke-on-Trent,E06000021,Male,Age 65,14.7,14.4,15.0
+2001-03,Plymouth,E06000026,Male,Age 65,15.9,15.6,16.2
+2001-03,Portsmouth,E06000044,Male,Age 65,16.0,15.6,16.3
+2001-03,Southampton,E06000045,Male,Age 65,16.2,15.9,16.5
+2001-03,Manchester,E08000003,Male,Age 65,14.2,14.0,14.5
+2001-03,Salford,E08000006,Male,Age 65,14.4,14.1,14.7
+2001-03,Tameside,E08000008,Male,Age 65,14.8,14.5,15.1
+2001-03,Knowsley,E08000011,Male,Age 65,14.7,14.3,15.1
+2001-03,Liverpool,E08000012,Male,Age 65,14.3,14.1,14.5
+2001-03,Wirral,E08000015,Male,Age 65,15.9,15.7,16.2
+2001-03,Newcastle upon Tyne,E08000021,Male,Age 65,15.3,15.0,15.6
+2001-03,Coventry,E08000026,Male,Age 65,15.9,15.6,16.1
+2001-03,Wakefield,E08000036,Male,Age 65,15.3,15.1,15.6
+2001-03,Greenwich,E09000011,Male,Age 65,15.3,14.9,15.6
+2001-03,Greater Manchester,E47000001,Male,Age 65,15.1,15.1,15.2
+2001-03,England,E92000001,Male,Age 65,16.3,16.3,16.3
+2002-04,Kingston upon Hull,E06000010,Male,Age 65,15.4,15.1,15.7
+2002-04,Derby,E06000015,Male,Age 65,16.4,16.0,16.7
+2002-04,Stoke-on-Trent,E06000021,Male,Age 65,14.8,14.5,15.0
+2002-04,Plymouth,E06000026,Male,Age 65,16.1,15.8,16.4
+2002-04,Portsmouth,E06000044,Male,Age 65,16.1,15.7,16.4
+2002-04,Southampton,E06000045,Male,Age 65,16.2,15.9,16.6
+2002-04,Manchester,E08000003,Male,Age 65,14.6,14.3,14.8
+2002-04,Salford,E08000006,Male,Age 65,14.5,14.2,14.8
+2002-04,Tameside,E08000008,Male,Age 65,15.0,14.7,15.3
+2002-04,Knowsley,E08000011,Male,Age 65,14.9,14.6,15.3
+2002-04,Liverpool,E08000012,Male,Age 65,14.5,14.3,14.7
+2002-04,Wirral,E08000015,Male,Age 65,16.2,15.9,16.4
+2002-04,Newcastle upon Tyne,E08000021,Male,Age 65,15.5,15.2,15.8
+2002-04,Coventry,E08000026,Male,Age 65,15.8,15.6,16.1
+2002-04,Wakefield,E08000036,Male,Age 65,15.6,15.3,15.8
+2002-04,Greenwich,E09000011,Male,Age 65,15.3,14.9,15.6
+2002-04,Greater Manchester,E47000001,Male,Age 65,15.3,15.2,15.4
+2002-04,England,E92000001,Male,Age 65,16.5,16.5,16.5
+2003-05,Kingston upon Hull,E06000010,Male,Age 65,15.5,15.2,15.8
+2003-05,Derby,E06000015,Male,Age 65,16.7,16.4,17.0
+2003-05,Stoke-on-Trent,E06000021,Male,Age 65,15.1,14.8,15.4
+2003-05,Plymouth,E06000026,Male,Age 65,16.2,15.9,16.5
+2003-05,Portsmouth,E06000044,Male,Age 65,16.3,16.0,16.7
+2003-05,Southampton,E06000045,Male,Age 65,16.5,16.2,16.9
+2003-05,Manchester,E08000003,Male,Age 65,14.8,14.6,15.1
+2003-05,Salford,E08000006,Male,Age 65,14.8,14.5,15.1
+2003-05,Tameside,E08000008,Male,Age 65,15.2,14.9,15.6
+2003-05,Knowsley,E08000011,Male,Age 65,14.9,14.6,15.3
+2003-05,Liverpool,E08000012,Male,Age 65,14.9,14.7,15.1
+2003-05,Wirral,E08000015,Male,Age 65,16.4,16.2,16.7
+2003-05,Newcastle upon Tyne,E08000021,Male,Age 65,15.7,15.4,16.0
+2003-05,Coventry,E08000026,Male,Age 65,16.0,15.8,16.3
+2003-05,Wakefield,E08000036,Male,Age 65,15.9,15.6,16.2
+2003-05,Greenwich,E09000011,Male,Age 65,15.2,14.9,15.6
+2003-05,Greater Manchester,E47000001,Male,Age 65,15.6,15.5,15.6
+2003-05,England,E92000001,Male,Age 65,16.8,16.7,16.8
+2004-06,Kingston upon Hull,E06000010,Male,Age 65,15.7,15.4,16.0
+2004-06,Derby,E06000015,Male,Age 65,16.8,16.5,17.1
+2004-06,Stoke-on-Trent,E06000021,Male,Age 65,15.5,15.2,15.8
+2004-06,Plymouth,E06000026,Male,Age 65,16.6,16.3,16.9
+2004-06,Portsmouth,E06000044,Male,Age 65,16.5,16.1,16.9
+2004-06,Southampton,E06000045,Male,Age 65,16.8,16.5,17.2
+2004-06,Manchester,E08000003,Male,Age 65,15.0,14.7,15.2
+2004-06,Salford,E08000006,Male,Age 65,15.4,15.1,15.7
+2004-06,Tameside,E08000008,Male,Age 65,15.5,15.2,15.8
+2004-06,Knowsley,E08000011,Male,Age 65,15.2,14.8,15.5
+2004-06,Liverpool,E08000012,Male,Age 65,15.3,15.1,15.5
+2004-06,Wirral,E08000015,Male,Age 65,16.5,16.3,16.8
+2004-06,Newcastle upon Tyne,E08000021,Male,Age 65,15.9,15.6,16.2
+2004-06,Coventry,E08000026,Male,Age 65,16.4,16.1,16.7
+2004-06,Wakefield,E08000036,Male,Age 65,16.1,15.8,16.3
+2004-06,Greenwich,E09000011,Male,Age 65,15.6,15.3,16.0
+2004-06,Greater Manchester,E47000001,Male,Age 65,15.9,15.8,15.9
+2004-06,England,E92000001,Male,Age 65,17.1,17.1,17.1
+2005-07,Kingston upon Hull,E06000010,Male,Age 65,15.8,15.5,16.1
+2005-07,Derby,E06000015,Male,Age 65,16.8,16.5,17.1
+2005-07,Stoke-on-Trent,E06000021,Male,Age 65,15.6,15.3,15.9
+2005-07,Plymouth,E06000026,Male,Age 65,17.0,16.7,17.3
+2005-07,Portsmouth,E06000044,Male,Age 65,16.8,16.4,17.2
+2005-07,Southampton,E06000045,Male,Age 65,17.1,16.7,17.5
+2005-07,Manchester,E08000003,Male,Age 65,15.0,14.8,15.3
+2005-07,Salford,E08000006,Male,Age 65,15.6,15.3,15.9
+2005-07,Tameside,E08000008,Male,Age 65,15.7,15.4,16.0
+2005-07,Knowsley,E08000011,Male,Age 65,15.5,15.1,15.9
+2005-07,Liverpool,E08000012,Male,Age 65,15.5,15.3,15.7
+2005-07,Wirral,E08000015,Male,Age 65,16.6,16.4,16.9
+2005-07,Newcastle upon Tyne,E08000021,Male,Age 65,15.9,15.6,16.2
+2005-07,Coventry,E08000026,Male,Age 65,16.7,16.4,17.0
+2005-07,Wakefield,E08000036,Male,Age 65,16.4,16.1,16.6
+2005-07,Greenwich,E09000011,Male,Age 65,15.9,15.5,16.2
+2005-07,Greater Manchester,E47000001,Male,Age 65,16.0,16.0,16.1
+2005-07,England,E92000001,Male,Age 65,17.3,17.3,17.3
+2006-08,Kingston upon Hull,E06000010,Male,Age 65,15.9,15.6,16.2
+2006-08,Derby,E06000015,Male,Age 65,16.9,16.6,17.2
+2006-08,Stoke-on-Trent,E06000021,Male,Age 65,15.9,15.6,16.1
+2006-08,Plymouth,E06000026,Male,Age 65,17.4,17.1,17.7
+2006-08,Portsmouth,E06000044,Male,Age 65,16.9,16.5,17.3
+2006-08,Southampton,E06000045,Male,Age 65,17.1,16.7,17.5
+2006-08,Manchester,E08000003,Male,Age 65,15.2,14.9,15.5
+2006-08,Salford,E08000006,Male,Age 65,15.8,15.5,16.1
+2006-08,Tameside,E08000008,Male,Age 65,15.9,15.6,16.2
+2006-08,Knowsley,E08000011,Male,Age 65,15.8,15.4,16.2
+2006-08,Liverpool,E08000012,Male,Age 65,15.5,15.3,15.7
+2006-08,Wirral,E08000015,Male,Age 65,16.7,16.4,16.9
+2006-08,Newcastle upon Tyne,E08000021,Male,Age 65,16.0,15.7,16.3
+2006-08,Coventry,E08000026,Male,Age 65,17.0,16.7,17.3
+2006-08,Wakefield,E08000036,Male,Age 65,16.5,16.3,16.8
+2006-08,Greenwich,E09000011,Male,Age 65,16.3,15.9,16.6
+2006-08,Greater Manchester,E47000001,Male,Age 65,16.3,16.2,16.4
+2006-08,England,E92000001,Male,Age 65,17.5,17.5,17.5
+2007-09,Kingston upon Hull,E06000010,Male,Age 65,16.0,15.6,16.3
+2007-09,Derby,E06000015,Male,Age 65,17.2,16.9,17.5
+2007-09,Stoke-on-Trent,E06000021,Male,Age 65,16.0,15.7,16.3
+2007-09,Plymouth,E06000026,Male,Age 65,17.5,17.2,17.8
+2007-09,Portsmouth,E06000044,Male,Age 65,17.3,16.9,17.7
+2007-09,Southampton,E06000045,Male,Age 65,17.5,17.1,17.9
+2007-09,Manchester,E08000003,Male,Age 65,15.3,15.0,15.6
+2007-09,Salford,E08000006,Male,Age 65,15.6,15.3,15.9
+2007-09,Tameside,E08000008,Male,Age 65,16.1,15.8,16.4
+2007-09,Knowsley,E08000011,Male,Age 65,16.1,15.7,16.5
+2007-09,Liverpool,E08000012,Male,Age 65,15.7,15.5,15.9
+2007-09,Wirral,E08000015,Male,Age 65,16.9,16.6,17.1
+2007-09,Newcastle upon Tyne,E08000021,Male,Age 65,16.2,15.9,16.5
+2007-09,Coventry,E08000026,Male,Age 65,17.3,17.0,17.6
+2007-09,Wakefield,E08000036,Male,Age 65,16.8,16.5,17.0
+2007-09,Greenwich,E09000011,Male,Age 65,16.5,16.1,16.8
+2007-09,Greater Manchester,E47000001,Male,Age 65,16.5,16.4,16.6
+2007-09,England,E92000001,Male,Age 65,17.7,17.7,17.8
+2008-10,Kingston upon Hull,E06000010,Male,Age 65,16.3,16.0,16.6
+2008-10,Derby,E06000015,Male,Age 65,17.4,17.1,17.8
+2008-10,Stoke-on-Trent,E06000021,Male,Age 65,16.6,16.3,16.9
+2008-10,Plymouth,E06000026,Male,Age 65,17.6,17.3,17.9
+2008-10,Portsmouth,E06000044,Male,Age 65,17.5,17.1,17.9
+2008-10,Southampton,E06000045,Male,Age 65,17.8,17.4,18.1
+2008-10,Manchester,E08000003,Male,Age 65,15.4,15.1,15.6
+2008-10,Salford,E08000006,Male,Age 65,15.6,15.3,15.9
+2008-10,Tameside,E08000008,Male,Age 65,16.4,16.1,16.7
+2008-10,Knowsley,E08000011,Male,Age 65,16.4,16.0,16.8
+2008-10,Liverpool,E08000012,Male,Age 65,15.9,15.6,16.1
+2008-10,Wirral,E08000015,Male,Age 65,17.4,17.1,17.6
+2008-10,Newcastle upon Tyne,E08000021,Male,Age 65,16.6,16.3,16.9
+2008-10,Coventry,E08000026,Male,Age 65,17.6,17.3,17.9
+2008-10,Wakefield,E08000036,Male,Age 65,17.0,16.7,17.3
+2008-10,Greenwich,E09000011,Male,Age 65,16.9,16.6,17.3
+2008-10,Greater Manchester,E47000001,Male,Age 65,16.7,16.6,16.8
+2008-10,England,E92000001,Male,Age 65,18.0,17.9,18.0
+2009-11,Kingston upon Hull,E06000010,Male,Age 65,16.4,16.1,16.8
+2009-11,Derby,E06000015,Male,Age 65,18.0,17.7,18.3
+2009-11,Stoke-on-Trent,E06000021,Male,Age 65,16.9,16.6,17.2
+2009-11,Plymouth,E06000026,Male,Age 65,17.7,17.4,18.0
+2009-11,Portsmouth,E06000044,Male,Age 65,17.4,17.0,17.8
+2009-11,Southampton,E06000045,Male,Age 65,18.3,17.9,18.7
+2009-11,Manchester,E08000003,Male,Age 65,15.4,15.1,15.6
+2009-11,Salford,E08000006,Male,Age 65,16.1,15.8,16.4
+2009-11,Tameside,E08000008,Male,Age 65,16.7,16.4,17.0
+2009-11,Knowsley,E08000011,Male,Age 65,16.7,16.3,17.1
+2009-11,Liverpool,E08000012,Male,Age 65,16.3,16.0,16.5
+2009-11,Wirral,E08000015,Male,Age 65,17.7,17.5,18.0
+2009-11,Newcastle upon Tyne,E08000021,Male,Age 65,17.0,16.7,17.3
+2009-11,Coventry,E08000026,Male,Age 65,17.9,17.6,18.2
+2009-11,Wakefield,E08000036,Male,Age 65,17.3,17.1,17.6
+2009-11,Greenwich,E09000011,Male,Age 65,17.3,16.9,17.7
+2009-11,Greater Manchester,E47000001,Male,Age 65,17.0,16.9,17.1
+2009-11,England,E92000001,Male,Age 65,18.2,18.2,18.3
+2010-12,Kingston upon Hull,E06000010,Male,Age 65,16.8,16.4,17.1
+2010-12,Derby,E06000015,Male,Age 65,18.2,17.8,18.5
+2010-12,Stoke-on-Trent,E06000021,Male,Age 65,17.0,16.7,17.3
+2010-12,Plymouth,E06000026,Male,Age 65,18.0,17.7,18.3
+2010-12,Portsmouth,E06000044,Male,Age 65,17.5,17.2,17.9
+2010-12,Southampton,E06000045,Male,Age 65,18.1,17.7,18.5
+2010-12,Manchester,E08000003,Male,Age 65,15.7,15.4,15.9
+2010-12,Salford,E08000006,Male,Age 65,16.6,16.3,16.9
+2010-12,Tameside,E08000008,Male,Age 65,16.9,16.6,17.2
+2010-12,Knowsley,E08000011,Male,Age 65,17.1,16.7,17.6
+2010-12,Liverpool,E08000012,Male,Age 65,16.5,16.3,16.7
+2010-12,Wirral,E08000015,Male,Age 65,17.9,17.6,18.1
+2010-12,Newcastle upon Tyne,E08000021,Male,Age 65,17.2,16.9,17.5
+2010-12,Coventry,E08000026,Male,Age 65,18.1,17.8,18.4
+2010-12,Wakefield,E08000036,Male,Age 65,17.5,17.3,17.8
+2010-12,Greenwich,E09000011,Male,Age 65,17.5,17.1,17.9
+2010-12,Greater Manchester,E47000001,Male,Age 65,17.3,17.2,17.4
+2010-12,England,E92000001,Male,Age 65,18.4,18.4,18.4
+2011-13,Kingston upon Hull,E06000010,Male,Age 65,16.8,16.5,17.1
+2011-13,Derby,E06000015,Male,Age 65,18.2,17.9,18.5
+2011-13,Stoke-on-Trent,E06000021,Male,Age 65,16.9,16.6,17.2
+2011-13,Plymouth,E06000026,Male,Age 65,18.1,17.8,18.4
+2011-13,Portsmouth,E06000044,Male,Age 65,17.7,17.3,18.0
+2011-13,Southampton,E06000045,Male,Age 65,17.9,17.5,18.2
+2011-13,Manchester,E08000003,Male,Age 65,15.9,15.6,16.2
+2011-13,Salford,E08000006,Male,Age 65,17.1,16.7,17.4
+2011-13,Tameside,E08000008,Male,Age 65,17.0,16.7,17.3
+2011-13,Knowsley,E08000011,Male,Age 65,17.1,16.7,17.5
+2011-13,Liverpool,E08000012,Male,Age 65,16.8,16.6,17.1
+2011-13,Wirral,E08000015,Male,Age 65,17.8,17.6,18.1
+2011-13,Newcastle upon Tyne,E08000021,Male,Age 65,17.7,17.4,18.0
+2011-13,Coventry,E08000026,Male,Age 65,18.0,17.7,18.3
+2011-13,Wakefield,E08000036,Male,Age 65,17.6,17.3,17.8
+2011-13,Greenwich,E09000011,Male,Age 65,17.5,17.2,17.9
+2011-13,Greater Manchester,E47000001,Male,Age 65,17.5,17.4,17.6
+2011-13,England,E92000001,Male,Age 65,18.5,18.5,18.5
+2012-14,Kingston upon Hull,E06000010,Male,Age 65,16.8,16.5,17.1
+2012-14,Derby,E06000015,Male,Age 65,18.0,17.7,18.3
+2012-14,Stoke-on-Trent,E06000021,Male,Age 65,16.9,16.6,17.1
+2012-14,Plymouth,E06000026,Male,Age 65,18.3,18.0,18.6
+2012-14,Portsmouth,E06000044,Male,Age 65,17.7,17.3,18.1
+2012-14,Southampton,E06000045,Male,Age 65,17.6,17.2,17.9
+2012-14,Manchester,E08000003,Male,Age 65,15.9,15.6,16.1
+2012-14,Salford,E08000006,Male,Age 65,17.1,16.8,17.4
+2012-14,Tameside,E08000008,Male,Age 65,17.2,16.9,17.5
+2012-14,Knowsley,E08000011,Male,Age 65,17.1,16.7,17.5
+2012-14,Liverpool,E08000012,Male,Age 65,16.9,16.6,17.1
+2012-14,Wirral,E08000015,Male,Age 65,17.9,17.6,18.1
+2012-14,Newcastle upon Tyne,E08000021,Male,Age 65,17.6,17.3,18.0
+2012-14,Coventry,E08000026,Male,Age 65,18.2,17.9,18.5
+2012-14,Wakefield,E08000036,Male,Age 65,17.6,17.4,17.9
+2012-14,Greenwich,E09000011,Male,Age 65,17.7,17.3,18.1
+2012-14,Greater Manchester,E47000001,Male,Age 65,17.5,17.4,17.6
+2012-14,England,E92000001,Male,Age 65,18.6,18.6,18.6
+2013-15,Kingston upon Hull,E06000010,Male,Age 65,16.7,16.4,17.0
+2013-15,Derby,E06000015,Male,Age 65,17.9,17.6,18.2
+2013-15,Stoke-on-Trent,E06000021,Male,Age 65,16.9,16.6,17.2
+2013-15,Plymouth,E06000026,Male,Age 65,18.4,18.1,18.7
+2013-15,Portsmouth,E06000044,Male,Age 65,17.5,17.1,17.9
+2013-15,Southampton,E06000045,Male,Age 65,17.9,17.5,18.2
+2013-15,Manchester,E08000003,Male,Age 65,15.9,15.6,16.1
+2013-15,Salford,E08000006,Male,Age 65,17.1,16.8,17.4
+2013-15,Tameside,E08000008,Male,Age 65,17.2,16.9,17.4
+2013-15,Knowsley,E08000011,Male,Age 65,16.8,16.4,17.2
+2013-15,Liverpool,E08000012,Male,Age 65,16.8,16.6,17.0
+2013-15,Wirral,E08000015,Male,Age 65,17.9,17.7,18.1
+2013-15,Newcastle upon Tyne,E08000021,Male,Age 65,17.6,17.3,17.9
+2013-15,Coventry,E08000026,Male,Age 65,18.2,17.9,18.5
+2013-15,Wakefield,E08000036,Male,Age 65,17.6,17.3,17.8
+2013-15,Greenwich,E09000011,Male,Age 65,17.8,17.5,18.2
+2013-15,Greater Manchester,E47000001,Male,Age 65,17.5,17.4,17.6
+2013-15,England,E92000001,Male,Age 65,18.6,18.6,18.7
+2014-16,Kingston upon Hull,E06000010,Male,Age 65,16.6,16.3,16.9
+2014-16,Derby,E06000015,Male,Age 65,18.1,17.8,18.4
+2014-16,Stoke-on-Trent,E06000021,Male,Age 65,17.0,16.7,17.3
+2014-16,Plymouth,E06000026,Male,Age 65,18.6,18.3,18.9
+2014-16,Portsmouth,E06000044,Male,Age 65,17.3,17.0,17.7
+2014-16,Southampton,E06000045,Male,Age 65,17.9,17.5,18.2
+2014-16,Manchester,E08000003,Male,Age 65,15.9,15.6,16.1
+2014-16,Salford,E08000006,Male,Age 65,17.2,16.8,17.5
+2014-16,Tameside,E08000008,Male,Age 65,17.2,16.9,17.5
+2014-16,Knowsley,E08000011,Male,Age 65,16.7,16.3,17.1
+2014-16,Liverpool,E08000012,Male,Age 65,16.9,16.7,17.1
+2014-16,Wirral,E08000015,Male,Age 65,18.0,17.8,18.2
+2014-16,Newcastle upon Tyne,E08000021,Male,Age 65,17.3,17.0,17.6
+2014-16,Coventry,E08000026,Male,Age 65,18.3,18.0,18.6
+2014-16,Wakefield,E08000036,Male,Age 65,17.7,17.4,17.9
+2014-16,Greenwich,E09000011,Male,Age 65,18.0,17.7,18.4
+2014-16,Greater Manchester,E47000001,Male,Age 65,17.5,17.4,17.6
+2014-16,England,E92000001,Male,Age 65,18.7,18.7,18.7
+2015-17,Kingston upon Hull,E06000010,Male,Age 65,16.5,16.2,16.8
+2015-17,Derby,E06000015,Male,Age 65,18.1,17.8,18.4
+2015-17,Stoke-on-Trent,E06000021,Male,Age 65,17.1,16.9,17.4
+2015-17,Plymouth,E06000026,Male,Age 65,18.5,18.2,18.8
+2015-17,Portsmouth,E06000044,Male,Age 65,17.5,17.1,17.8
+2015-17,Southampton,E06000045,Male,Age 65,17.9,17.6,18.3
+2015-17,Manchester,E08000003,Male,Age 65,16.1,15.9,16.4
+2015-17,Salford,E08000006,Male,Age 65,17.2,16.9,17.5
+2015-17,Tameside,E08000008,Male,Age 65,17.0,16.7,17.3
+2015-17,Knowsley,E08000011,Male,Age 65,16.6,16.3,17.0
+2015-17,Liverpool,E08000012,Male,Age 65,16.8,16.6,17.0
+2015-17,Wirral,E08000015,Male,Age 65,18.0,17.8,18.3
+2015-17,Newcastle upon Tyne,E08000021,Male,Age 65,17.7,17.4,18.0
+2015-17,Coventry,E08000026,Male,Age 65,17.9,17.7,18.2
+2015-17,Wakefield,E08000036,Male,Age 65,17.8,17.5,18.0
+2015-17,Greenwich,E09000011,Male,Age 65,18.1,17.8,18.5
+2015-17,Greater Manchester,E47000001,Male,Age 65,17.6,17.5,17.7
+2015-17,England,E92000001,Male,Age 65,18.7,18.7,18.7
+2016-18,Kingston upon Hull,E06000010,Male,Age 65,16.6,16.3,16.8
+2016-18,Derby,E06000015,Male,Age 65,18.2,17.9,18.5
+2016-18,Stoke-on-Trent,E06000021,Male,Age 65,17.1,16.8,17.3
+2016-18,Plymouth,E06000026,Male,Age 65,18.4,18.1,18.7
+2016-18,Portsmouth,E06000044,Male,Age 65,17.6,17.3,18.0
+2016-18,Southampton,E06000045,Male,Age 65,17.7,17.3,18.0
+2016-18,Manchester,E08000003,Male,Age 65,16.4,16.1,16.6
+2016-18,Salford,E08000006,Male,Age 65,17.4,17.1,17.7
+2016-18,Tameside,E08000008,Male,Age 65,17.0,16.7,17.3
+2016-18,Knowsley,E08000011,Male,Age 65,16.9,16.6,17.3
+2016-18,Liverpool,E08000012,Male,Age 65,16.8,16.6,17.0
+2016-18,Wirral,E08000015,Male,Age 65,18.0,17.7,18.2
+2016-18,Newcastle upon Tyne,E08000021,Male,Age 65,17.8,17.5,18.1
+2016-18,Coventry,E08000026,Male,Age 65,18.0,17.7,18.2
+2016-18,Wakefield,E08000036,Male,Age 65,18.0,17.7,18.2
+2016-18,Greenwich,E09000011,Male,Age 65,18.4,18.0,18.8
+2016-18,Greater Manchester,E47000001,Male,Age 65,17.8,17.7,17.8
+2016-18,England,E92000001,Male,Age 65,18.8,18.7,18.8
+2017-19,Kingston upon Hull,E06000010,Male,Age 65,16.6,16.3,16.8
+2017-19,Derby,E06000015,Male,Age 65,18.4,18.1,18.7
+2017-19,Stoke-on-Trent,E06000021,Male,Age 65,17.3,17.0,17.5
+2017-19,Plymouth,E06000026,Male,Age 65,18.3,18.0,18.5
+2017-19,Portsmouth,E06000044,Male,Age 65,17.8,17.4,18.2
+2017-19,Southampton,E06000045,Male,Age 65,18.2,17.9,18.5
+2017-19,Manchester,E08000003,Male,Age 65,16.7,16.4,16.9
+2017-19,Salford,E08000006,Male,Age 65,17.5,17.2,17.8
+2017-19,Tameside,E08000008,Male,Age 65,17.0,16.8,17.3
+2017-19,Knowsley,E08000011,Male,Age 65,17.1,16.8,17.5
+2017-19,Liverpool,E08000012,Male,Age 65,16.9,16.7,17.1
+2017-19,Wirral,E08000015,Male,Age 65,18.1,17.8,18.3
+2017-19,Newcastle upon Tyne,E08000021,Male,Age 65,18.0,17.7,18.3
+2017-19,Coventry,E08000026,Male,Age 65,18.2,17.9,18.4
+2017-19,Wakefield,E08000036,Male,Age 65,17.9,17.7,18.2
+2017-19,Greenwich,E09000011,Male,Age 65,18.3,17.9,18.7
+2017-19,Greater Manchester,E47000001,Male,Age 65,17.9,17.8,18.0
+2017-19,England,E92000001,Male,Age 65,18.9,18.9,18.9
+2018-20,Kingston upon Hull,E06000010,Male,Age 65,16.4,16.1,16.6
+2018-20,Derby,E06000015,Male,Age 65,18.0,17.7,18.3
+2018-20,Stoke-on-Trent,E06000021,Male,Age 65,16.8,16.5,17.0
+2018-20,Plymouth,E06000026,Male,Age 65,18.3,18.0,18.5
+2018-20,Portsmouth,E06000044,Male,Age 65,17.5,17.2,17.9
+2018-20,Southampton,E06000045,Male,Age 65,18.0,17.6,18.3
+2018-20,Manchester,E08000003,Male,Age 65,16.1,15.8,16.3
+2018-20,Salford,E08000006,Male,Age 65,16.9,16.6,17.2
+2018-20,Tameside,E08000008,Male,Age 65,16.8,16.5,17.0
+2018-20,Knowsley,E08000011,Male,Age 65,16.9,16.6,17.3
+2018-20,Liverpool,E08000012,Male,Age 65,16.4,16.2,16.6
+2018-20,Wirral,E08000015,Male,Age 65,17.8,17.6,18.0
+2018-20,Newcastle upon Tyne,E08000021,Male,Age 65,17.3,17.0,17.6
+2018-20,Coventry,E08000026,Male,Age 65,17.8,17.6,18.1
+2018-20,Wakefield,E08000036,Male,Age 65,17.4,17.2,17.6
+2018-20,Greenwich,E09000011,Male,Age 65,17.9,17.5,18.3
+2018-20,Greater Manchester,E47000001,Male,Age 65,17.4,17.3,17.5
+2018-20,England,E92000001,Male,Age 65,18.6,18.6,18.6
+2019-21,Kingston upon Hull,E06000010,Male,Age 65,16.2,15.9,16.5
+2019-21,Derby,E06000015,Male,Age 65,17.8,17.5,18.1
+2019-21,Stoke-on-Trent,E06000021,Male,Age 65,16.8,16.6,17.1
+2019-21,Plymouth,E06000026,Male,Age 65,18.3,18.0,18.6
+2019-21,Portsmouth,E06000044,Male,Age 65,17.1,16.8,17.4
+2019-21,Southampton,E06000045,Male,Age 65,17.8,17.5,18.1
+2019-21,Manchester,E08000003,Male,Age 65,15.9,15.6,16.1
+2019-21,Salford,E08000006,Male,Age 65,16.7,16.4,17.0
+2019-21,Tameside,E08000008,Male,Age 65,16.7,16.5,17.0
+2019-21,Knowsley,E08000011,Male,Age 65,16.6,16.3,17.0
+2019-21,Liverpool,E08000012,Male,Age 65,16.4,16.2,16.6
+2019-21,Wirral,E08000015,Male,Age 65,17.7,17.5,18.0
+2019-21,Newcastle upon Tyne,E08000021,Male,Age 65,17.2,17.0,17.5
+2019-21,Coventry,E08000026,Male,Age 65,17.7,17.4,18.0
+2019-21,Wakefield,E08000036,Male,Age 65,17.4,17.2,17.6
+2019-21,Greenwich,E09000011,Male,Age 65,17.5,17.1,17.9
+2019-21,Greater Manchester,E47000001,Male,Age 65,17.3,17.2,17.4
+2019-21,England,E92000001,Male,Age 65,18.5,18.4,18.5
+2020-22,Kingston upon Hull,E06000010,Male,Age 65,16.3,16.1,16.6
+2020-22,Derby,E06000015,Male,Age 65,17.5,17.3,17.8
+2020-22,Stoke-on-Trent,E06000021,Male,Age 65,16.9,16.7,17.2
+2020-22,Plymouth,E06000026,Male,Age 65,18.3,18.0,18.5
+2020-22,Portsmouth,E06000044,Male,Age 65,17.2,16.8,17.5
+2020-22,Southampton,E06000045,Male,Age 65,17.4,17.1,17.7
+2020-22,Manchester,E08000003,Male,Age 65,15.8,15.5,16.0
+2020-22,Salford,E08000006,Male,Age 65,16.5,16.2,16.8
+2020-22,Tameside,E08000008,Male,Age 65,16.7,16.4,17.0
+2020-22,Knowsley,E08000011,Male,Age 65,16.7,16.4,17.1
+2020-22,Liverpool,E08000012,Male,Age 65,16.3,16.1,16.5
+2020-22,Wirral,E08000015,Male,Age 65,17.7,17.5,17.9
+2020-22,Newcastle upon Tyne,E08000021,Male,Age 65,17.2,16.9,17.5
+2020-22,Coventry,E08000026,Male,Age 65,17.4,17.2,17.7
+2020-22,Wakefield,E08000036,Male,Age 65,17.5,17.3,17.7
+2020-22,Greenwich,E09000011,Male,Age 65,17.6,17.2,17.9
+2020-22,Greater Manchester,E47000001,Male,Age 65,17.1,17.0,17.2
+2020-22,England,E92000001,Male,Age 65,18.4,18.4,18.4
+2021-23,Kingston upon Hull,E06000010,Male,Age 65,16.7,16.4,16.9
+2021-23,Derby,E06000015,Male,Age 65,18.0,17.7,18.3
+2021-23,Stoke-on-Trent,E06000021,Male,Age 65,17.5,17.2,17.8
+2021-23,Plymouth,E06000026,Male,Age 65,18.2,17.9,18.5
+2021-23,Portsmouth,E06000044,Male,Age 65,17.2,16.9,17.5
+2021-23,Southampton,E06000045,Male,Age 65,17.6,17.3,17.9
+2021-23,Manchester,E08000003,Male,Age 65,16.3,16.0,16.5
+2021-23,Salford,E08000006,Male,Age 65,16.9,16.6,17.2
+2021-23,Tameside,E08000008,Male,Age 65,17.0,16.7,17.3
+2021-23,Knowsley,E08000011,Male,Age 65,17.0,16.6,17.4
+2021-23,Liverpool,E08000012,Male,Age 65,16.8,16.6,17.0
+2021-23,Wirral,E08000015,Male,Age 65,18.0,17.7,18.2
+2021-23,Newcastle upon Tyne,E08000021,Male,Age 65,17.5,17.3,17.8
+2021-23,Coventry,E08000026,Male,Age 65,17.8,17.5,18.1
+2021-23,Wakefield,E08000036,Male,Age 65,18.0,17.8,18.2
+2021-23,Greenwich,E09000011,Male,Age 65,18.1,17.7,18.5
+2021-23,Greater Manchester,E47000001,Male,Age 65,17.5,17.4,17.6
+2021-23,England,E92000001,Male,Age 65,18.7,18.7,18.7
+2022-24,Kingston upon Hull,E06000010,Male,Age 65,16.8,16.5,17.1
+2022-24,Derby,E06000015,Male,Age 65,18.3,18.0,18.6
+2022-24,Stoke-on-Trent,E06000021,Male,Age 65,17.6,17.3,17.9
+2022-24,Plymouth,E06000026,Male,Age 65,18.3,18.0,18.5
+2022-24,Portsmouth,E06000044,Male,Age 65,17.7,17.4,18.1
+2022-24,Southampton,E06000045,Male,Age 65,17.8,17.5,18.2
+2022-24,Manchester,E08000003,Male,Age 65,16.4,16.1,16.6
+2022-24,Salford,E08000006,Male,Age 65,16.8,16.6,17.1
+2022-24,Tameside,E08000008,Male,Age 65,17.3,17.0,17.5
+2022-24,Knowsley,E08000011,Male,Age 65,17.4,17.0,17.7
+2022-24,Liverpool,E08000012,Male,Age 65,17.1,16.9,17.3
+2022-24,Wirral,E08000015,Male,Age 65,18.3,18.1,18.5
+2022-24,Newcastle upon Tyne,E08000021,Male,Age 65,17.6,17.3,17.9
+2022-24,Coventry,E08000026,Male,Age 65,17.8,17.5,18.1
+2022-24,Wakefield,E08000036,Male,Age 65,18.0,17.8,18.3
+2022-24,Greenwich,E09000011,Male,Age 65,18.7,18.3,19.0
+2022-24,Greater Manchester,E47000001,Male,Age 65,17.6,17.5,17.7
+2022-24,England,E92000001,Male,Age 65,18.9,18.9,18.9
+2023-25,Kingston upon Hull,E06000010,Male,Age 65,16.8,16.5,17.1
+2023-25,Derby,E06000015,Male,Age 65,18.7,18.4,19.0
+2023-25,Stoke-on-Trent,E06000021,Male,Age 65,17.4,17.1,17.7
+2023-25,Plymouth,E06000026,Male,Age 65,18.3,18.1,18.6
+2023-25,Portsmouth,E06000044,Male,Age 65,17.8,17.5,18.2
+2023-25,Southampton,E06000045,Male,Age 65,18.0,17.7,18.3
+2023-25,Manchester,E08000003,Male,Age 65,16.6,16.4,16.9
+2023-25,Salford,E08000006,Male,Age 65,16.9,16.6,17.2
+2023-25,Tameside,E08000008,Male,Age 65,17.5,17.2,17.8
+2023-25,Knowsley,E08000011,Male,Age 65,17.6,17.3,18.0
+2023-25,Liverpool,E08000012,Male,Age 65,17.4,17.2,17.6
+2023-25,Wirral,E08000015,Male,Age 65,18.5,18.3,18.8
+2023-25,Newcastle upon Tyne,E08000021,Male,Age 65,17.7,17.4,18.0
+2023-25,Coventry,E08000026,Male,Age 65,18.0,17.7,18.3
+2023-25,Wakefield,E08000036,Male,Age 65,18.1,17.8,18.3
+2023-25,Greenwich,E09000011,Male,Age 65,18.9,18.5,19.3
+2023-25,Greater Manchester,E47000001,Male,Age 65,17.9,17.8,18.0
+2023-25,England,E92000001,Male,Age 65,19.1,19.1,19.1
