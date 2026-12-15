@@ -308,11 +308,30 @@ Promise.all([
     chart.append("g")
       .attr("class", "axis")
       .call(d3.axisLeft(y));
+// Deprivation labels at each end of the x-axis
 
+chart.append("text")
+  .attr("x", 0)
+  .attr("y", plotHeight + 75)
+  .attr("text-anchor", "start")
+  .style("font-size", "13px")
+  .style("font-weight", "bold")
+  .style("fill", "#650032")
+  .text("Most deprived");
+
+chart.append("text")
+  .attr("x", plotWidth)
+  .attr("y", plotHeight + 75)
+  .attr("text-anchor", "end")
+  .style("font-size", "13px")
+  .style("font-weight", "bold")
+  .style("fill", "#650032")
+  .text("Least deprived");
+    
     // X-axis title
     chart.append("text")
       .attr("x", plotWidth / 2)
-      .attr("y", plotHeight + 55)
+      .attr("y", plotHeight + 48)
       .attr("text-anchor", "middle")
       .text("Cumulative population ranked by deprivation");
 
