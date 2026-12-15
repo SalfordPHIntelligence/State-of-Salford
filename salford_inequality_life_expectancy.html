@@ -107,7 +107,29 @@ svg {
   color: #666;
   margin-top: 15px;
 }
+#dataTable th,
+#dataTable td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
 
+#dataTable tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+#dataTable th {
+  font-weight: 600;
+}
+
+#toggleTable:hover {
+  opacity: 0.85;
+}
+
+#toggleTable:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}
 </style>
 </head>
 
@@ -150,6 +172,61 @@ Age:
 <svg id="chart" viewBox="0 0 850 480"></svg>
 
 <div id="tooltip" class="tooltip"></div>
+
+  <div style="margin-top: 20px;">
+
+  <button
+    id="toggleTable"
+    type="button"
+    aria-expanded="false"
+    aria-controls="dataTableContainer"
+    style="
+      padding: 9px 16px;
+      background: #650032;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 14px;
+    "
+  >
+    Show data table
+  </button>
+
+  <div
+    id="dataTableContainer"
+    hidden
+    style="margin-top: 15px; overflow-x: auto;"
+  >
+
+    <table
+      id="dataTable"
+      style="
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+      "
+    >
+      <caption id="tableCaption"
+        style="text-align: left; font-weight: bold; padding: 10px 0;">
+      </caption>
+
+      <thead>
+        <tr style="background: #f8f1f5;">
+          <th scope="col">Deprivation decile</th>
+          <th scope="col">Life expectancy (years)</th>
+          <th scope="col">Lower 95% CI</th>
+          <th scope="col">Upper 95% CI</th>
+        </tr>
+      </thead>
+
+      <tbody id="tableBody"></tbody>
+
+    </table>
+
+  </div>
+
+</div>
 
 <p class="note">
 Deprivation decile 1 represents the most deprived areas
@@ -249,7 +326,8 @@ Promise.all([
       d3.select("#siiCI").text("");
       return;
     }
-
+// Update the accessible data table
+updateTable(filtered, sex, age);
     // --------------------------------------------------
     // 4. Display SII
     // --------------------------------------------------
@@ -441,6 +519,84 @@ chart.append("text")
   }
 
   // --------------------------------------------------
+
+  // --------------------------------------------------
+// Accessible data table
+// --------------------------------------------------
+
+// Show or hide the table
+d3.select("#toggleTable")
+  .on("click", function() {
+
+    const container =
+      document.getElementById("dataTableContainer");
+
+    const isHidden = container.hidden;
+
+    container.hidden = !isHidden;
+
+    this.textContent = isHidden
+      ? "Hide data table"
+      : "Show data table";
+
+    this.setAttribute(
+      "aria-expanded",
+      String(isHidden)
+    );
+
+  });
+
+
+// Update table when filters change
+function updateTable(filtered, sex, age) {
+
+  const tableBody = d3.select("#tableBody");
+
+  // Clear existing rows
+  tableBody.selectAll("*").remove();
+
+  // Update table caption
+  d3.select("#tableCaption")
+    .text(
+      `Life expectancy by deprivation decile: ${sex}, ${age}, Salford 2023–2025`
+    );
+
+  // Sort by deprivation decile
+  const sorted = [...filtered].sort(
+    (a, b) => a.LocalDecile - b.LocalDecile
+  );
+
+  // Create rows
+  const rows = tableBody
+    .selectAll("tr")
+    .data(sorted)
+    .enter()
+    .append("tr");
+
+  rows.append("th")
+    .attr("scope", "row")
+    .text(d => {
+      if (d.LocalDecile === 1) {
+        return "1 (Most deprived)";
+      }
+
+      if (d.LocalDecile === 10) {
+        return "10 (Least deprived)";
+      }
+
+      return d.LocalDecile;
+    });
+
+  rows.append("td")
+    .text(d => d.LifeExpectancy.toFixed(2));
+
+  rows.append("td")
+    .text(d => d.LowerCI.toFixed(2));
+
+  rows.append("td")
+    .text(d => d.UpperCI.toFixed(2));
+
+}
   // 10. Connect filters
   // --------------------------------------------------
 
