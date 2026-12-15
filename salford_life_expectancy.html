@@ -6,7 +6,7 @@
 <div class="filters"><label>Sex<select id="sex"><option>Male</option><option>Female</option></select></label><label>Age<select id="age"><option>Birth</option><option>Age 65</option></select></label></div>
 <div id="legend" class="legend" aria-label="Line colours"></div><div class="plot"><svg id="chart" viewBox="0 0 900 450" role="img" aria-label="Life expectancy trend line chart"></svg></div><div id="tooltip" class="tooltip" aria-live="polite">Hover over or focus on a line to identify the area and life expectancy.</div>
 <p id="status" class="status" role="status"></p><button type="button" id="toggleTable" aria-expanded="false">Show accessible data table</button><div class="tablewrap" id="tablewrap" hidden></div>
-<p class="note">Source: Life expectancy dataset supplied with this chart. Values are life expectancy in years. Gaps indicate missing observations; confidence intervals are available in the source data but are not plotted. Check whether periods are single years or rolling multi-year periods before comparing trends.</p></main>
+<p class="note">Source: ONS: Life expectancy for local areas of the UK. Values are life expectancy in years. Gaps indicate missing observations; confidence intervals are available in the source data but are not plotted. Check whether periods are single years or rolling multi-year periods before comparing trends.</p></main>
 <script>
 (()=>{'use strict';
 const file='salford_life_expectancy.csv', $=id=>document.getElementById(id), svg=$('chart'),NS='http://www.w3.org/2000/svg';
