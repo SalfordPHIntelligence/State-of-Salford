@@ -1,1 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
+<title>Salford Inequality in Life Expectancy</title>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  font-size: 22px;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+select {
+  padding: 7px;
+  font-size: 15px;
+}
+
+.sii-box {
+  background: #f8f1f5;
+  border-left: 4px solid #a60059;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.sii-value {
+  font-size: 23px;
+  font-weight: bold;
+  color: #a60059;
+}
+
+.sii-ci {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+svg {
+  width: 100%;
+  height: auto;
+}
+
+.axis text {
+  font-size: 12px;
+}
+
+.grid line {
+  stroke: #e5e5e5;
+}
+
+.grid path {
+  display: none;
+}
+
+.point {
+  fill: #a60059;
+  stroke: white;
+  stroke-width: 2px;
+}
+
+.errorbar {
+  stroke: #a60059;
+  stroke-width: 2px;
+}
+
+.regression {
+  stroke: #650032;
+  stroke-width: 3px;
+  stroke-dasharray: 8,5;
+  fill: none;
+}
+
+.tooltip {
+  position: absolute;
+  background: white;
+  border: 1px solid #aaa;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  pointer-events: none;
+  opacity: 0;
+  box-shadow: 0 2px 8px #0002;
+}
+
+.note {
+  font-size: 12px;
+  color: #666;
+  margin-top: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Inequality in Life Expectancy, Salford 2023–2025</h2>
+
+<div class="controls">
+
+<label>
+Sex:
+<select id="sex">
+<option value="Male">Male</option>
+<option value="Female">Female</option>
+</select>
+</label>
+
+<label>
+Age:
+<select id="age">
+<option value="Birth">Birth</option>
+<option value="Age 65">Age 65</option>
+</select>
+</label>
+
+</div>
+
+<div class="sii-box">
+
+<div>Slope Index of Inequality</div>
+
+<div class="sii-value" id="siiValue"></div>
+
+<div class="sii-ci" id="siiCI"></div>
+
+</div>
+
+<svg id="chart" viewBox="0 0 850 480"></svg>
+
+<div id="tooltip" class="tooltip"></div>
+
+<p class="note">
+Deprivation decile 1 represents the most deprived areas
+and decile 10 the least deprived areas.
+Points show life expectancy with 95% confidence intervals.
+The dashed line represents the fitted inequality gradient.
+</p>
+
+</div>
+
+<script>
+
+// --------------------------------------------------
+// 1. Load data
+// --------------------------------------------------
+
+Promise.all([
+
+  d3.csv("salford_inequality_deciles_2023_2025.csv"),
+
+  d3.csv("salford_inequality_sii_2023_2025.csv")
+
+]).then(function(files) {
+
+  const data = files[0];
+  const siiData = files[1];
+
+  data.forEach(d => {
+    d.LocalDecile = +d.LocalDecile;
+    d.RelativeRank = +d.RelativeRank;
+    d.LifeExpectancy = +d.LifeExpectancy;
+    d.LowerCI = +d.LowerCI;
+    d.UpperCI = +d.UpperCI;
+  });
+
+  siiData.forEach(d => {
+    d.SII = +d.SII;
+    d.LowerCI = +d.LowerCI;
+    d.UpperCI = +d.UpperCI;
+  });
+
+  // --------------------------------------------------
+  // 2. Chart dimensions
+  // --------------------------------------------------
+
+  const svg = d3.select("#chart");
+
+  const width = 850;
+  const height = 480;
+
+  const margin = {
+    top: 30,
+    right: 30,
+    bottom: 80,
+    left: 70
+  };
+
+  const plotWidth =
+    width - margin.left - margin.right;
+
+  const plotHeight =
+    height - margin.top - margin.bottom;
+
+  const chart = svg.append("g")
+    .attr(
+      "transform",
+      `translate(${margin.left},${margin.top})`
+    );
+
+  const tooltip = d3.select("#tooltip");
+
+  // --------------------------------------------------
+  // 3. Draw chart
+  // --------------------------------------------------
+
+  function updateChart() {
+
+    const sex =
+      document.getElementById("sex").value;
+
+    const age =
+      document.getElementById("age").value;
+
+    const filtered = data.filter(d =>
+      d.Sex === sex && d.Age === age
+    );
+
+    const sii = siiData.find(d =>
+      d.Sex === sex && d.Age === age
+    );
+
+    chart.selectAll("*").remove();
+
+    if (!filtered.length || !sii) {
+      d3.select("#siiValue")
+        .text("Data unavailable");
+      d3.select("#siiCI").text("");
+      return;
+    }
+
+    // --------------------------------------------------
+    // 4. Display SII
+    // --------------------------------------------------
+
+    d3.select("#siiValue")
+      .text(sii.SII.toFixed(2) + " years");
+
+    d3.select("#siiCI")
+      .text(
+        "95% confidence interval: " +
+        sii.LowerCI.toFixed(2) +
+        " to " +
+        sii.UpperCI.toFixed(2) +
+        " years"
+      );
+
+    // --------------------------------------------------
+    // 5. Scales
+    // --------------------------------------------------
+
+    const x = d3.scaleLinear()
+      .domain([0, 1])
+      .range([0, plotWidth]);
+
+    const y = d3.scaleLinear()
+      .domain([
+        d3.min(filtered, d => d.LowerCI) - 1,
+        d3.max(filtered, d => d.UpperCI) + 1
+      ])
+      .range([plotHeight, 0]);
+
+    // --------------------------------------------------
+    // 6. Grid and axes
+    // --------------------------------------------------
+
+    chart.append("g")
+      .attr("class", "grid")
+      .call(
+        d3.axisLeft(y)
+          .tickSize(-plotWidth)
+          .tickFormat("")
+      );
+
+    chart.append("g")
+      .attr("class", "axis")
+      .attr(
+        "transform",
+        `translate(0,${plotHeight})`
+      )
+      .call(
+        d3.axisBottom(x)
+          .ticks(10)
+          .tickFormat(d3.format(".0%"))
+      );
+
+    chart.append("g")
+      .attr("class", "axis")
+      .call(d3.axisLeft(y));
+
+    // X-axis title
+    chart.append("text")
+      .attr("x", plotWidth / 2)
+      .attr("y", plotHeight + 55)
+      .attr("text-anchor", "middle")
+      .text("Cumulative population ranked by deprivation");
+
+    // Y-axis title
+    chart.append("text")
+      .attr("transform", "rotate(-90)")
+      .attr("x", -plotHeight / 2)
+      .attr("y", -50)
+      .attr("text-anchor", "middle")
+      .text("Life expectancy (years)");
+
+    // --------------------------------------------------
+    // 7. Confidence intervals
+    // --------------------------------------------------
+
+    chart.selectAll(".errorbar")
+      .data(filtered)
+      .enter()
+      .append("line")
+      .attr("class", "errorbar")
+      .attr("x1", d => x(d.RelativeRank))
+      .attr("x2", d => x(d.RelativeRank))
+      .attr("y1", d => y(d.LowerCI))
+      .attr("y2", d => y(d.UpperCI));
+
+    // --------------------------------------------------
+    // 8. Life expectancy points
+    // --------------------------------------------------
+
+    chart.selectAll(".point")
+      .data(filtered)
+      .enter()
+      .append("circle")
+      .attr("class", "point")
+      .attr("cx", d => x(d.RelativeRank))
+      .attr("cy", d => y(d.LifeExpectancy))
+      .attr("r", 6)
+      .on("mouseover", function(event, d) {
+
+        tooltip
+          .style("opacity", 1)
+          .html(
+            "<strong>Decile " +
+            d.LocalDecile +
+            "</strong><br>" +
+            "Life expectancy: " +
+            d.LifeExpectancy.toFixed(2) +
+            " years<br>" +
+            "95% CI: " +
+            d.LowerCI.toFixed(2) +
+            "–" +
+            d.UpperCI.toFixed(2)
+          );
+
+      })
+      .on("mousemove", function(event) {
+
+        tooltip
+          .style("left", event.pageX + 12 + "px")
+          .style("top", event.pageY - 20 + "px");
+
+      })
+      .on("mouseout", function() {
+
+        tooltip.style("opacity", 0);
+
+      });
+
+    // --------------------------------------------------
+    // 9. Regression line
+    // --------------------------------------------------
+
+    const meanX = d3.mean(
+      filtered,
+      d => d.RelativeRank
+    );
+
+    const meanY = d3.mean(
+      filtered,
+      d => d.LifeExpectancy
+    );
+
+    const numerator = d3.sum(
+      filtered,
+      d =>
+        (d.RelativeRank - meanX) *
+        (d.LifeExpectancy - meanY)
+    );
+
+    const denominator = d3.sum(
+      filtered,
+      d =>
+        Math.pow(d.RelativeRank - meanX, 2)
+    );
+
+    const slope = numerator / denominator;
+
+    const intercept = meanY - slope * meanX;
+
+    chart.append("line")
+      .attr("class", "regression")
+      .attr("x1", x(0))
+      .attr("y1", y(intercept))
+      .attr("x2", x(1))
+      .attr("y2", y(intercept + slope));
+
+  }
+
+  // --------------------------------------------------
+  // 10. Connect filters
+  // --------------------------------------------------
+
+  d3.select("#sex")
+    .on("change", updateChart);
+
+  d3.select("#age")
+    .on("change", updateChart);
+
+  // Initial chart
+  updateChart();
+
+}).catch(function(error) {
+
+  console.error("Error loading chart data:", error);
+
+  d3.select("#siiValue")
+    .text("Unable to load chart data");
+
+});
+
+</script>
+
+</body>
+</html>
