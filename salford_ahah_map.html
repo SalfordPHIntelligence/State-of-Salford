@@ -117,6 +117,8 @@ document.getElementById('domainSelect')
           : '#ddd';
       });
 
+  // Refresh tooltip if an LSOA is selected
+if (selected) show(selected);
   });
  status.text(`${matches} of ${features.length} mapped LSOAs matched the AHAH CSV.${missingCSV?' '+missingCSV+' CSV LSOAs did not match a boundary.':''}`);
  if(matches!==161||features.length!==161||missingCSV)status.style('color','#9b1c1c');else status.style('color','#365d3d');
