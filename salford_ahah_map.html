@@ -16,6 +16,13 @@
     <option value="domain_e">Air quality</option>
     <option value="domain_r">Retail environment</option>
   </select>
+  <label for="indicatorSelect" style="margin-left:20px;">
+  <strong>Select indicator:</strong>
+</label>
+
+<select id="indicatorSelect"
+  style="padding:8px; margin-left:10px; font-size:15px;">
+</select>
 </div>
  <div class="panel"><div class="legend"><strong>Healthier environment</strong><div class="ramp" aria-hidden="true"></div><strong>Less healthy environment</strong></div><p style="font-size:.82rem;margin:8px 0 0">National rank: 1 (best) to 43,064 (worst). Darker colours indicate less healthy environments.</p></div>
 <svg id="map" viewBox="0 0 760 640" role="img" aria-label="Map of Salford LSOAs coloured by overall AHAH national rank"></svg>
@@ -25,6 +32,75 @@
 <script>
 (()=>{'use strict';
 const GEO='Salford_lsoa21_corrected.geojson',CSV='data_ahah_v5.csv',MAX_RANK=43064;
+      // Indicators grouped by AHAH domain
+
+const indicators = {
+
+  ahah: [
+    {value: "ahah", label: "Overall AHAH Index"}
+  ],
+
+  domain_h: [
+    {value: "domain_h", label: "Health Domain Score"},
+    {value: "GP", label: "GP Practice"},
+    {value: "dentist", label: "Dentist"},
+    {value: "hospital", label: "Hospital with A&E"},
+    {value: "pharmacy", label: "Pharmacy"},
+    {value: "leisure", label: "Leisure Centre"}
+  ],
+
+  domain_g: [
+    {value: "domain_g", label: "Green/Bluespace Domain Score"},
+    {value: "bluespace", label: "Bluespace"},
+    {value: "greenspace", label: "Passive Greenspace"},
+    {value: "greenspace_active", label: "Active Greenspace"}
+  ],
+
+  domain_e: [
+    {value: "domain_e", label: "Air Quality Domain Score"},
+    {value: "NO2", label: "Nitrogen Dioxide (NO₂)"},
+    {value: "SO2", label: "Sulphur Dioxide (SO₂)"},
+    {value: "PM10", label: "Particulate Matter (PM₁₀)"}
+  ],
+
+  domain_r: [
+    {value: "domain_r", label: "Retail Domain Score"},
+    {value: "fast_food", label: "Fast Food"},
+    {value: "gambling", label: "Gambling"},
+    {value: "pub_bar", label: "Pubs, Bars and Nightclubs"},
+    {value: "tobacco", label: "Tobacco and Vape Stores"}
+  ]
+
+};
+  // Populate indicator dropdown for selected domain
+
+function updateIndicatorOptions() {
+
+  const domain =
+    document.getElementById("domainSelect").value;
+
+  const indicatorSelect =
+    document.getElementById("indicatorSelect");
+
+  // Remove previous options
+  indicatorSelect.innerHTML = "";
+
+  // Add indicators for selected domain
+  indicators[domain].forEach(indicator => {
+
+    const option = document.createElement("option");
+
+    option.value = indicator.value;
+    option.textContent = indicator.label;
+
+    indicatorSelect.appendChild(option);
+
+  });
+
+}
+
+// Initialise dropdown
+updateIndicatorOptions();    
 const svg=d3.select('#map'),status=d3.select('#status'),details=d3.select('#details');let selected=null,features=[];
 const colour=d3.scaleLinear().domain([1,MAX_RANK*.35,MAX_RANK*.7,MAX_RANK]).range(['#fff2f7','#e78bb8','#a60059','#650032']).clamp(true);
 const fmt=d3.format(',');
@@ -32,7 +108,7 @@ function show(f) {
 
   const data = f.properties.ahah;
   const name = f.properties.NAME || f.properties.CODE;
-  const domain = document.getElementById('domainSelect').value;
+  const domain = document.getElementById('indicatorSelect').value;
 
   const domainName =
     document.getElementById('domainSelect')
