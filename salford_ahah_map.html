@@ -23,7 +23,12 @@ Promise.all([d3.json(GEO),d3.csv(CSV)]).then(([geo,rows])=>{
  const matches=features.filter(f=>f.properties.ahah&&Number.isFinite(f.properties.ahah.rank)).length;
  const unique=new Set(features.map(f=>String(f.properties.CODE||'').trim().toUpperCase()));
  const missingCSV=rows.filter(d=>!unique.has(String(d.lsoa21cd).trim().toUpperCase())).length;
- const projection=d3.geoIdentity().reflectY(true).fitExtent([[25,20],[735,620]],{type:'FeatureCollection',features});const path=d3.geoPath(projection);
+ const projection=d3.geoIdentity()
+  .reflectY(true)
+  .fitExtent(
+    [[40, 20], [720, 620]],
+    {type:'FeatureCollection',features}
+  );const path=d3.geoPath(projection);
  svg.selectAll('path').data(features,d=>d.properties.CODE).join('path').attr('class','area').attr('d',path)
  .attr('fill',d=>d.properties.ahah?colour(d.properties.ahah.rank):'#ddd')
  .attr('tabindex',0).attr('role','button').attr('aria-label',d=>`${d.properties.NAME||d.properties.CODE}, ${d.properties.ahah?'rank '+d.properties.ahah.rank:'data unavailable'}`)
