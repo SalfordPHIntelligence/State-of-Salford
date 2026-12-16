@@ -3,7 +3,21 @@
 <style>
 :root{font-family:Arial,Helvetica,sans-serif;color:#292929;background:#fff}*{box-sizing:border-box}body{margin:0;padding:16px}.wrap{max-width:900px;margin:auto}h1{font-size:1.45rem;margin:0 0 8px}.intro{font-size:.92rem;color:#555;margin:0 0 16px}.panel{border:1px solid #ddd;border-radius:8px;background:#fafafa;padding:14px;margin-bottom:12px}.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.85rem}.ramp{height:14px;width:260px;max-width:100%;border:1px solid #aaa;background:linear-gradient(90deg,#fff2f7,#e78bb8,#a60059,#650032)}svg{display:block;width:100%;height:auto;background:#fff}.area{stroke:#fff;stroke-width:.7;cursor:pointer}.area:hover,.area:focus{stroke:#111;stroke-width:2;outline:none}.area.selected{stroke:#111;stroke-width:2}.details{min-height:3em;background:#fbf2f7;border-left:4px solid #a60059;padding:10px 14px;margin:10px 0}.status{color:#9b1c1c;min-height:1.2em}.note{font-size:.82rem;line-height:1.5;color:#555}button{font:inherit;border:1px solid #777;background:white;border-radius:5px;padding:6px 10px;cursor:pointer}button:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
 </style></head><body><main class="wrap"><h1>Access to Healthy Assets and Hazards: Salford</h1><p class="intro">Overall AHAH national rank by Lower Super Output Area (LSOA)</p>
-<div class="panel"><div class="legend"><strong>Healthier environment</strong><div class="ramp" aria-hidden="true"></div><strong>Less healthy environment</strong></div><p style="font-size:.82rem;margin:8px 0 0">National rank: 1 (best) to 43,064 (worst). Darker colours indicate less healthy environments.</p></div>
+<div class="panel">
+  <label for="domainSelect">
+    <strong>Select domain:</strong>
+  </label>
+
+  <select id="domainSelect"
+    style="padding:8px; margin-left:10px; font-size:15px;">
+    <option value="ahah">Overall AHAH</option>
+    <option value="domain_h">Health services</option>
+    <option value="domain_g">Green and blue space</option>
+    <option value="domain_e">Air quality</option>
+    <option value="domain_r">Retail environment</option>
+  </select>
+</div>
+ <div class="panel"><div class="legend"><strong>Healthier environment</strong><div class="ramp" aria-hidden="true"></div><strong>Less healthy environment</strong></div><p style="font-size:.82rem;margin:8px 0 0">National rank: 1 (best) to 43,064 (worst). Darker colours indicate less healthy environments.</p></div>
 <svg id="map" viewBox="0 0 760 640" role="img" aria-label="Map of Salford LSOAs coloured by overall AHAH national rank"></svg>
 <div id="details" class="details" aria-live="polite">Hover over or focus on an LSOA to see its details. Click to retain a selection.</div><button id="clear" type="button">Clear selection</button><p id="status" class="status" role="status"></p>
 <p class="note">Source: Geographic Data Service, Access to Healthy Assets and Hazards (AHAH), version 5. Rank compares 43,064 areas across Great Britain. AHAH describes neighbourhood environmental characteristics rather than residents' health. Travel-time measures assume car travel under free-flow conditions.</p></main>
@@ -14,13 +28,44 @@ const GEO='Salford_lsoa21_corrected.geojson',CSV='data_ahah_v5.csv',MAX_RANK=430
 const svg=d3.select('#map'),status=d3.select('#status'),details=d3.select('#details');let selected=null,features=[];
 const colour=d3.scaleLinear().domain([1,MAX_RANK*.35,MAX_RANK*.7,MAX_RANK]).range(['#fff2f7','#e78bb8','#a60059','#650032']).clamp(true);
 const fmt=d3.format(',');
-function show(f){const d=f.properties.ahah;const name=f.properties.NAME||f.properties.CODE||'Unnamed LSOA';details.text(d?`${name} (${f.properties.CODE}) | AHAH national rank: ${fmt(d.rank)} of ${fmt(MAX_RANK)} | Published percentile: ${d.percentile}`:`${name} (${f.properties.CODE}) | No matching AHAH data`)}
-Promise.all([d3.json(GEO),d3.csv(CSV)]).then(([geo,rows])=>{
+function show(f) {
+
+  const data = f.properties.ahah;
+  const name = f.properties.NAME || f.properties.CODE;
+  const domain = document.getElementById('domainSelect').value;
+
+  const domainName =
+    document.getElementById('domainSelect')
+      .selectedOptions[0].text;
+
+  if (!data) {
+    details.text(`${name}: No matching AHAH data`);
+    return;
+  }
+
+  const rank = +data[domain + '_rnk'];
+  const percentile = data[domain + '_pct'];
+
+  details.text(
+    `${name} (${f.properties.CODE}) | ` +
+    `${domainName} national rank: ${fmt(rank)} of ${fmt(MAX_RANK)} | ` +
+    `Percentile: ${percentile}`
+  );
+}
+      Promise.all([d3.json(GEO),d3.csv(CSV)]).then(([geo,rows])=>{
  if(!geo||geo.type!=='FeatureCollection'||!Array.isArray(geo.features))throw Error('GeoJSON must be a FeatureCollection.');
  if(!rows.columns.includes('lsoa21cd')||!rows.columns.includes('ahah_rnk')||!rows.columns.includes('ahah_pct'))throw Error('CSV is missing lsoa21cd, ahah_rnk or ahah_pct.');
- const lookup=new Map(rows.map(d=>[String(d.lsoa21cd).trim().toUpperCase(),{rank:+d.ahah_rnk,percentile:d.ahah_pct}]));
+const lookup = new Map(
+  rows.map(d => [
+    String(d.lsoa21cd).trim().toUpperCase(),
+    d
+  ])
+); 
  features=geo.features.map(f=>{const props={...f.properties};const code=String(props.CODE||'').trim().toUpperCase();props.ahah=lookup.get(code)||null;return {...f,properties:props}});
- const matches=features.filter(f=>f.properties.ahah&&Number.isFinite(f.properties.ahah.rank)).length;
+const matches = features.filter(
+  f => f.properties.ahah &&
+  Number.isFinite(+f.properties.ahah.ahah_rnk)
+).length;
  const unique=new Set(features.map(f=>String(f.properties.CODE||'').trim().toUpperCase()));
  const missingCSV=rows.filter(d=>!unique.has(String(d.lsoa21cd).trim().toUpperCase())).length;
 // Define a projection centred on Salford
@@ -31,13 +76,48 @@ const projection = d3.geoMercator()
 
 const path = d3.geoPath(projection);
  svg.selectAll('path').data(features,d=>d.properties.CODE).join('path').attr('class','area').attr('d',path)
- .attr('fill',d=>d.properties.ahah?colour(d.properties.ahah.rank):'#ddd')
+ .attr('fill', d => {
+  const domain = document.getElementById('domainSelect').value;
+  const data = d.properties.ahah;
+
+  if (!data) return '#ddd';
+
+  const rank = +data[domain + '_rnk'];
+
+  return Number.isFinite(rank)
+    ? colour(rank)
+    : '#ddd';
+})
  .attr('tabindex',0).attr('role','button').attr('aria-label',d=>`${d.properties.NAME||d.properties.CODE}, ${d.properties.ahah?'rank '+d.properties.ahah.rank:'data unavailable'}`)
  .on('mouseenter',(_,d)=>{if(!selected)show(d)})
  .on('focus',(_,d)=>{if(!selected)show(d)})
  .on('mouseleave',()=>{if(!selected)details.text('Hover over or focus on an LSOA to see its details. Click to retain a selection.')})
  .on('click',(_,d)=>{selected=d;svg.selectAll('.area').classed('selected',f=>f===d);show(d)})
  .on('keydown',(event,d)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();selected=d;svg.selectAll('.area').classed('selected',f=>f===d);show(d)}});
+ // Recolour map when domain changes
+
+document.getElementById('domainSelect')
+  .addEventListener('change', function() {
+
+    const domain = this.value;
+
+    svg.selectAll('.area')
+      .transition()
+      .duration(400)
+      .attr('fill', d => {
+
+        const data = d.properties.ahah;
+
+        if (!data) return '#ddd';
+
+        const rank = +data[domain + '_rnk'];
+
+        return Number.isFinite(rank)
+          ? colour(rank)
+          : '#ddd';
+      });
+
+  });
  status.text(`${matches} of ${features.length} mapped LSOAs matched the AHAH CSV.${missingCSV?' '+missingCSV+' CSV LSOAs did not match a boundary.':''}`);
  if(matches!==161||features.length!==161||missingCSV)status.style('color','#9b1c1c');else status.style('color','#365d3d');
 }).catch(e=>{status.text(`Unable to load the map. Put ${GEO} and ${CSV} beside this HTML file on GitHub Pages. ${e.message}`)});
