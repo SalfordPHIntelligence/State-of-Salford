@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salford population change by age, 1991–2025</title>
+<style>
+:root{font-family:Arial,Helvetica,sans-serif;color:#252525;background:#fff}*{box-sizing:border-box}body{margin:0;padding:18px}.wrap{max-width:900px;margin:auto}h1{font-size:1.35rem;font-weight:650;text-align:center;margin:0 0 16px}.rangebox{border:1px solid #ddd;border-radius:8px;padding:14px 18px;margin:0 0 16px} .rangebox h2{font-size:1rem;margin:0 0 10px}.rangeinputs{display:flex;justify-content:space-between;gap:12px}.rangeinputs label{font-size:.9rem;font-weight:600}.dual-range{position:relative;height:42px;margin:10px 8px 0}.dual-track,.dual-fill{position:absolute;top:17px;height:7px;border-radius:6px}.dual-track{left:0;right:0;background:#ddd}.dual-fill{background:#a60059}.dual-range input{position:absolute;left:0;top:0;width:100%;height:42px;margin:0;background:none;appearance:none;-webkit-appearance:none;pointer-events:none}.dual-range input::-webkit-slider-runnable-track{background:transparent;border:0;height:7px}.dual-range input::-moz-range-track{background:transparent;border:0;height:7px}.dual-range input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;pointer-events:auto;width:21px;height:21px;border-radius:50%;border:3px solid white;background:#a60059;box-shadow:0 0 0 1px #6d003c;cursor:ew-resize;margin-top:-7px}.dual-range input::-moz-range-thumb{pointer-events:auto;width:16px;height:16px;border-radius:50%;border:3px solid white;background:#a60059;box-shadow:0 0 0 1px #6d003c;cursor:ew-resize}.dual-range input:focus-visible{outline:none}.dual-range input:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px #2563eb}.dual-range input:focus-visible::-moz-range-thumb{box-shadow:0 0 0 4px #2563eb}.range-caption{font-size:.88rem;color:#555;margin:8px 0 0}.summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px}.card{border:1px solid #ddd;border-radius:7px;padding:12px;background:#fafafa}.card h3{font-size:.9rem;margin:0 0 8px}.card .change{font-size:1.3rem;font-weight:bold;color:#9d0053}.card .pct{font-size:1.1rem;font-weight:600;margin-top:4px}.card .baseline{font-size:.78rem;color:#555;margin-top:8px}.chartwrap{width:100%;overflow:hidden}svg{display:block;width:100%;height:auto} .axis{font-size:12px;fill:#555}.grid{stroke:#e9e9e9;stroke-width:1}.bar{fill:#a60059}.bar:hover{fill:#76003f}.status{color:#a00020;min-height:1.2em;font-size:.9rem}.note{font-size:.8rem;color:#555;line-height:1.5}input:focus-visible{outline:3px solid #2563eb;outline-offset:3px}@media(max-width:540px){.summary{grid-template-columns:1fr}body{padding:10px}}
+
+.data-controls{margin:16px 0}.data-toggle{font:inherit;background:#650032;color:white;border:0;border-radius:5px;padding:9px 15px;cursor:pointer}.data-toggle:focus-visible{outline:3px solid #2563eb;outline-offset:3px}.data-table-wrap{overflow-x:auto;margin-top:12px}.data-table{border-collapse:collapse;width:100%;font-size:.9rem}.data-table caption{text-align:left;font-weight:bold;padding:8px 0}.data-table th,.data-table td{padding:8px 10px;border-bottom:1px solid #ddd;text-align:left}.data-table thead{background:#f8f1f5}.data-table tbody tr:nth-child(even){background:#fafafa}
+</style></head><body><main class="wrap"><h1>Salford population, 1991 to 2025</h1>
+<section class="rangebox" aria-label="Select age range"><h2>Choose an age range: <span id="selectedRange">All ages (0–85+)</span></h2>
+<div class="rangeinputs"><label for="minAge">From age: <output id="minValue">0</output></label><label for="maxAge">To age: <output id="maxValue">85+</output></label></div>
+<div class="dual-range"><div class="dual-track"></div><div class="dual-fill" id="rangeFill"></div><input id="minAge" type="range" min="0" max="85" step="1" value="0" aria-label="Minimum age"><input id="maxAge" type="range" min="0" max="85" step="1" value="85" aria-label="Maximum age"></div>
+<p class="range-caption">Move either end to define your age range. The final position, 85+, includes everyone aged 85 and over.</p></section>
+<section class="summary" aria-label="Population change ending in 2025">
+<div class="card"><h3>Previous 10 years (2015–2025)</h3><div class="change" id="change10">…</div><div class="pct" id="pct10">…</div><div class="baseline" id="base10"></div></div>
+<div class="card"><h3>Previous 20 years (2005–2025)</h3><div class="change" id="change20">…</div><div class="pct" id="pct20">…</div><div class="baseline" id="base20"></div></div>
+<div class="card"><h3>Previous 30 years (1995–2025)</h3><div class="change" id="change30">…</div><div class="pct" id="pct30">…</div><div class="baseline" id="base30"></div></div></section>
+<div class="chartwrap"><svg id="chart" viewBox="0 0 900 420" role="img" aria-label="Annual Salford population by selected age range, 1991 to 2025"></svg></div>
+<section class="data-controls" aria-label="Chart data">
+<button id="toggleDataTable" class="data-toggle" type="button" aria-expanded="false" aria-controls="dataTableWrap">Show data table</button>
+<div id="dataTableWrap" class="data-table-wrap" hidden><table class="data-table" id="dataTable"><caption id="dataCaption"></caption><thead id="dataHead"></thead><tbody id="dataBody"></tbody></table></div>
+</section>
+<p id="status" class="status" role="status" aria-live="polite"></p><p class="note">Source: Salford mid-year population estimates. Population change is calculated as 2025 population minus the comparison-year population; percentage change uses the comparison-year population as its denominator. Because earlier estimates group everyone aged 85+ together, the upper age limit is 85+ rather than a single age above 85.</p></main>
+<script>
+(()=>{'use strict';
+const csvFile='Salford_MYE_1991_2025.csv';
+const $=id=>document.getElementById(id), svg=$('chart');
+const NS='http://www.w3.org/2000/svg';const fmt=new Intl.NumberFormat('en-GB');
+const minEl=$('minAge'),maxEl=$('maxAge');let rows=[];
+function node(tag,attrs={},text){const n=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,String(v));if(text!==undefined)n.textContent=text;svg.appendChild(n);return n}
+function parseCSV(text){const out=[];let row=[],field='',quoted=false;for(let i=0;i<text.length;i++){const c=text[i];if(c==='"'){if(quoted&&text[i+1]==='"'){field+='"';i++}else quoted=!quoted}else if(c===','&&!quoted){row.push(field);field=''}else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&text[i+1]==='\n')i++;row.push(field);if(row.some(x=>x.trim()!==''))out.push(row);row=[];field=''}else field+=c}row.push(field);if(row.some(x=>x.trim()!==''))out.push(row);return out}
+function label(a){return a===85?'85+':String(a)}
+
+function renderDataTable(caption,headings,rows){
+  document.getElementById('dataCaption').textContent=caption;
+  const head=document.getElementById('dataHead');const body=document.getElementById('dataBody');
+  head.replaceChildren();body.replaceChildren();
+  const hr=document.createElement('tr');
+  headings.forEach(label=>{const th=document.createElement('th');th.scope='col';th.textContent=label;hr.appendChild(th)});head.appendChild(hr);
+  rows.forEach(cells=>{const tr=document.createElement('tr');cells.forEach((value,i)=>{const cell=document.createElement(i===0?'th':'td');if(i===0)cell.scope='row';cell.textContent=String(value);tr.appendChild(cell)});body.appendChild(tr)});
+}
+const dataToggle=document.getElementById('toggleDataTable');
+dataToggle.addEventListener('click',()=>{const wrap=document.getElementById('dataTableWrap');const opening=wrap.hidden;wrap.hidden=!opening;dataToggle.textContent=opening?'Hide data table':'Show data table';dataToggle.setAttribute('aria-expanded',String(opening))});
+
+function draw(){let lo=+minEl.value,hi=+maxEl.value;if(lo>hi){hi=lo;maxEl.value=hi} $('rangeFill').style.left=(lo/85*100)+'%';$('rangeFill').style.right=((85-hi)/85*100)+'%';minEl.style.zIndex=lo>=hi-2?'3':'2';maxEl.style.zIndex=lo>=hi-2?'2':'3';$('minValue').textContent=label(lo);$('maxValue').textContent=label(hi);$('selectedRange').textContent=lo===0&&hi===85?'All ages (0–85+)':`${lo}–${label(hi)}`;
+ const sums=new Map();for(const r of rows){if(r.age>=lo&&(hi===85||r.age<=hi))sums.set(r.year,(sums.get(r.year)||0)+r.count)}
+ const years=Array.from({length:35},(_,i)=>1991+i), values=years.map(year=>({year,value:sums.get(year)||0}));
+ renderDataTable(`Salford population aged ${lo} to ${label(hi)}, 1991–2025`,['Year','Population'],values.map(d=>[d.year,fmt.format(d.value)]));
+ for(const n of [10,20,30]){const base=sums.get(2025-n)||0,current=sums.get(2025)||0,diff=current-base;
+ $('change'+n).textContent=(diff>0?'+':'')+fmt.format(diff)+' people';$('pct'+n).textContent=base?`${diff>0?'+':''}${(diff/base*100).toFixed(1)}%`:'Not available';$('base'+n).textContent=`${2025-n}: ${fmt.format(base)}  |  2025: ${fmt.format(current)}`}
+ svg.replaceChildren();const W=900,H=420,L=74,R=12,T=18,B=64,plotW=W-L-R,plotH=H-T-B;
+ const maximum=Math.max(1,...values.map(d=>d.value)),scaleMax=Math.ceil(maximum/50000)*50000;
+ for(let i=0;i<=5;i++){const v=scaleMax*i/5,y=T+plotH-v/scaleMax*plotH;node('line',{x1:L,x2:W-R,y1:y,y2:y,class:'grid'});node('text',{x:L-8,y:y+4,'text-anchor':'end',class:'axis'},fmt.format(Math.round(v)))}
+ const step=plotW/years.length,bw=step*.76;
+ values.forEach((d,i)=>{const h=d.value/scaleMax*plotH,x=L+i*step+(step-bw)/2,y=T+plotH-h;const rect=node('rect',{x,y,width:bw,height:h,class:'bar',tabindex:'0','aria-label':`${d.year}: ${fmt.format(d.value)} people`});const title=document.createElementNS(NS,'title');title.textContent=`${d.year}: ${fmt.format(d.value)} people`;rect.appendChild(title);
+ const t=node('text',{x:x+bw/2,y:T+plotH+13,transform:`rotate(-55 ${x+bw/2} ${T+plotH+13})`,'text-anchor':'end',class:'axis'},d.year) });
+ svg.setAttribute('aria-label',`Salford population for ages ${lo} to ${label(hi)}, annual totals 1991 to 2025`);
+}
+function updateFrom(which){if(+minEl.value>+maxEl.value){if(which==='min')maxEl.value=minEl.value;else minEl.value=maxEl.value}draw()}
+minEl.addEventListener('input',()=>updateFrom('min'));maxEl.addEventListener('input',()=>updateFrom('max'));
+fetch(csvFile,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(`HTTP ${r.status}`);return r.text()}).then(text=>{
+ const parsed=parseCSV(text.replace(/^\uFEFF/,''));const header=parsed.shift().map(s=>s.trim().toLowerCase());const ix=Object.fromEntries(['age','sex','year','count'].map(k=>[k,header.indexOf(k)]));if(Object.values(ix).some(i=>i<0))throw Error('CSV must have Age, Sex, Year and Count columns.');
+ let invalid=0;rows=parsed.map(c=>({age:Number(c[ix.age]),sex:Number(c[ix.sex]),year:Number(c[ix.year]),count:Number(c[ix.count])})).filter(r=>{const ok=Number.isInteger(r.age)&&r.age>=0&&r.age<=90&&[1,2].includes(r.sex)&&Number.isInteger(r.year)&&r.year>=1991&&r.year<=2025&&Number.isFinite(r.count)&&r.count>=0;if(!ok)invalid++;return ok});
+ if(!rows.length)throw Error('No valid population records found.');if(invalid)$('status').textContent=`Warning: ${invalid} invalid or missing records were excluded. Check the source CSV before using the figures.`;
+ draw();
+}).catch(e=>{$('status').textContent=`Unable to load ${csvFile}. Check the filename and upload it beside this HTML file on GitHub Pages. ${e.message}`});
+})();
+</script></body></html>
