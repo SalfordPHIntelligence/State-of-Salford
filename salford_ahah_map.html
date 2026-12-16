@@ -10,7 +10,7 @@
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script>
 (()=>{'use strict';
-const GEO='Salford_lsoa21_simple.geojson',CSV='data_ahah_v5.csv',MAX_RANK=43064;
+const GEO='Salford_lsoa21_corrected.geojson',CSV='data_ahah_v5.csv',MAX_RANK=43064;
 const svg=d3.select('#map'),status=d3.select('#status'),details=d3.select('#details');let selected=null,features=[];
 const colour=d3.scaleLinear().domain([1,MAX_RANK*.35,MAX_RANK*.7,MAX_RANK]).range(['#fff2f7','#e78bb8','#a60059','#650032']).clamp(true);
 const fmt=d3.format(',');
