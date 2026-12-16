@@ -170,28 +170,49 @@ const path = d3.geoPath(projection);
  .on('mouseleave',()=>{if(!selected)details.text('Hover over or focus on an LSOA to see its details. Click to retain a selection.')})
  .on('click',(_,d)=>{selected=d;svg.selectAll('.area').classed('selected',f=>f===d);show(d)})
  .on('keydown',(event,d)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();selected=d;svg.selectAll('.area').classed('selected',f=>f===d);show(d)}});
- // Recolour map when domain changes
+// Recolour map using the selected indicator
 
-document.getElementById('domainSelect')
-  .addEventListener('change', function() {
+function updateMapIndicator() {
 
-    const domain = this.value;
+  const indicator =
+    document.getElementById("indicatorSelect").value;
 
-    svg.selectAll('.area')
-      .transition()
-      .duration(400)
-      .attr('fill', d => {
+  svg.selectAll(".area")
+    .transition()
+    .duration(400)
+    .attr("fill", d => {
 
-        const data = d.properties.ahah;
+      const data = d.properties.ahah;
 
-        if (!data) return '#ddd';
+      if (!data) return "#ddd";
 
-        const rank = +data[domain + '_rnk'];
+      const rank = +data[indicator + "_rnk"];
 
-        return Number.isFinite(rank)
-          ? colour(rank)
-          : '#ddd';
-      });
+      return Number.isFinite(rank)
+        ? colour(rank)
+        : "#ddd";
+
+    });
+
+  // Refresh tooltip if an LSOA is selected
+  if (selected) show(selected);
+}
+
+
+// When domain changes
+document.getElementById("domainSelect")
+  .addEventListener("change", function() {
+
+    updateIndicatorOptions();
+    updateMapIndicator();
+
+  });
+
+
+// When indicator changes
+document.getElementById("indicatorSelect")
+  .addEventListener("change", updateMapIndicator);
+
 
   // Refresh tooltip if an LSOA is selected
 if (selected) show(selected);
