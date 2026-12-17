@@ -8,6 +8,9 @@
 .unit-panel h3{font-size:1rem;margin:0 0 6px}
 .unit-panel svg{max-width:100%;overflow:visible}
 .unit-note{font-size:.85rem;line-height:1.5;color:#555}
+
+#unitHistograms.has-highlight rect.unit-mark{opacity:.22}
+#unitHistograms.has-highlight rect.unit-mark.highlighted{opacity:1;fill:#007c91;stroke:#111;stroke-width:1.6}
 </style></head><body><main class="wrap"><h1>Access to Healthy Assets and Hazards: Salford</h1><p class="intro">National AHAH rankings by Lower Super Output Area (LSOA)</p>
 <div class="panel">
  <label for="domainSelect">
@@ -132,7 +135,7 @@ function updateIndicatorOptions() {
 
 // Initialise dropdown
 updateIndicatorOptions(); 
-const svg=d3.select('#map'),status=d3.select('#status'),details=d3.select('#details');let selected=null,features=[];
+const svg=d3.select('#map'),status=d3.select('#status'),details=d3.select('#details');let selected=null,features=[];let hovered=null;
 const colour=d3.scaleLinear().domain([1,MAX_RANK*.35,MAX_RANK*.7,MAX_RANK]).range(['#fff2f7','#e78bb8','#a60059','#650032']).clamp(true);
 const fmt=d3.format(',');
 function show(f) {
@@ -205,11 +208,32 @@ const path = d3.geoPath(projection);
     : '#ddd';
 })
  .attr('tabindex',0).attr('role','button').attr('aria-label',d=>`${d.properties.NAME||d.properties.CODE}, ${d.properties.ahah?'AHAH data available':'data unavailable'}`)
- .on('mouseenter',(_,d)=>{if(!selected)show(d)})
- .on('focus',(_,d)=>{if(!selected)show(d)})
- .on('mouseleave',()=>{if(!selected)details.text('Hover over or focus on an LSOA to see its details. Click to retain a selection.')})
- .on('click',(_,d)=>{selected=d;svg.selectAll('.area').classed('selected',f=>f===d);show(d)})
- .on('keydown',(event,d)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();selected=d;svg.selectAll('.area').classed('selected',f=>f===d);show(d)}});
+ .on('mouseenter',(_,d)=>activateLSOA(d))
+ .on('focus',(_,d)=>activateLSOA(d))
+ .on('mouseleave',()=>restoreLSOA())
+ .on('blur',()=>restoreLSOA())
+ .on('click',(_,d)=>{selected=d;activateLSOA(d)})
+ .on('keydown',(event,d)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();selected=d;activateLSOA(d)}});
+function highlightLSOA(feature) {
+  const code = feature ? String(feature.properties.CODE) : null;
+  const host = d3.select('#unitHistograms');
+  host.classed('has-highlight', Boolean(code));
+  host.selectAll('rect.unit-mark').classed('highlighted', function() {
+    return code !== null && this.getAttribute('data-code') === code;
+  });
+  svg.selectAll('.area').classed('selected', f => Boolean(selected && f === selected));
+}
+function activateLSOA(f) {
+  hovered = f;
+  show(f);
+  highlightLSOA(f);
+}
+function restoreLSOA() {
+  hovered = null;
+  if (selected) show(selected);
+  else details.text('Hover over or focus on an LSOA to see its details. Click to retain a selection.');
+  highlightLSOA(selected);
+}
 // Unit histograms: one panel per indicator in the selected domain.
 // Each LSOA contributes exactly one square; equal rank bands stack upwards.
 function renderUnitHistograms() {
@@ -247,6 +271,8 @@ function renderUnitHistograms() {
           .attr('y', baseline - (j + 1) * (square + gap))
           .attr('width', square).attr('height', square)
           .attr('fill', '#a60059')
+          .attr('class', 'unit-mark')
+          .attr('data-code', d.code)
           .append('title').text(`${d.code}: national rank ${fmt(d.rank)}`);
       });
     });
@@ -255,6 +281,7 @@ function renderUnitHistograms() {
     panel.append('p').attr('class', 'unit-note')
       .text(`${values.length} LSOAs with a valid national rank`);
   }
+  highlightLSOA(hovered || selected);
 }
 
 // Recolour map using the selected indicator
@@ -323,6 +350,6 @@ document.getElementById("indicatorSelect")
  status.text(`${matches} of ${features.length} mapped LSOAs matched the AHAH CSV.${missingCSV?' '+missingCSV+' CSV LSOAs did not match a boundary.':''}`);
  if(matches!==161||features.length!==161||missingCSV)status.style('color','#9b1c1c');else status.style('color','#365d3d');
 }).catch(e=>{status.text(`Unable to load the map. Put ${GEO} and ${CSV} beside this HTML file on GitHub Pages. ${e.message}`)});
-document.getElementById('clear').addEventListener('click',()=>{selected=null;svg.selectAll('.area').classed('selected',false);details.text('Hover over or focus on an LSOA to see its details. Click to retain a selection.')});
+document.getElementById('clear').addEventListener('click',()=>{selected=null;hovered=null;highlightLSOA(null);details.text('Hover over or focus on an LSOA to see its details. Click to retain a selection.')});
 })();
 </script></body></html>
