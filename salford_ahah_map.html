@@ -268,8 +268,8 @@ function renderUnitHistograms() {
     });
     const maxStack = Math.max(1, ...stacks.map(a => a.length));
     const square = 7, gap = 1;
-    const height = Math.max(105, 42 + maxStack * (square + gap));
-    const baseline = height - 35;
+    const height = Math.max(135, 72 + maxStack * (square + gap));
+    const baseline = height - 65;
     const panel = host.append('section').attr('class', 'unit-panel');
     panel.append('h3').text(item.label);
     const chart = panel.append('svg')
@@ -306,6 +306,15 @@ function renderUnitHistograms() {
     });
     chart.append('g').attr('transform', `translate(0,${baseline + 2})`)
       .call(d3.axisBottom(x).tickValues([1, 10000, 20000, 30000, 43064]).tickFormat(d3.format(',')));
+    // Explicit direction labels beneath the national-rank axis.
+    chart.append('text').attr('x', 65).attr('y', baseline + 56)
+      .attr('text-anchor', 'start').attr('font-size', 12)
+      .attr('font-weight', 'bold').attr('fill', '#006b78')
+      .text('Healthiest environment (best)');
+    chart.append('text').attr('x', 710).attr('y', baseline + 56)
+      .attr('text-anchor', 'end').attr('font-size', 12)
+      .attr('font-weight', 'bold').attr('fill', '#650032')
+      .text('Least healthy environment (worst)');
     panel.append('p').attr('class', 'unit-note')
       .text(`${values.length} LSOAs with a valid national rank`);
   }
