@@ -277,13 +277,28 @@ function renderUnitHistograms() {
       const centre = 1 + (index + 0.5) * step;
       stack.forEach((d, j) => {
           const mark = chart.append('rect')
-          .attr('x', x(centre) - square / 2)
-          .attr('y', baseline - (j + 1) * (square + gap))
-          .attr('width', square).attr('height', square)
-          .attr('fill', '#a60059')
-          .attr('class', 'unit-mark')
-          .attr('data-code', d.code)
-          .append('title').text(`${d.code}: national rank ${fmt(d.rank)}`);
+            .attr('x', x(centre) - square / 2)
+            .attr('y', baseline - (j + 1) * (square + gap))
+            .attr('width', square).attr('height', square)
+            .attr('fill', '#a60059')
+            .attr('class', 'unit-mark')
+            .attr('data-code', d.code)
+            .attr('tabindex', 0)
+            .attr('role', 'button')
+            .attr('aria-label', `${d.code}, ${item.label}, national rank ${fmt(d.rank)}. Press Enter to select.`);
+          mark.append('title').text(`${d.code}: national rank ${fmt(d.rank)}`);
+          const feature = featureByCode.get(String(d.code).trim().toUpperCase());
+          if (feature) mark
+            .on('mouseenter', () => activateLSOA(feature))
+            .on('focus', () => activateLSOA(feature))
+            .on('mouseleave', restoreLSOA)
+            .on('blur', restoreLSOA)
+            .on('click', () => { selected = feature; activateLSOA(feature); })
+            .on('keydown', event => {
+              if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault(); selected = feature; activateLSOA(feature);
+              }
+            });
       });
     });
     chart.append('g').attr('transform', `translate(0,${baseline + 2})`)
