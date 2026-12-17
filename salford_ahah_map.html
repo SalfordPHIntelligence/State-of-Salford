@@ -178,6 +178,7 @@ const lookup = new Map(
  ])
 ); 
  features=geo.features.map(f=>{const props={...f.properties};const code=String(props.CODE||'').trim().toUpperCase();props.ahah=lookup.get(code)||null;return {...f,properties:props}});
+const featureByCode = new Map(features.map(f => [String(f.properties.CODE).trim().toUpperCase(), f]));
 const matches = features.filter(
  f => f.properties.ahah &&
  Number.isFinite(+f.properties.ahah.ahah_rnk)
@@ -231,7 +232,9 @@ function highlightLSOA(feature) {
   host.selectAll('rect.unit-mark').classed('highlighted', function() {
     return code !== null && this.getAttribute('data-code') === code;
   });
-  svg.selectAll('.area').classed('selected', f => Boolean(selected && f === selected));
+  svg.selectAll('.area')
+    .classed('selected', f => Boolean(selected && f === selected))
+    .classed('link-hover', f => Boolean(code && String(f.properties.CODE).trim().toUpperCase() === code.trim().toUpperCase()));
 }
 function activateLSOA(f) {
   hovered = f;
