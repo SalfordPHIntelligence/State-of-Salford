@@ -2,6 +2,12 @@
 <html lang="en"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Salford AHAH map</title>
 <style>
 :root{font-family:Arial,Helvetica,sans-serif;color:#292929;background:#fff}*{box-sizing:border-box}body{margin:0;padding:16px}.wrap{max-width:900px;margin:auto}h1{font-size:1.45rem;margin:0 0 8px}.intro{font-size:.92rem;color:#555;margin:0 0 16px}.panel{border:1px solid #ddd;border-radius:8px;background:#fafafa;padding:14px;margin-bottom:12px}.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:.85rem}.ramp{height:14px;width:260px;max-width:100%;border:1px solid #aaa;background:linear-gradient(90deg,#fff2f7,#e78bb8,#a60059,#650032)}svg{display:block;width:100%;height:auto;background:#fff}.area{stroke:#fff;stroke-width:.7;cursor:pointer}.area:hover,.area:focus{stroke:#111;stroke-width:2;outline:none}.area.selected{stroke:#111;stroke-width:2}.details{min-height:3em;background:#fbf2f7;border-left:4px solid #a60059;padding:10px 14px;margin:10px 0}.status{color:#9b1c1c;min-height:1.2em}.note{font-size:.82rem;line-height:1.5;color:#555}button{font:inherit;border:1px solid #777;background:white;border-radius:5px;padding:6px 10px;cursor:pointer}button:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+
+#unitHistograms{display:grid;gap:16px;margin-top:12px}
+.unit-panel{border:1px solid #ddd;border-radius:8px;padding:12px;background:#fff}
+.unit-panel h3{font-size:1rem;margin:0 0 6px}
+.unit-panel svg{max-width:100%;overflow:visible}
+.unit-note{font-size:.85rem;line-height:1.5;color:#555}
 </style></head><body><main class="wrap"><h1>Access to Healthy Assets and Hazards: Salford</h1><p class="intro">National AHAH rankings by Lower Super Output Area (LSOA)</p>
 <div class="panel">
  <label for="domainSelect">
@@ -29,6 +35,11 @@
  <div class="panel"><div class="legend"><strong>Healthier environment</strong><div class="ramp" aria-hidden="true"></div><strong>Less healthy environment</strong></div><p style="font-size:.82rem;margin:8px 0 0">National rank: 1 (best) to 43,064 (worst). Darker colours indicate less healthy environments.</p></div>
 <svg id="map" viewBox="0 0 760 640" role="img" aria-label="Map of Salford LSOAs coloured by selected AHAH indicator national rank"></svg>
 <div id="details" class="details" aria-live="polite">Hover over or focus on an LSOA to see its details. Click to retain a selection.</div><button id="clear" type="button">Clear selection</button><p id="status" class="status" role="status"></p>
+<section aria-labelledby="unitHeading">
+<h2 id="unitHeading">LSOA national ranking distributions</h2>
+<p class="unit-note">Each small square represents one Salford LSOA, grouped into narrow national-rank bands. All plots use the same national ranking scale, from 1 (healthiest) to 43,064 (least healthy). The panels change when you select a domain.</p>
+<div id="unitHistograms" aria-live="polite"></div>
+</section>
 <p class="note">Source: Geographic Data Service, Access to Healthy Assets and Hazards (AHAH), version 5. Rank compares 43,064 areas across Great Britain. AHAH describes neighbourhood environmental characteristics rather than residents' health. Travel-time measures assume car travel under free-flow conditions.</p></main>
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 <script>
@@ -199,6 +210,53 @@ const path = d3.geoPath(projection);
  .on('mouseleave',()=>{if(!selected)details.text('Hover over or focus on an LSOA to see its details. Click to retain a selection.')})
  .on('click',(_,d)=>{selected=d;svg.selectAll('.area').classed('selected',f=>f===d);show(d)})
  .on('keydown',(event,d)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();selected=d;svg.selectAll('.area').classed('selected',f=>f===d);show(d)}});
+// Unit histograms: one panel per indicator in the selected domain.
+// Each LSOA contributes exactly one square; equal rank bands stack upwards.
+function renderUnitHistograms() {
+  const domain = document.getElementById('domainSelect').value;
+  const host = d3.select('#unitHistograms');
+  host.selectAll('*').remove();
+  const x = d3.scaleLinear().domain([1, MAX_RANK]).range([65, 710]);
+  const bins = 64, step = (MAX_RANK - 1) / bins;
+  for (const item of indicators[domain]) {
+    const key = item.value + '_rnk';
+    const values = features.map(f => ({
+      code: f.properties.CODE,
+      rank: Number(f.properties.ahah?.[key])
+    })).filter(d => Number.isFinite(d.rank) && d.rank >= 1 && d.rank <= MAX_RANK);
+    const stacks = Array.from({length: bins}, () => []);
+    values.forEach(d => {
+      const index = Math.min(bins - 1, Math.floor((d.rank - 1) / step));
+      stacks[index].push(d);
+    });
+    const maxStack = Math.max(1, ...stacks.map(a => a.length));
+    const square = 7, gap = 1;
+    const height = Math.max(105, 42 + maxStack * (square + gap));
+    const baseline = height - 35;
+    const panel = host.append('section').attr('class', 'unit-panel');
+    panel.append('h3').text(item.label);
+    const chart = panel.append('svg')
+      .attr('viewBox', `0 0 760 ${height}`)
+      .attr('role', 'img')
+      .attr('aria-label', `${item.label}: ${values.length} Salford LSOAs distributed by national rank`);
+    stacks.forEach((stack, index) => {
+      const centre = 1 + (index + 0.5) * step;
+      stack.forEach((d, j) => {
+        chart.append('rect')
+          .attr('x', x(centre) - square / 2)
+          .attr('y', baseline - (j + 1) * (square + gap))
+          .attr('width', square).attr('height', square)
+          .attr('fill', '#a60059')
+          .append('title').text(`${d.code}: national rank ${fmt(d.rank)}`);
+      });
+    });
+    chart.append('g').attr('transform', `translate(0,${baseline + 2})`)
+      .call(d3.axisBottom(x).tickValues([1, 10000, 20000, 30000, 43064]).tickFormat(d3.format(',')));
+    panel.append('p').attr('class', 'unit-note')
+      .text(`${values.length} LSOAs with a valid national rank`);
+  }
+}
+
 // Recolour map using the selected indicator
 
 
@@ -260,6 +318,7 @@ document.getElementById("indicatorSelect")
 
 
 
+ renderUnitHistograms();
  status.text(`${matches} of ${features.length} mapped LSOAs matched the AHAH CSV.${missingCSV?' '+missingCSV+' CSV LSOAs did not match a boundary.':''}`);
  if(matches!==161||features.length!==161||missingCSV)status.style('color','#9b1c1c');else status.style('color','#365d3d');
 }).catch(e=>{status.text(`Unable to load the map. Put ${GEO} and ${CSV} beside this HTML file on GitHub Pages. ${e.message}`)});
